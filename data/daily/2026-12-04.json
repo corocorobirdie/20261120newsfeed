@@ -1,16 +1,16 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T06:29+09:00",
+ "generated_at": "2026-12-04T07:02+09:00",
  "model": "gemini-3.1-flash-lite",
  "score_model": "gemini-3.1-flash-lite",
- "gemini_calls": 27,
+ "gemini_calls": 26,
  "notes": [
   "gemini-3.5-flash: 混雑 HTTP 503 が続いた",
   "gemini-3-flash-preview: タイムアウト"
  ],
  "sources": {
-  "arXiv econ.TH": "取得失敗: HTTP 429 https://export.arxiv.org/api/query",
-  "arXiv cs.GT": "取得失敗: HTTP 429 https://export.arxiv.org/api/query",
+  "arXiv econ.TH（期間内/取得）": "46/200",
+  "arXiv cs.GT（期間内/取得）": "66/200",
   "Social Choice and Welfare": 1,
   "Theory and Decision": 1,
   "Economics & Philosophy": 1,
@@ -23,13 +23,13 @@
   "Theoretical Economics": 0,
   "OpenAlex 著者別": 3,
   "arXiv 著者検索": "一部失敗: HTTP 429 https://export.arxiv.org/api/query",
-  "論文（取得→新着）": "16→2",
+  "論文（取得→新着）": "102→19",
   "World Inequality Lab (WID)": 0,
   "Branko Milanovic": 0,
   "VoxEU (CEPR)": 6,
   "Project Syndicate": 18,
   "Our World in Data": 1,
-  "Equitable Growth": 0,
+  "Equitable Growth": "取得失敗: HTTPSConnectionPool(host='equitablegrowth.org', port=443): Read timed out. (read",
   "Social Indicators Research": 2,
   "Journal of Economic Inequality": 2,
   "日本経済新聞": 30,
@@ -60,7 +60,7 @@
   "Sixth Tone": 30,
   "新華社": 30,
   "検索「哈尔滨」": 30,
-  "検索「黑河」": 7,
+  "検索「黑河」": 8,
   "検索「黑龙江」": 30,
   "行きつけ（検索）": 22,
   "小山登美夫ギャラリー": 1,
@@ -78,17 +78,250 @@
   "ARTnews Market": 6,
   "Artnet Market": 5,
   "オークション（検索）": 20,
-  "日本のアート市場（検索）": 5
+  "日本のアート市場（検索）": 10
  },
  "highlights": [
+  "arxiv:2612.02868",
   "url:493934948465541a",
   "url:7c5aed6be8fdcacb",
-  "doi:10.1016/j.geb.2026.104074",
-  "url:000abee00b347a3a",
+  "url:0887af249ad808ee",
   "url:31294d3d1345b2a1"
  ],
  "tabs": {
   "papers": [
+   {
+    "id": "arxiv:2612.02868",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "The More You Get, the Less It Counts: Improved EFkX with EF1 via Penalized Nash Welfare",
+    "title_ja": "ペナルティ付きナッシュ厚生によるEFkXとEF1の近似保証の改善",
+    "summary_ja": [
+     "加法的効用を持つ不分割財の配分において、任意のk個の財を除いて羨望がないEFkXの近似保証を改善する手法を提案する。",
+     "ペナルティ付きナッシュ厚生の局所最適解を求め、羨望サイクル除去法を組み合わせることでEF1とEFkXを同時に満たす。",
+     "整数効用に対して擬多項式時間、閾値を用いた変種では多項式時間で、従来手法を上回る近似率を達成するアルゴリズムを開発した。"
+    ],
+    "reason_ja": "EFkXとEF1を両立する近似アルゴリズムの最新の進展を確認できるため。",
+    "authors": [
+     "Georgios Amanatidis",
+     "Anna Korfiati",
+     "Spyridon Matiatos",
+     "Alexandros A. Voudouris"
+    ],
+    "venue": "arXiv (cs.GT)",
+    "date": "2026-12-01",
+    "url": "https://arxiv.org/abs/2612.02868",
+    "doi": null,
+    "arxiv_id": "2612.02868",
+    "abstract": "We study the fair allocation of indivisible goods among agents with additive valuations, focusing on the notion of envy-freeness up to any $k$ goods (EF$k$X). For every $k\\ge 2$, we improve the best known approximation guarantee for EF$k$X from $(k+1)/(k+2)$ to $(\\sqrt{4k^2+1}-1)/(2k)$, which, for $k=2$, translates into an improvement from $3/4$ to approximately $0.781$. Moreover, our allocations simultaneously satisfy envy-freeness up to one good (EF1). Our approach computes a partial allocation that is a local optimum of a penalized Nash welfare objective and then completes it via envy-cycle elimination. The resulting algorithm runs in pseudo-polynomial time for integer valuations. We also develop a threshold-based variant that, for any $δ\\in(0,1)$, retains a $(1-δ)$ fraction of both the EF1 and the EF$k$X guarantee and runs in time polynomial in the input size and $1/δ$. In particular, in polynomial time (even when $k$ is part of the input), this variant achieves better EF1 and EF$k$X guarantees than the algorithm that attains the previously best known EF$k$X guarantee. Finally, we design a polynomial-time drafting algorithm that guarantees exact EF1 together with an EF$k$X guarantee better than that of Round Robin followed by envy-cycle elimination, which was the best previously known EF$k$X guarantee achievable together with EF1.",
+    "tags": [
+     "公正・配分",
+     "社会選択"
+    ],
+    "score": 10,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "arxiv:2612.04276",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "Characterizations of Sequential Scoring Rules in Rank Aggregation",
+    "title_ja": "順位集約における逐次スコアリング・ルールの公理的特徴付け",
+    "summary_ja": [
+     "順位集約問題において、Instant Runoffや逐次複数投票などの4つの逐次型ルールを公理的に特徴付ける。",
+     "Kemenyルールの特徴付けに用いられる公理の緩和と、新たに導入した比例性や安定性の性質を組み合わせて分析を行う。",
+     "逐次型ルールがKemenyルールと同様の規範的基礎を持ちつつ、その安定性や比例性の欠陥を解消する代替案であることを示す。"
+    ],
+    "reason_ja": "順位集約ルールの公理的基礎とKemenyルールとの比較に関心がある研究者に最適。",
+    "authors": [
+     "Patrick Lederer"
+    ],
+    "venue": "arXiv (cs.GT)",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.04276",
+    "doi": null,
+    "arxiv_id": "2612.04276",
+    "abstract": "In rank aggregation, the goal is to combine multiple input rankings into a single output ranking. In computational social choice, this problem is typically modeled via social preference functions (SPFs), which map profiles of strict and complete input rankings to non-empty sets of output rankings. In this paper, we provide axiomatic characterizations of four sequential SPFs, namely Instant Runoff, Sequential Plurality, and their Veto-based analogues. Our characterizations combine relaxations of the axioms that feature in Young's (1988) influential characterization of the Kemeny rule with novel proportionality and stability properties. These ``Kemeny-style'' characterizations of sequential scoring rules show that they are serious alternatives to the Kemeny rule in rank aggregation, as they share a common normative basis while addressing known stability and proportionality failures of the Kemeny rule.",
+    "tags": [
+     "社会選択",
+     "公理化",
+     "投票"
+    ],
+    "score": 10,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "arxiv:2612.03045",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "Simplicity, Efficiency, and Equal Treatment in Random Assignment",
+    "title_ja": "ランダム配分における簡潔性、効率性、および対等な扱い",
+    "summary_ja": [
+     "厳密な選好下での不分割財配分において、明白な戦略的妥当性（OSP）を持つルールの効率性と公平性の関係を分析する。",
+     "決定論的OSPルールにおいて対効率性がパレート効率性を導くことを示し、ランダムOSPルールでは事後的に成立することを確認。",
+     "OSP、宝くじ版の対等な扱い（lottery ETE）、事後的パレート効率性により、ランダム優先順位付けルールを特徴付ける。"
+    ],
+    "reason_ja": "OSPと公平性・効率性の両立条件を探るメカニズムデザインの研究に有用。",
+    "authors": [
+     "Masaki Miyashita",
+     "Yuta Nakamura",
+     "Noriaki Okamoto"
+    ],
+    "venue": "arXiv (econ.TH)",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.03045",
+    "doi": null,
+    "arxiv_id": "2612.03045",
+    "abstract": "We study the assignment of indivisible objects under strict preferences. Under pairwise efficiency, no two agents prefer each other's objects at any profile. With as many objects as agents, we show that pairwise efficiency implies Pareto efficiency for deterministic obviously strategy-proof (OSP) rules. With surplus objects, we also assume non-wastefulness. Both implications hold ex post for random OSP rules. Lottery equal treatment of equals (lottery ETE) requires that exchanging the objects of two agents with identical preferences leave the probability of each complete allocation unchanged. Lottery ETE is stronger than the usual equal treatment of equals (marginal ETE), which concerns individual assignment probabilities, and weaker than symmetry. We show that OSP, lottery ETE, and ex post Pareto efficiency characterize Random Priority. When there are as many objects as agents, we can replace ex post Pareto efficiency by ex post pairwise efficiency.",
+    "tags": [
+     "公正・配分",
+     "公理化",
+     "メカニズムデザイン"
+    ],
+    "score": 10,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "arxiv:2612.02800",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "First in, last out: fair drafts along a line and in the long run",
+    "title_ja": "先入れ後出し：パスグラフ上および長期的なドラフト配分の公平性",
+    "summary_ja": [
+     "エージェントが順に財を選択するドラフトにおいて、グラフ上の隣接関係に基づくEFXの成立条件を調査した。",
+     "パスグラフ上のドラフト順序を分析し、エージェントが最初と逆の順序で選択を終える「先入れ後出し」構造の有効性を示す。",
+     "長期的なドラフトにおいてEFXを維持するために必要な財の除去数を評価し、スネークドラフト等の最適性との近さを検証した。"
+    ],
+    "reason_ja": "ネットワーク構造や動的な選択順序が公平性に与える影響を理論的に解明している。",
+    "authors": [
+     "Marcin Anholcer",
+     "Maciej Bartkowiak",
+     "Bartłomiej Bosek",
+     "Jarosław Grytczuk"
+    ],
+    "venue": "arXiv (math.CO)",
+    "date": "2026-12-01",
+    "url": "https://arxiv.org/abs/2612.02800",
+    "doi": null,
+    "arxiv_id": "2612.02800",
+    "abstract": "In a draft, agents pick items one at a time in an order that is fixed before their preferences are known. An order is \\emph{universal} for a graph $G$ on the agents if, whenever the agents value the $m$ items by the Borda scores $m,m-1,\\dots,1$, sincere picking yields an allocation that is envy-free up to any item (EFX) along every edge of $G$. On complete graphs universal orders have at most $2n$ items, and whenever every component of $G$ has at least three vertices their length is linear in the number $n$ of agents. We show that on a path the longest universal order has $\\frac92n+O(n^{3/4})$ items. The upper bound, $3n+3α(G)+O(n^{3/4})$ for every connected graph $G$ with independence number $α(G)$, comes from counting the picks near the end of the draft. The matching construction gives neighbouring agents four and five items and lets the agents finish in the reverse order of their start: first in, last out. Longer drafts must relax EFX. If any $h$ items may be removed from a neighbour's bundle, the least feasible $h$ is of order $\\sqrt{m/n}$. For drafts run in $T$ rounds, round robin needs about $\\sqrt{2(n-1)T/n}$ removals, the snake draft about $\\sqrt{2(n-2)T/n}$, and no order of rounds fewer than about $\\sqrt{2(n-2)(n+1)T/(n(n+2))}$; for up to twenty agents and ninety rounds the snake draft is within one removal of the optimum. Finally, on the four-cycle $11$ items are impossible although $12$, $13$ and $14$ are possible, and a menu of three orders succeeds where every single order fails.",
+    "tags": [
+     "公正・配分",
+     "社会選択"
+    ],
+    "score": 9,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "arxiv:2612.03973",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "Inequality on the Circle: A Bounded Gini for All Incomes",
+    "title_ja": "円周上の不平等：全所得層に対応した有界ジニ係数",
+    "summary_ja": [
+     "負の所得や純資産が存在する場合でも定義可能な、厚生水準の不平等を測定するための新しいジニ係数を提案する。",
+     "所得を閾値でスケーリングし、立体投影を用いて円周上に写像することで、幾何学的に有界な「円周ジニ係数」を定義する。",
+     "提案指標は所得と閾値に対して尺度不変であり、ピグー・ダルトン原理を満たし、モーメント条件なしで推論が可能である。"
+    ],
+    "reason_ja": "負の値を含む所得分布の不平等測定における理論的課題を解決する手法を提示。",
+    "authors": [
+     "Lidia Ceriani"
+    ],
+    "venue": "arXiv (econ.TH)",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.03973",
+    "doi": null,
+    "arxiv_id": "2612.03973",
+    "abstract": "Inequality measures either read a monetary gap identically wherever it falls, as the Gini coefficient does, or locate their sensitivity by the mean and an aversion parameter, as welfare-based indices do, and many are undefined once incomes or net worth turn negative. This paper measures the inequality of welfare positions rather than of incomes. Incomes are scaled by an institutional threshold and mapped onto a circle by stereographic projection; inequality is the average arc distance between positions, normalised by the largest value a population can attain. The circular Gini is bounded for all incomes, positive or negative, because that normalising constant is fixed by the geometry rather than the mean. It is jointly scale-invariant in income and threshold, satisfies the Pigou--Dalton principle in welfare positions, and admits inference without moment conditions. An empirical application to LIS, LWS, and CPS data illustrates the properties of the index.",
+    "tags": [
+     "不平等・貧困の測定",
+     "厚生経済学"
+    ],
+    "score": 9,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "arxiv:2612.03607",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "Equal budgets across tiers",
+    "title_ja": "階層間での等しい予算配分",
+    "summary_ja": [
+     "学校の階層（ティア）構造がある学区において、各家庭が自身の宝くじ（配分確率）を選択する際の予算の平等性を検討する。",
+     "共通の価格と等しい予算の下で、家庭が自身の選好に合致する宝くじを選択できるための学校定員設計の条件を明らかにする。",
+     "特定の階層での支出の差が他の階層で相殺される必要があり、需要パターンの変化が定員移動に与える影響を分析する。"
+    ],
+    "reason_ja": "階層構造を持つ学校選択問題における予算均衡と公平な配分設計を論じている。",
+    "authors": [
+     "Siwei Chen",
+     "Pengbo Wang"
+    ],
+    "venue": "arXiv (econ.TH)",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.03607",
+    "doi": null,
+    "arxiv_id": "2612.03607",
+    "abstract": "A school district assigns lotteries to families who agree on the order of school tiers but may rank schools differently within them. At every cutoff in its ranking, each family should have at least as good a chance of getting one of its top choices under its own lottery as it would under any other family's lottery. We ask when families would choose such lotteries at common prices and equal budgets for some utilities consistent with their rankings. When all seats fill, counts of complete rankings reported together in each pair of tiers determine exactly which seat designs meet both requirements. Families who rank a tier alike receive the same lottery there, so differences in what families spend in one tier must cancel across tiers. If the district guarantees only equal chances of entering each tier, identical pairwise counts can give opposite answers. With at most two schools per tier, the pattern of demand for scarce seats also determines the minimum number of seats the district must move to restore equal budgets. In one district, exchanging two families' fallback rankings forces the district to move a quarter of all seats, however large the district grows.",
+    "tags": [
+     "公正・配分",
+     "メカニズムデザイン"
+    ],
+    "score": 9,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
    {
     "id": "doi:10.1016/j.geb.2026.104074",
     "kind": "paper",
@@ -97,11 +330,11 @@
     "title": "Equity In Allocating Identical Objects Through Reserve Categories",
     "title_ja": "予約枠を用いた同一財配分における公平性",
     "summary_ja": [
-     "同一財の配分において予約枠（reserve categories）を設けるメカニズムの公平性を分析していると推測される。",
-     "予約枠が配分結果の公平性や効率性に与える影響を、公理的アプローチを用いて検討している可能性がある。",
-     "社会選択理論におけるマッチングや資源配分の枠組みで、特定の属性を考慮した公平な配分ルールを提示していると思われる。"
+     "同一の財を複数の予約枠（優先枠）を通じて配分するメカニズムにおける公平性の性質を考察していると推測される。",
+     "予約枠の設定が、異なる属性を持つエージェント間の機会の平等や公平な配分に与える影響を分析していると思われる。",
+     "既存の配分ルールに予約枠を導入した際の公理的性質や、公平性の基準を満たすための条件を理論的に探究していると推察される。"
     ],
-    "reason_ja": "予約枠を伴う資源配分問題における公平性の公理的分析に関心がある研究者に適している。",
+    "reason_ja": "予約枠を伴うマッチングや配分問題における公平性の理論的分析に関心がある読者向け。",
     "authors": [
      "Özgür Yılmaz"
     ],
@@ -113,8 +346,7 @@
     "abstract": "",
     "tags": [
      "公正・配分",
-     "メカニズムデザイン",
-     "社会選択"
+     "メカニズムデザイン"
     ],
     "score": 9,
     "author_group": null,
@@ -128,18 +360,320 @@
     "place": null
    },
    {
+    "id": "arxiv:2612.04080",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "A Revealed Preference Approach to Multidimensional Screening",
+    "title_ja": "多次元スクリーニングへの顕示選好アプローチ",
+    "summary_ja": [
+     "多次元スクリーニングにおいて、観測された選択データからエージェントの選好分布を推定するデータ駆動型の手法を開発する。",
+     "データと整合的な複数の選好分布が存在する中で、最悪ケースの利得を最大化するロバストなメカニズムの評価を行う。",
+     "既存の選択環境を再現する以上の利得を得られる条件や、垂直的に差別化された配分を用いるメカニズムの最適性を特定する。"
+    ],
+    "reason_ja": "頑健なメカニズムデザインと顕示選好理論の融合に興味がある研究者に推奨。",
+    "authors": [
+     "Maxwell Rosenthal"
+    ],
+    "venue": "arXiv (econ.TH)",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.04080",
+    "doi": null,
+    "arxiv_id": "2612.04080",
+    "abstract": "This paper develops a data-driven approach to multidimensional screening. The principal observes a population of decision makers each choose from a finite number of exogenously-specified sets of allocations, and her beliefs about the agent's preferences are informed by this data. In our model, there are a multiplicity of preference distributions that are consistent with the principal's observations. Rather than assign privilege to any one distribution, she evaluates mechanisms by computing their worst-case payoff against the set of distributions that are compatible with the choice data. We show that there are circumstances in which the principal can do better than using a mechanism that recreates one of the choice environments in her data set, even if she has no information about the agent's preferences beyond what is implied by the data. More broadly, we allow for arbitrary domains of preferences, and identify conditions under which update mechanisms that use only allocations that are vertically differentiated from the allocations in the principal's data set are optimal.",
+    "tags": [
+     "意思決定",
+     "メカニズムデザイン"
+    ],
+    "score": 8,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "arxiv:2612.03717",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "Dynamic Willpower: How Temptation Shapes the Capacity to Resist",
+    "title_ja": "動的な意志力：誘惑がいかに抵抗能力を形成するか",
+    "summary_ja": [
+     "意志力を有限のストックとしてモデル化し、誘惑への曝露が将来の抵抗能力を変化させる動学的な意思決定プロセスを分析する。",
+     "誘惑に負けることが「意思の欠如」か「能力の欠如」かを、外部統制や誘惑の強度の比較を通じて識別する手法を提示した。",
+     "貯蓄や運動習慣の形成を例に、現在の誘惑への抵抗が将来の自律性や持続可能な資産水準に与える影響を理論的に明らかにした。"
+    ],
+    "reason_ja": "意志力の動学的な性質を公理的に扱う手法は、意思決定理論の研究に示唆を与える。",
+    "authors": [
+     "Simon Grant",
+     "Meng-Yu Liang",
+     "Marie-Louise Vierø"
+    ],
+    "venue": "arXiv (econ.TH)",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.03717",
+    "doi": null,
+    "arxiv_id": "2612.03717",
+    "abstract": "Commitment can prevent indulgence without removing temptation. If exposure to temptation today affects the ability to resist tomorrow, future autonomy can depend on whether an action is enforced or tempting alternatives are removed, even when the action taken is the same. We characterize preferences in which a finite stock of willpower limits what an individual can choose unaided, while temptation exposure carries a current cost and can change future capacity, even when the action is externally imposed. Giving in may reflect either unwillingness or inability to resist; comparisons involving external control and weakened temptations identify temptation costs, resistance capacity, and how that capacity evolves. In an exercise application, the same prescribed childhood exercise can strengthen or undermine the capacity to exercise independently later, depending on the surrounding temptations. In a stationary saving application, the need to resist current consumption can impose a ceiling on sustainable liquid wealth.",
+    "tags": [
+     "意思決定"
+    ],
+    "score": 8,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "arxiv:2612.03036",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "Buyer-Offering with a Reserve: Tight Bounds for Two-Cost Sellers, a Welfare Upper Bound, and the Failure of Gains-from-Trade Approximation",
+    "title_ja": "リザーブ価格付き買い手提示メカニズム：2値コスト売り手におけるタイトな境界と社会的厚生の上限",
+    "summary_ja": [
+     "双方向取引におけるリザーブ価格付き買い手提示メカニズムの社会的厚生保証を、全分布に対して0.775以上に改善した。",
+     "売り手のコストが2値の場合の保証を約0.8706と特定し、一般の分布では約0.8015が上限であることを理論的に示した。",
+     "取引利益（GFT）の近似については、売り手のコスト数に応じた保証の限界や、定数倍近似が不可能であることを明らかにした。"
+    ],
+    "reason_ja": "メカニズムデザインにおける社会的厚生の近似理論の最新成果として重要である。",
+    "authors": [
+     "Saurav Bellam"
+    ],
+    "venue": "arXiv (cs.GT)",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.03036",
+    "doi": null,
+    "arxiv_id": "2612.03036",
+    "abstract": "In bilateral trade, Dobzinski and Shaulker (2026) showed that buyer-offering with a reserve guarantees a 0.746 fraction of the optimal social welfare, which no fixed-price mechanism can guarantee. The exact guarantee of the mechanism is not known. We study it from both sides. (i) We improve the guarantee to 0.775 for all distributions. The proof bounds the welfare of one buyer value under many reserves jointly; after a logarithmic change of variables these bounds form a convex program, and an explicit mixture of 71 reserves is then verified by computer in interval arithmetic. The bound is achieved by a randomized reserve that depends on the seller's distribution only and, up to an arbitrarily small loss, by one that depends on the buyer's distribution only. (ii) We give a pair of distributions on which every reserve obtains at most $ρ^* \\approx 0.8015$ of the optimal welfare, where $ρ^*$ has a closed form in terms of the exponential integral; the guarantee therefore lies in [0.775, 0.8015]. (iii) When the seller's cost takes two values we determine the guarantee exactly; its minimum over such sellers is approximately 0.8706. (iv) For gains from trade the picture is different: with a two-cost seller the mechanism obtains exactly 2/3 of the first best in the worst case, and in general it has no constant-factor guarantee. We also show that buyer-offering without a reserve achieves $1-(1-1/k)^k$ of the optimal welfare against a seller with $k$ costs, state a conjecture for the exact guarantee with $k \\ge 3$ costs, and show that the methods apply to the mirror-image mechanism, seller-offering with a price cap. Several of the results are formalized in Lean 4.",
+    "tags": [
+     "公正・配分",
+     "メカニズムデザイン"
+    ],
+    "score": 8,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "arxiv:2612.03455",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "From Babel to Nehemiah: Attention, Dignity, and the Possibility of a Social Leap",
+    "title_ja": "バベルからネヘミヤへ：アテンション、尊厳、そして社会的跳躍の可能性",
+    "summary_ja": [
+     "搾取的なアルゴリズムが注意を奪う低位均衡（バベル）と、尊厳が保たれる高位均衡（ネヘミヤ）を持つ社会モデルを構築した。",
+     "注意の配分と関係的な時間から社会的厚生関数を導出し、教育投資や搾取的な設計への課税が均衡転換に与える影響を分析した。",
+     "課税、補助金、教育の3つの政策手段が互いに補完的であり、それらを組み合わせることで社会的な移行が促進されることを示した。"
+    ],
+    "reason_ja": "厚生経済学の枠組みでアテンション・エコノミーと社会制度を論じており興味深い。",
+    "authors": [
+     "Nazaria Solferino"
+    ],
+    "venue": "arXiv (econ.TH)",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.03455",
+    "doi": null,
+    "arxiv_id": "2612.03455",
+    "abstract": "Inspired by the encyclical Magnifica Humanitas, this paper studies a society that can be trapped in an equilibrium-Babel-where extractive algorithms colonize attention and erode dignity, even though a better equilibrium-Nehemiah-is available. We model the state of the society as the average orientation of its members, and we derive the social welfare function from the individual choices of attention and relational time. The welfare function has two local maxima, which are the two equilibria. The government chooses a tax on extractive design, a subsidy to relational time, and public investment in education. We derive the government's first-order conditions and show analytically how each instrument affects the welfare gap, the policy map, and the expected transition time. The tax and the subsidy tilt the welfare function toward Nehemiah; education flattens it and reduces the barrier. The three instruments are complements: the marginal effect of each is larger when the others are in place. We derive closed-form expressions for the policy map and the transition time, and we discuss how the model can be tested with existing data and the EU Digital Services Act as a case study.",
+    "tags": [
+     "社会選択",
+     "厚生経済学"
+    ],
+    "score": 7,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "arxiv:2612.03040",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "When Is Posted Pricing Optimal for Selling Information?",
+    "title_ja": "情報販売において掲示価格戦略が最適となるのはいつか？",
+    "summary_ja": [
+     "独占的な情報販売者が、信念や利得を私的に知る買い手に対し、単一の掲示価格（posted price）で全情報を売る最適性を検討。",
+     "安価な部分情報による非購入者の誘引と、情報の質と価格による既存顧客の選別を排除する2つの積分不等式条件を導出した。",
+     "これら2条件が全情報製品メニューの中で掲示価格が最適となるための必要十分条件であることを示し、判定容易な十分条件も提示。"
+    ],
+    "reason_ja": "情報の非対称性下でのメカニズムデザインと価格設定理論の重要な進展である。",
+    "authors": [
+     "Keita Kuwahara",
+     "Konan Shimizu",
+     "Ayano Yago"
+    ],
+    "venue": "arXiv (econ.TH)",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.03040",
+    "doi": null,
+    "arxiv_id": "2612.03040",
+    "abstract": "We study when selling full information at a single posted price maximizes revenue for a monopolistic seller facing a buyer with privately known beliefs and payoffs. We derive two families of integral inequalities for verifying posted-price optimality. The first rules out revenue gains from attracting nonbuyers with cheaper partial information, and the second rules out gains from screening existing buyers by varying information quality and prices. We show that these conditions are jointly necessary and sufficient for posted pricing to be optimal among all menus of information products. Checking these two conditions separately also rules out profitable menus that combine both forms of screening. We also provide a distributional sufficient condition for optimality that is easier to check.",
+    "tags": [
+     "意思決定",
+     "メカニズムデザイン"
+    ],
+    "score": 7,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "arxiv:2612.04050",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "Algebraic Study of Dependency Equilibria",
+    "title_ja": "依存均衡の代数的検討",
+    "summary_ja": [
+     "ナッシュ均衡が依存均衡（dependency equilibrium）であることを証明し、ポッパー測度を用いた確率単体の境界での挙動を分析。",
+     "与えられた点が依存均衡かを判定するアルゴリズムを開発し、2人2戦略ゲームにおける境界上の均衡を特徴付ける線形制約を導出。",
+     "戦略差別化ゲームのクラスを導入し、囚人のジレンマを含む特定のゲームで依存均衡がナッシュ均衡をパレート改善することを示した。"
+    ],
+    "reason_ja": "協力の可能性を広げる新しい均衡概念の数学的性質を解明しており、理論的に価値が高い。",
+    "authors": [
+     "Angelo El Saliby",
+     "Moritz Jahn",
+     "Elke Neuhaus",
+     "Dominik Pultar"
+    ],
+    "venue": "arXiv (cs.GT)",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.04050",
+    "doi": null,
+    "arxiv_id": "2612.04050",
+    "abstract": "We prove that every Nash equilibrium is a dependency equilibrium and study the behavior of the latter at the boundary of the probability simplex, mainly using the characterization through Popper measures as proposed by W. Spohn. We provide an algorithm to decide whether any given point is a dependency equilibrium and in the case of binary two-players games we compute explicit linear constraints in the entries of the payoff matrices characterizing dependency equilibria on the boundary of the probability simplex. This result is also extended to two-players games where one player has only two strategies. Furthermore, we introduce the class of strategy differentiating games and we characterize for which of them there exists a dependency equilibrium Pareto-dominating all Nash equilibria. In particular, we show that this is the case for all games in the well known Prisoner's Dilemma Family.",
+    "tags": [
+     "ゲーム理論",
+     "意思決定"
+    ],
+    "score": 7,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "arxiv:2612.03505",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "Optimal Contract Design for Rank Ordered Gain Functions with Modular Costs",
+    "title_ja": "モジュラーコストを伴う順序付き利得関数に対する最適契約デザイン",
+    "summary_ja": [
+     "クラウドソーシング等のマルチエージェント設定で、エージェントの能力を統合するARGFという新しい集計関数のクラスを提案した。",
+     "最適エージェント部分集合の選択問題が、集計関数のリプシッツ・パラメータに応じてPからAPX困難まで変化することを解明した。",
+     "多項式時間アルゴリズムと近似アルゴリズムを開発し、不完全情報下での繰り返し相互作用における後悔最小化学習手法を提示した。"
+    ],
+    "reason_ja": "集計ルールに基づく契約理論と計算複雑性の交点にある研究として注目される。",
+    "authors": [
+     "Larkin W. Liu"
+    ],
+    "venue": "arXiv (cs.GT)",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.03505",
+    "doi": null,
+    "arxiv_id": "2612.03505",
+    "abstract": "We study the problem of optimal incentive learning and design in a multi-agent setting, where a principal must incentivize a group of agents to collectively form a classification decision with measurable utility. Each subset of agents is associated with a collective competency, captured by an aggregation function computable from the individual competencies of the agents in that subset. We employ a linear contract appropriate for crowdsourcing, with a structure that allows incentivisation to take place on a fixed-cost basis. Motivated by widely used aggregation rules, we introduce a new class of aggregation functions, called augmented rank-ordered gain functions (ARGFs), which captures a broad family of practically relevant schemes, establishing the relations between ARGFs and classical set function classes, including submodular and subadditive functions. Although, the optimal subset, defined as a subset maximising the net utility minus the total additive cost, is NP-hard, we provide results revealing a sharp complexity transition governed by a Lipschitz parameter of the aggregation function: depending on its value, the problem ranges from being in $\\mathsf{P}$ to being harder than $\\mathsf{APX}$. We provide exact polynomial-time algorithms for the tractable regimes and develop approximation algorithms for the NP-hard regimes. For the setting of repeated interaction under imperfect information, we propose a no-regret learning algorithm for each setting that allows the principal to asymptotically converge to the optimal contract design under any explicit constant-factor approximation.",
+    "tags": [
+     "メカニズムデザイン",
+     "ゲーム理論"
+    ],
+    "score": 7,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "arxiv:2612.02944",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "When Basin Probabilities Become Noncomputable in Replicator Dynamics",
+    "title_ja": "レプリケータ動学における収束領域確率が計算不可能になる条件",
+    "summary_ja": [
+     "連続時間のレプリケータ動学において、初期戦略が均一に選ばれた際に特定の厳密純粋ナッシュ均衡へ収束する確率を計算した。",
+     "3戦略以上のゲームでは、収束領域（basin）の確率が計算不可能（noncomputable）になる場合があることを理論的に証明した。",
+     "指数型重み付けアルゴリズム等の離散動学でも同様の非計算可能性を示し、一方で純粋最良応答動学では有理数解が得られることを確認。"
+    ],
+    "reason_ja": "進化的ゲーム理論の動学的な収束特性に関する計算理論的な限界を示している。",
+    "authors": [
+     "Daisuke Hirota"
+    ],
+    "venue": "arXiv (cs.GT)",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.02944",
+    "doi": null,
+    "arxiv_id": "2612.02944",
+    "abstract": "In rational two-player games, draw each initial mixed strategy independently and uniformly from its simplex. Under continuous-time replicator dynamics, we compute the probability of convergence to a designated strict pure Nash equilibrium whenever either player has at most two strategies. With three strategies on the smaller side, a fixed game has a noncomputable basin probability. For some fixed m and every rational tolerance strictly between 0 and 1, no algorithm returns an interval of width at most that tolerance containing the basin probability for every rational 3-by-m game with a designated strict pure Nash equilibrium. We also obtain noncomputability in a fixed game whose only Nash equilibrium is strict and pure. For simultaneous exponential multiplicative weights, we exhibit a rational game with payoffs between -1 and 1, inclusive, and a strict pure Nash equilibrium whose basin probability is noncomputable for every computable step-size sequence with positive steps at most 1 and divergent sum. Synchronous pure best response with least-index tie-breaking gives exact rational basin probabilities.",
+    "tags": [
+     "ゲーム理論",
+     "意思決定"
+    ],
+    "score": 6,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
     "id": "doi:10.1111/jpet.70146",
     "kind": "paper",
     "tab": "papers",
     "section": null,
     "title": "When Altruism Becomes a Burden: A Noncooperative Model of Family Caregiving and Sacrificial Behaviors",
-    "title_ja": "利他主義が負担となるとき：家族介護と自己犠牲的行動の非協力ゲームモデル",
+    "title_ja": "利他主義が負担となるとき：家族介護と自己犠牲的行動の非協力モデル",
     "summary_ja": [
-     "強い利他主義を持つ介護者と被介護者の非協力ゲームを構築し、介護者の自己犠牲的な資源配分メカニズムを分析した。",
-     "均衡はパレート効率的だが、介護者の消費が極端に少なくなる不平等な状態が生じ、公的な所得再分配が私的移転で相殺される。",
-     "介護者の保護には、再分配だけでなく介護サービスへの課税による歪みを許容するセカンドベストの政策が必要であることを示した。"
+     "介護者の強い利他主義が、インフォーマルケアの提供と家族内移転を通じて、介護者の消費を極端に抑制する自己犠牲メカニズムを分析。",
+     "この均衡はナッシュ均衡かつパレート効率的だが著しく不平等であり、公的な所得再分配が私的な移転で相殺される可能性を指摘した。",
+     "介護者を保護するには、単純な再分配ではなく、フォーマル・インフォーマル両方のケアへの課税という歪みを許容する政策が必要と結論。"
     ],
-    "reason_ja": "利他主義が戦略的相互作用や政策の有効性に与える影響を理論的に解明しており興味深い。",
+    "reason_ja": "利他主義が公共政策の有効性に与える影響を論じており、社会選択理論の関心に近い。",
     "authors": [
      "Marie‐Cécile Fagart",
      "Inès Matera",
@@ -153,10 +687,9 @@
     "abstract": "This paper studies how strong caregiver altruism shapes informal care and intrafamily transfers, and limits the scope for protecting caregivers through public policy. We develop a noncooperative model in which dependency has already occurred: the care recipient purchases formal care, the caregiver provides informal support at an opportunity cost, and both agents may make monetary transfers. When caregiver altruism is sufficiently strong, the caregiver may provide substantial informal care and transfer resources to the recipient while retaining very little consumption. These equilibria are Nash and Pareto‐efficient, yet highly unequal. The sacrificial mechanism also survives when informal care entails a separable nonmonetary cost. Stronger caregiver altruism narrows the set of first‐best allocations that public policy can decentralize, because redistribution toward the caregiver may be undone by private transfers. Taxing transfers from the caregiver enlarges this set, but under any fixed tax rate, its upper bound still converges to zero as caregiver altruism grows without bound. When such transfers cannot be controlled, raising caregiver consumption beyond the first‐best decentralizable range requires taxing both formal and informal care, thereby reducing care provision below its efficient level. The corresponding second‐best upper bound also converges to zero. These results show that protecting highly altruistic caregivers may require accepting distortions in the provision of care rather than relying on redistribution alone.",
     "tags": [
      "厚生経済学",
-     "公正・配分",
-     "ゲーム理論"
+     "公正・配分"
     ],
-    "score": 5,
+    "score": 6,
     "author_group": null,
     "author_hits": null,
     "lang": "en",
@@ -166,22 +699,100 @@
     "pinned": null,
     "period": null,
     "place": null
+   },
+   {
+    "id": "arxiv:2612.03633",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "Information Acquisition in Coordination Games with Heterogeneous Players",
+    "title_ja": "異質なプレイヤー間の調整ゲームにおける情報収集",
+    "summary_ja": [
+     "異質な凸型注意コストを持つプレイヤーが、複数の公的情報源からノイズを含む情報を収集する調整ゲームを分析する。",
+     "情報構造の対称性を保つ戦略下で、均衡は一意かつ線形であり、集計損失を最小化することを示し、専門化の条件を導出する。",
+     "調整への欲求が強まると、より多くの情報源を参照し専門化が進む一方で、行動の類似性が低下する場合があることを明らかにする。"
+    ],
+    "reason_ja": "異質なコスト下での情報収集と調整行動の理論的関係に関心がある研究者に適している。",
+    "authors": [
+     "Omer Edhan",
+     "Alessia Isopi"
+    ],
+    "venue": "arXiv (econ.TH)",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.03633",
+    "doi": null,
+    "arxiv_id": "2612.03633",
+    "abstract": "We study information acquisition in coordination games with heterogeneous convex attention costs. Players acquire information from multiple public sources, and their observations contain both common and private noise. When strategies respect the symmetry of the information structure, equilibrium exists, is unique and linear, and minimises aggregate loss. A stronger desire to coordinate can lead players to consult more sources, become more specialised and take less similar actions. We characterise when specialisation survives arbitrarily strong coordination. The same source can provide more public information to some groups than to others, and stronger coordination can bring groups' beliefs closer together or further apart without changing how differently they respond to news. We show that standardising how players use information can increase expenditure without improving agreement or accuracy. We quantify the value of specialisation, establish how it can be bounded from observed decisions, and examine the consequences of interventions in attention costs.",
+    "tags": [
+     "ゲーム理論"
+    ],
+    "score": 5,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "arxiv:2612.03460",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "Opaque Geoblocking, Perceived Ban Risk, and Gray-Market Circumvention",
+    "title_ja": "不透明なジオブロッキング、知覚されたBANリスク、およびグレーマーケットの回避",
+    "summary_ja": [
+     "プラットフォームが停止理由を秘匿する場合の、制限地域ユーザーによる回避行動とアクセス成功率への影響を理論的に検討する。",
+     "永久追放のリスクが参入を抑制し、検知されにくい高価な技術への切り替えを促すメカニズムを、価値分布に基づき解明する。",
+     "不透明性が執行の改善ではなく試行回数の減少をもたらす条件や、プロキシ業者の利潤への影響を明らかにする。"
+    ],
+    "reason_ja": "不確実性下での意思決定と、制度設計が個人の戦略的選択に与える影響を学ぶのに役立つ。",
+    "authors": [
+     "Haotian Ding"
+    ],
+    "venue": "arXiv (econ.TH)",
+    "date": "2026-12-02",
+    "url": "https://arxiv.org/abs/2612.03460",
+    "doi": null,
+    "arxiv_id": "2612.03460",
+    "abstract": "When a platform withholds the reason for a suspension, can it deter users yet increase successful access from restricted regions? We study users who can pay a setup cost and choose between two technologies with different prices and detection rates. A perceived risk of permanent exclusion discourages entry and induces some entrants to buy the harder-to-detect technology. We derive the change in successful access for a general valuation distribution and obtain a switching threshold under uniform valuations. If users attribute repeat suspensions using a public statistic available only when the cheaper technology is used, the same fundamentals can support two outcomes with opposite effects of opacity. A proxy monopolist gains when competition with the cheaper tool sets its marginal buyer's willingness to pay under both regimes. It can lose when opacity makes staying out the relevant alternative. The results distinguish a fall in the number of attempts from an improvement in enforcement.",
+    "tags": [
+     "ゲーム理論",
+     "メカニズムデザイン"
+    ],
+    "score": 5,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
    }
   ],
   "inequality": [
+   {
+    "ref": "arxiv:2612.03973",
+    "section": "papers"
+   },
    {
     "id": "url:493934948465541a",
     "kind": "news",
     "tab": "inequality",
     "section": "articles",
     "title": "Populists Are Fighting the Wrong Economic Battle",
-    "title_ja": "ポピュリストは経済闘争の的を誤っている",
+    "title_ja": "ポピュリストたちは経済闘争の焦点を誤っている",
     "summary_ja": [
-     "労働分配率の低下が世界的な不満の源泉となっているが、左右のポピュリストは問題の診断を誤り続けている。",
-     "単に富裕層を標的にするのではなく、資本から生じる利得への課税を強化すべきである。",
-     "同時に、労働者の稼ぐ力（earning power）を向上させるための具体的な方策を模索する必要がある。"
+     "労働分配率の低下が世界的な不満の要因となっているが、左右のポピュリストは問題の本質を誤認している。",
+     "富裕層を標的にするだけではなく、資本から生じる利得（capital gains）への課税を強化する政策が必要である。",
+     "同時に、労働者の稼ぐ力（earning power）を向上させるための具体的な方策を模索すべきである。"
     ],
-    "reason_ja": "労働分配率の低下と格差是正のための税制・労働政策のあり方を検討する上で示唆に富むため。",
+    "reason_ja": "労働分配率低下への対策として、資本課税と労働能力向上の重要性を説いているため。",
     "authors": [],
     "venue": "Project Syndicate",
     "date": "2026-12-04",
@@ -208,78 +819,14 @@
   ],
   "japan": [
    {
-    "id": "url:000abee00b347a3a",
-    "kind": "news",
-    "tab": "japan",
-    "section": null,
-    "title": "CO2排出量把握へ、日台で連携基盤を整備へ EUの国境炭素税に対応",
-    "title_ja": null,
-    "summary_ja": null,
-    "reason_ja": null,
-    "authors": [],
-    "venue": "日本経済新聞",
-    "date": "2026-12-04",
-    "url": "https://www.nikkei.com/article/DGXZQOUC274N50X21C26A1000000/",
-    "doi": null,
-    "arxiv_id": null,
-    "abstract": "",
-    "tags": [
-     "経済",
-     "国際",
-     "社会"
-    ],
-    "score": 9,
-    "author_group": null,
-    "author_hits": null,
-    "lang": "ja",
-    "source": "rss",
-    "label": "有料・見出しのみ",
-    "headline_only": true,
-    "pinned": false,
-    "period": null,
-    "place": null
-   },
-   {
-    "id": "url:2d3225cb1b240595",
-    "kind": "news",
-    "tab": "japan",
-    "section": null,
-    "title": "Japan, US finance chiefs affirm currency vigilance as yen weakens",
-    "title_ja": "日米財務相、円安進行を受け通貨動向への警戒を再確認",
-    "summary_ja": [],
-    "reason_ja": "日米間の通貨政策の連携状況と為替市場への影響を把握できる。",
-    "authors": [],
-    "venue": "Nikkei Asia",
-    "date": "2026-12-04",
-    "url": "https://asia.nikkei.com/business/markets/currencies/japan-us-finance-chiefs-affirm-currency-vigilance-as-yen-weakens",
-    "doi": null,
-    "arxiv_id": null,
-    "abstract": "",
-    "tags": [
-     "経済",
-     "政治",
-     "国際"
-    ],
-    "score": 9,
-    "author_group": null,
-    "author_hits": null,
-    "lang": "en",
-    "source": "rss",
-    "label": "有料・見出しのみ",
-    "headline_only": true,
-    "pinned": false,
-    "period": null,
-    "place": null
-   },
-   {
     "id": "url:0887af249ad808ee",
     "kind": "news",
     "tab": "japan",
     "section": null,
     "title": "Japan's Rapidus to postpone mass production of high-end AI chips",
-    "title_ja": "日本のラピダス、先端AIチップの量産開始時期を延期へ",
+    "title_ja": "ラピダス、先端AIチップの量産開始を延期へ",
     "summary_ja": [],
-    "reason_ja": "日本の半導体戦略の進捗と産業競争力への影響を確認できる。",
+    "reason_ja": "日本の半導体産業政策の現状と課題を把握する上で重要。",
     "authors": [],
     "venue": "Nikkei Asia",
     "date": "2026-12-04",
@@ -303,29 +850,29 @@
     "place": null
    },
    {
-    "id": "url:4f66a34dca9fca8b",
+    "id": "url:3a46287217e782a6",
     "kind": "news",
     "tab": "japan",
     "section": null,
-    "title": "ルネサス、シャープの亀山第2工場を買収へ 液晶からAI半導体に転換",
-    "title_ja": null,
-    "summary_ja": null,
-    "reason_ja": null,
+    "title": "Japan eyes higher bar for shareholder proposals as corporate burden grows",
+    "title_ja": "日本政府、株主提案の要件厳格化を検討　企業の負担増に対応",
+    "summary_ja": [],
+    "reason_ja": "日本の企業統治改革と法制度の動向を知るための重要情報。",
     "authors": [],
-    "venue": "日本経済新聞",
+    "venue": "Nikkei Asia",
     "date": "2026-12-04",
-    "url": "https://www.nikkei.com/article/DGXZQOUC0354L0T01C26A2000000/",
+    "url": "https://asia.nikkei.com/spotlight/esg/japan-eyes-higher-bar-for-shareholder-proposals-as-corporate-burden-grows",
     "doi": null,
     "arxiv_id": null,
     "abstract": "",
     "tags": [
      "経済",
-     "科学・技術"
+     "政治"
     ],
     "score": 8,
     "author_group": null,
     "author_hits": null,
-    "lang": "ja",
+    "lang": "en",
     "source": "rss",
     "label": "有料・見出しのみ",
     "headline_only": true,
@@ -341,7 +888,7 @@
     "title": "Trump may have to go through Xi or Putin to reach Kim",
     "title_ja": "トランプ氏、金正恩氏との接触に習近平氏やプーチン氏の仲介が必要か",
     "summary_ja": [],
-    "reason_ja": "米朝関係の展望と、それを取り巻く中露の影響力の変化を理解できる。",
+    "reason_ja": "北東アジアの地政学的リスクと国際関係の変化を理解する一助。",
     "authors": [],
     "venue": "Nikkei Asia",
     "date": "2026-12-04",
@@ -370,9 +917,9 @@
     "tab": "japan",
     "section": null,
     "title": "Japan seeks to double corporate bonds to $1.9tn in move beyond bank lending",
-    "title_ja": "日本、社債市場を1.9兆ドルへ倍増させ銀行融資依存からの脱却を目指す",
+    "title_ja": "日本、社債市場を1.9兆ドルへ倍増計画　銀行融資依存からの脱却図る",
     "summary_ja": [],
-    "reason_ja": "日本の金融システム改革と企業財務の構造変化を把握できる。",
+    "reason_ja": "日本の金融市場構造の変化と資本市場改革の方向性を把握できる。",
     "authors": [],
     "venue": "Nikkei Asia",
     "date": "2026-12-04",
@@ -395,18 +942,18 @@
     "place": null
    },
    {
-    "id": "url:794883fe3a3de50d",
+    "id": "url:a5663e1be58d9b09",
     "kind": "news",
     "tab": "japan",
     "section": null,
-    "title": "トランプ氏、議会証言のフアン氏を擁護 「問題なければ調査は終了」",
+    "title": "トランプ氏、ヘグセス国防長官の｢仕事ぶりに満足｣ 交代検討を否定",
     "title_ja": null,
     "summary_ja": null,
     "reason_ja": null,
     "authors": [],
     "venue": "日本経済新聞",
     "date": "2026-12-04",
-    "url": "https://www.nikkei.com/article/DGXZQOGN03D7B0T01C26A2000000/",
+    "url": "https://www.nikkei.com/article/DGXZQOGN03CH30T01C26A2000000/",
     "doi": null,
     "arxiv_id": null,
     "abstract": "",
@@ -415,6 +962,37 @@
      "国際"
     ],
     "score": 7,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "ja",
+    "source": "rss",
+    "label": "有料・見出しのみ",
+    "headline_only": true,
+    "pinned": false,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "url:ea91663251d76e52",
+    "kind": "news",
+    "tab": "japan",
+    "section": null,
+    "title": "ビットコイン15%急落、5万ドル割れ迫る AIの暗号解読リスク浮上",
+    "title_ja": null,
+    "summary_ja": null,
+    "reason_ja": null,
+    "authors": [],
+    "venue": "日本経済新聞",
+    "date": "2026-12-04",
+    "url": "https://www.nikkei.com/article/DGXZQOGN03CVL0T01C26A2000000/",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "",
+    "tags": [
+     "経済",
+     "科学・技術"
+    ],
+    "score": 6,
     "author_group": null,
     "author_hits": null,
     "lang": "ja",
@@ -455,6 +1033,36 @@
     "pinned": false,
     "period": null,
     "place": null
+   },
+   {
+    "id": "url:786b60cbd981dc29",
+    "kind": "news",
+    "tab": "japan",
+    "section": null,
+    "title": "NYダウ反落100ドル安 AIによるセキュリティー懸念、金融株に売り",
+    "title_ja": null,
+    "summary_ja": null,
+    "reason_ja": null,
+    "authors": [],
+    "venue": "日本経済新聞",
+    "date": "2026-12-04",
+    "url": "https://www.nikkei.com/article/DGXZQOFL040310U6A201C2000000/",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "",
+    "tags": [
+     "経済"
+    ],
+    "score": 5,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "ja",
+    "source": "rss",
+    "label": "有料・見出しのみ",
+    "headline_only": true,
+    "pinned": false,
+    "period": null,
+    "place": null
    }
   ],
   "signals": [
@@ -466,11 +1074,11 @@
     "title": "Intellectual Debt After Generative AI",
     "title_ja": "生成AI時代における「知的負債」",
     "summary_ja": [
-     "ウォード・カニンガムが提唱した「技術的負債」は、理解をコードに還元することで返済されるという概念だった。",
-     "ジョナサン・ジットレインは、仕組みを理解せず実用性を優先する傾向を「知的負債」と呼び、機械学習の普及で加速すると警告した。",
-     "生成AIの普及により、学生の論文や分析報告書が「理解」を伴わない成果物となることで、文化的な理解のあり方が変容している。"
+     "技術的負債（technical debt）の概念を提唱したカニンガムは、理解を伴わない開発が将来の修正コストを生むと警告した。",
+     "法学者のジットレインは、仕組みが不明なまま実用性を優先する傾向を「知的負債（intellectual debt）」と呼び、AIに適用した。",
+     "生成AIの普及により、学生の論文や分析報告書が「理解」を伴わずに生成される文化的なリスクが急速に高まっている。"
     ],
-    "reason_ja": "AIがもたらす「理解なき成果」が社会に与える長期的影響を考察できるため。",
+    "reason_ja": "AIがもたらす「理解の欠如」という構造的課題を深く考察できます。",
     "authors": [],
     "venue": "Noema",
     "date": "2026-12-03",
@@ -500,13 +1108,13 @@
     "tab": "signals",
     "section": null,
     "title": "The myth of the shutdown-proof satellite network",
-    "title_ja": "「遮断不能な衛星ネットワーク」という神話",
+    "title_ja": "衛星インターネットは「遮断不能」という神話",
     "summary_ja": [
-     "衛星インターネットは、地上のインフラを制御する政府による通信遮断の影響を受けないとしばしば説明される。",
-     "しかし、衛星通信も完全に地上から独立しているわけではなく、実際には遮断が不可能であるという認識は直感的な誤解に近い。",
-     "衛星ネットワークの脆弱性や、地上のインフラとの依存関係を再考し、その技術的限界と政治的現実を明らかにする。"
+     "衛星インターネットは地上インフラに依存しないため、政府による通信遮断（shutdown）に強いと一般に信じられている。",
+     "しかし、実際には地上局や端末の管理、電波妨害などを通じて、国家権力が衛星通信を制御・遮断する手法は存在する。",
+     "「遮断不能」という直感的な理解は神話に過ぎず、物理的なインフラとしての脆弱性や地政学的な制約を直視する必要がある。"
     ],
-    "reason_ja": "衛星通信の地政学的リスクと技術的限界について、通説を覆す視点を得られる。",
+    "reason_ja": "通信の自由を支える技術の限界と、地政学的な現実を理解する助けになります。",
     "authors": [],
     "venue": "Rest of World",
     "date": "2026-12-03",
@@ -535,13 +1143,13 @@
     "tab": "signals",
     "section": null,
     "title": "A people’s history of cement",
-    "title_ja": "セメントの民衆史：カリフォルニア州ダベンポートの記憶",
+    "title_ja": "セメントの民衆史：ある企業城下町の記憶",
     "summary_ja": [
-     "カリフォルニア州ダベンポートは、セメント産業によって栄えた町であり、その歴史は地域の伝説やアーカイブ映像に刻まれている。",
-     "「魔法の粉」や「セメントの骨」といった比喩を用いながら、産業が地域社会の形成と変容に果たした役割を紐解く。",
-     "特定の産業が土地のアイデンティティをいかに構築し、人々の記憶の中に生き続けているかを映像作品として描き出す。"
+     "カリフォルニア州ダベンポートというセメント産業で栄えた町の歴史を、アーカイブ映像と地元の伝承を交えて描き出す。",
+     "「魔法の粉」や「セメントの骨」といった比喩を用い、産業が地域社会のアイデンティティをいかに形成したかを辿る。",
+     "特定の産業に依存して発展した町の興亡を通じて、近代化を支えた素材と人間との密接な関わりを浮き彫りにする。"
     ],
-    "reason_ja": "産業と地域コミュニティの密接な関係を、歴史的・文化的な視点から深く理解できる。",
+    "reason_ja": "産業遺産と地域文化の交差を、映像的な視点から深く味わえる読み物です。",
     "authors": [],
     "venue": "Aeon",
     "date": "2026-12-03",
@@ -565,28 +1173,28 @@
     "place": null
    },
    {
-    "id": "url:435608dee3f7ce36",
+    "id": "url:957ea9742b8be2dc",
     "kind": "news",
     "tab": "signals",
     "section": null,
-    "title": "Hungary’s artists deserve more freedom – not just a repackaged version of the government’s rule over culture",
-    "title_ja": "ハンガリーの芸術家に真の自由を：文化支配の再編を超えて",
+    "title": "Should women be kings?",
+    "title_ja": "女性は「王」になるべきか：危機の時代のリーダーシップ",
     "summary_ja": [
-     "オルバン政権下のハンガリーでは、芸術助成金が政府の管理下に置かれ、保守的な国家ビジョンに沿った活動が優遇されてきた。",
-     "新政権は助成制度の改革を提案しているが、依然として大臣が決定を覆す権限を保持しており、真の独立性には懸念が残る。",
-     "文化予算を通じた政治的介入の歴史を振り返り、芸術の自由を確保するために必要な制度的改革のあり方を問い直す。"
+     "歴史的な王権は武力による支配を前提とした男性中心の構造として構築されてきたが、女性の指導者は異なる手法で導いてきた。",
+     "現代が直面する複雑な諸危機を乗り越えるためには、従来の力による支配とは異なる、女性的なリーダーシップが求められている。",
+     "権力のあり方そのものを問い直し、現代社会に適した新しい統治の形を模索するための歴史的・社会的な考察を提示する。"
     ],
-    "reason_ja": "政治権力と文化芸術の緊張関係、および民主的な制度改革の難しさを学べる。",
+    "reason_ja": "現代のリーダーシップ論を、ジェンダーと歴史の視点から再考できます。",
     "authors": [],
-    "venue": "Monocle",
+    "venue": "Aeon",
     "date": "2026-12-03",
-    "url": "https://monocle.com/affairs/peter-magyar-hungary-culture-funding-reform/",
+    "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
     "doi": null,
     "arxiv_id": null,
-    "abstract": "During recently ousted prime minister Viktor Orbán’s 16 years in power, independent theatre companies lost grants and Budapest’s University of Theatre and Film Arts was placed under government-appointed trustees. Hungary’s new leadership has promised change. In November, Péter Magyar’s Tisza Party published proposals to change how arts funding is awarded, presenting an opportunity to give artists more freedom. These reforms would help to show how much influence the administration is willing to surrender. Hungary’s culture wars have been fought partly through public institutions and their budgets. Orbán’s government promoted a conservative vision of national arts, giving selected organisations influence over funding bodies and exhibition spaces. For audiences, those decisions helped to shape which artists and interpretations of Hungary’s history reached a gallery or museum. According to reports, Balázs Hankó asked the theatre panel of the National Cultural Fund (NKA) – an organisation that supports art and literature through funding drawn from lottery taxes and copyright revenues – to reconsider its grant decisions in 2024. The move showed how the then culture minister could influence what audiences saw without formally banning a performance. The panel subsequently withdrew support from certain independent companies and two members resigned. Tough act: Hungary’s government should put cultural freedom centre stage ( Image: Julia Sellman ) The Hungarian Academy of Arts also helped to decide which artists beyond its own membership received support. Orbán’s government elevated the organisation to a public body in 2011 and later gave it guaranteed seats in the NKA groups that decide how grants are distributed. November’s proposed legislation would remove those reserved seats and give professional bodies a greater say on grant panels. Culture minister Zoltán Tarr has separately announced that the share of NKA support that he can allocate directly will fall from about 20 per cent to five per cent from 2027. While these are welcome steps, the proposed reform would still allow ministers to intervene in funding decisions. As it stands, the government still appoints panel chairs. Then, after a committee votes, the culture minister has a chance to annul that decision or send it back for reconsideration. Even if he distributes less money personally, he can still block grants approved by professional panels, which should be free to fund artists whose work challenges the government. On 30 November, Tarr halted a separate performing-arts support scheme worth almost Ft3bn (€8.1m) following criticism over its transparency. State secretary for culture Ervin Nagy offered his resignation, which Magyar declined. The ministry said that no money had been paid out and that a new application process would follow in 2027: a welcome correction for artists who should not have to rely on a minister recognising the process’s failings after decisions have been made. Public investment should allow creatives to take risks, including challenging the government that supports them. Magyar’s administration should publish funding criteria before applications open, explain decisions and protect professional assessments from government interference. Replacing Orbán’s preferred artists with a new set would change the beneficiaries, while leaving political patronage intact. Hungary’s artists deserve financial support – just without the political script that traditionally comes with it. The post Hungary’s artists deserve more freedom – not just a repackaged version of the government’s rule over culture appeared first on Monocle .",
+    "abstract": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on Aeon",
     "tags": [
-     "カルチャー",
-     "社会"
+     "社会",
+     "アイデア"
     ],
     "score": 7,
     "author_group": null,
@@ -600,28 +1208,28 @@
     "place": null
    },
    {
-    "id": "url:957ea9742b8be2dc",
+    "id": "url:435608dee3f7ce36",
     "kind": "news",
     "tab": "signals",
     "section": null,
-    "title": "Should women be kings?",
-    "title_ja": "女性は「王」になるべきか：力による支配を超えたリーダーシップ",
+    "title": "Hungary’s artists deserve more freedom – not just a repackaged version of the government’s rule over culture",
+    "title_ja": "ハンガリーの芸術に真の自由を：文化政策の刷新と課題",
     "summary_ja": [
-     "伝統的な王座は武力による支配を前提とした男性中心の構造として築かれてきたが、女性の指導者はそれとは異なる手法で導いてきた。",
-     "現代の複合的な危機に直面する中で、従来の力による支配モデルではない、女性的なリーダーシップの必要性が高まっている。",
-     "歴史的な権力構造を再考し、現代社会が求める新しい統治のあり方と、そこにおける女性の役割を考察する。"
+     "オルバン政権下のハンガリーでは、政府が芸術基金や大学を統制し、保守的な国家観に沿った文化活動のみを優遇してきた。",
+     "新たな指導部は芸術支援の選考プロセスから政治的影響を排除する改革案を提示し、文化的な自由の回復を目指している。",
+     "しかし、大臣による決定の無効化権限が残るなど、政治が表現の自由に介入する余地は依然として完全には払拭されていない。"
     ],
-    "reason_ja": "現代の危機を乗り越えるための、新しいリーダーシップのあり方を歴史的視点から探れる。",
+    "reason_ja": "政治と文化の緊張関係と、民主的な文化支援の難しさを学べる事例です。",
     "authors": [],
-    "venue": "Aeon",
+    "venue": "Monocle",
     "date": "2026-12-03",
-    "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+    "url": "https://monocle.com/affairs/peter-magyar-hungary-culture-funding-reform/",
     "doi": null,
     "arxiv_id": null,
-    "abstract": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on Aeon",
+    "abstract": "During recently ousted prime minister Viktor Orbán’s 16 years in power, independent theatre companies lost grants and Budapest’s University of Theatre and Film Arts was placed under government-appointed trustees. Hungary’s new leadership has promised change. In November, Péter Magyar’s Tisza Party published proposals to change how arts funding is awarded, presenting an opportunity to give artists more freedom. These reforms would help to show how much influence the administration is willing to surrender. Hungary’s culture wars have been fought partly through public institutions and their budgets. Orbán’s government promoted a conservative vision of national arts, giving selected organisations influence over funding bodies and exhibition spaces. For audiences, those decisions helped to shape which artists and interpretations of Hungary’s history reached a gallery or museum. According to reports, Balázs Hankó asked the theatre panel of the National Cultural Fund (NKA) – an organisation that supports art and literature through funding drawn from lottery taxes and copyright revenues – to reconsider its grant decisions in 2024. The move showed how the then culture minister could influence what audiences saw without formally banning a performance. The panel subsequently withdrew support from certain independent companies and two members resigned. Tough act: Hungary’s government should put cultural freedom centre stage ( Image: Julia Sellman ) The Hungarian Academy of Arts also helped to decide which artists beyond its own membership received support. Orbán’s government elevated the organisation to a public body in 2011 and later gave it guaranteed seats in the NKA groups that decide how grants are distributed. November’s proposed legislation would remove those reserved seats and give professional bodies a greater say on grant panels. Culture minister Zoltán Tarr has separately announced that the share of NKA support that he can allocate directly will fall from about 20 per cent to five per cent from 2027. While these are welcome steps, the proposed reform would still allow ministers to intervene in funding decisions. As it stands, the government still appoints panel chairs. Then, after a committee votes, the culture minister has a chance to annul that decision or send it back for reconsideration. Even if he distributes less money personally, he can still block grants approved by professional panels, which should be free to fund artists whose work challenges the government. On 30 November, Tarr halted a separate performing-arts support scheme worth almost Ft3bn (€8.1m) following criticism over its transparency. State secretary for culture Ervin Nagy offered his resignation, which Magyar declined. The ministry said that no money had been paid out and that a new application process would follow in 2027: a welcome correction for artists who should not have to rely on a minister recognising the process’s failings after decisions have been made. Public investment should allow creatives to take risks, including challenging the government that supports them. Magyar’s administration should publish funding criteria before applications open, explain decisions and protect professional assessments from government interference. Replacing Orbán’s preferred artists with a new set would change the beneficiaries, while leaving political patronage intact. Hungary’s artists deserve financial support – just without the political script that traditionally comes with it. The post Hungary’s artists deserve more freedom – not just a repackaged version of the government’s rule over culture appeared first on Monocle .",
     "tags": [
-     "社会",
-     "アイデア"
+     "カルチャー",
+     "社会"
     ],
     "score": 6,
     "author_group": null,
@@ -644,11 +1252,11 @@
     "title": "Премии на российскую нефть ESPO в Китае с сентября снизились вдвое",
     "title_ja": "中国向けESPO原油のプレミアムが半減",
     "summary_ja": [
-     "S&Pグローバル傘下のプラッツによると、2027年1月渡しの中国向けESPO原油のプレミアムが低下した。",
-     "ICE取引所のブレント原油先物に対するプレミアムは、1バレルあたり11〜13ドルまで下落した。",
-     "11月中旬以降、プレミアムは2分の1以下に縮小しており、11月19日以降だけでも3ドル低下した。"
+     "S&Pグローバル傘下のプラッツによると、2027年1月渡しの中国向けESPO原油のプレミアムが急落した。",
+     "ICE取引所のブレント原油先物に対するプレミアムは、1バレルあたり11〜13ドルまで低下している。",
+     "11月中旬以降、プレミアムは半分以下に縮小しており、11月19日以降だけでも3ドル下落した。"
     ],
-    "reason_ja": "ロシア極東の石油輸出動向を把握する上で重要です。",
+    "reason_ja": "中国東北部へのエネルギー供給動向を把握する上で重要です。",
     "authors": [],
     "venue": "Коммерсантъ",
     "date": "2026-12-03",
@@ -673,6 +1281,41 @@
     "place": null
    },
    {
+    "id": "url:59de9aa5d0c31998",
+    "kind": "news",
+    "tab": "ruscn",
+    "section": null,
+    "title": "Содержание свинца в почве превысило норму в 360 раз — на предпринимателя завели дело",
+    "title_ja": "ハバロフスク地方で土壌の鉛汚染が基準値の360倍に",
+    "summary_ja": [
+     "ハバロフスク地方のホル村において、事業者が違法に廃棄物を投棄し、土壌汚染を引き起こした。",
+     "裁判所の判決や損害賠償命令が出された後も、事業者は汚染行為を継続していた。",
+     "この事態を受け、当局は当該事業者に対する刑事事件の立件に踏み切った。"
+    ],
+    "reason_ja": "ロシア極東の環境規制と行政対応の現状を知る資料です。",
+    "authors": [],
+    "venue": "DVhab.ru",
+    "date": "2026-12-03",
+    "url": "https://www.dvnovosti.ru/incidents/2026/12/03/199992/",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "Мужчина незаконно складировал отходы на участке в поселке Хор. Несмотря на решение суда и взыскание ущерба, он продолжил загрязнять землю.",
+    "tags": [
+     "アムール流域",
+     "環境"
+    ],
+    "score": 8,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "ru",
+    "source": "rss",
+    "label": "地元メディア（ハバロフスク）",
+    "headline_only": false,
+    "pinned": false,
+    "period": null,
+    "place": null
+   },
+   {
     "id": "url:01928b29dce8f4d7",
     "kind": "news",
     "tab": "ruscn",
@@ -680,11 +1323,11 @@
     "title": "Война. 1744-й день. Россия третьи сутки атакует Киев в дневное время. Под удары попали торговый центр, опера, библиотека и посольство Германии",
     "title_ja": "ロシア軍によるキエフへの連日の昼間攻撃",
     "summary_ja": [
-     "ロシア軍は3日連続でキエフに対し昼間の大規模攻撃を行い、死傷者が多数発生した。",
-     "国立オペラ劇場やドイツ大使館、医療図書館などの公共施設や商業施設が被害を受けた。",
-     "ドイツ政府はロシア大使を呼び出し抗議したが、外交ミッションの継続を表明した。"
+     "ロシア軍は3日連続でキエフに対し昼間の大規模攻撃を行い、死傷者が多数発生している。",
+     "国立オペラ劇場や科学医学図書館、ドイツ大使館などの重要施設が被害を受けた。",
+     "ドイツ政府はロシアの行為を非難し、駐独ロシア大使を呼び出し抗議の意を伝えた。"
     ],
-    "reason_ja": "ロシアの対外政策と国際情勢の緊張を理解する資料です。",
+    "reason_ja": "ロシアの対外政策と国際情勢の緊張度を測る指標となります。",
     "authors": [],
     "venue": "Meduza",
     "date": "2026-12-03",
@@ -694,7 +1337,7 @@
     "abstract": "«Медуза» с 24 февраля 2022 года в прямом эфире рассказывает о российско-украинской войне. Мы ежедневно публикуем ваши письма, потому что уверены: о войне нужно продолжать говорить. Поделитесь с нами мыслями о войне. Какие чувства вы испытываете? Как война влияет на вашу жизнь и ваше отношение к миру? Если у вас есть история, связанная с войной, — расскажите ее . Форма для обратной связи — в конце этой статьи. О том, что происходило в предыдущий день, можно прочитать здесь . Украина Российские войска третьи сутки подряд наносят массированные удары по Киеву в дневное время. За это время погибли не менее 20 человек, под удар попали здания Национальной оперы, научной медицинской библиотеки, посольства Германии и торговый центр. 1 декабря под ударом российских беспилотников находился Оболонский район Киева. Погибли пять человек, 62 пострадали. Повреждения получили жилые дома и одна из районных больниц. Атака 2 декабря стала еще более разрушительной: под удар попали сразу несколько районов, включая исторический центр города. Десять человек погибли , среди них — музыкант Национальной оперы Александр Мельник. Ранения получили 59 человек, включая двухлетнего ребенка. В момент удара в Национальной опере проходила репетиция. Несколько сотрудников получили ранения, здание повреждено — театр отменил ближайшие спектакли и приостановил продажу билетов. В ходе атаке 2 декабря также были повреждены здания Национальной научной медицинской библиотеки и посольства Германии. На следующий день, 3 декабря, удары по Киеву продолжились — под атаку попал торговый центр «Оазис» в Оболонском районе. Пять человек погибли . Среди погибших — 64-летний сотрудник Национальной оперетты Украины Геннадий Турпак . Что происходило в Киеве 2 декабря Россия весь день била по Киеву беспилотниками. Погибли десять человек. Один дрон взорвался в историческом центре города — возле посольства Германии Фотографии Из-за российской атаки в Киеве повреждено здание Национальной оперы Украины. Погиб музыкант Александр Мельник. Ближайшие спектакли отменены В посольстве Германии сообщили , что в результате атаки никто из сотрудников не пострадал. Дипмиссия усилит меры защиты и продолжит работу. Российского посла в Берлине вызвали в немецкий МИД. «Это недопустимое поведение со стороны России, и мы еще раз четко дадим это понять России», — заявил министр иностранных дел Йоханн Вадефуль. «Мы не поддадимся запугиванию. Мы также не позволим, чтобы нас выгнали из Украины», — добавил министр и пообещал, что Москву ждет «пропорциональный ответ». Министр обороны ФРГ Борис Писториус обратился к Владимиру Путину по-русски: «Это было опасно, это было провокационно, и это неприемлемо», — заявил он. Россия уже несколько раз призывала иностранных дипломатов покинуть Киев и отказаться от посещения Украины, чтобы не подвергать свою жизнь опасности. Один из таких призывов к эвакуации дипломатов МИД России выпустил всего за несколько часов до атаки 2 декабря, затронувшей посольство Германии. Несмотря на регулярные атаки, западные дипломаты продолжают работать в Киеве. В интервью The Guardian сотрудники дипмиссий рассказывали , что считают свое присутствие в городе политически и психологически важным для Украины, а потому намерены остаться в стране. При этом один из собеседников предположил, что рано или поздно в результате атаки погибнет один из дипломатов, после чего руководству его страны придется решать, как реагировать на атаку. Война в фотографиях. Последствия ударов по Киеву Сгоревшие автомобили в жилом районе Киева после удара 1 декабря 2026 года Спальня детского сада в Соломенском районе Киева после удара, 1 декабря 2026 года Спасатели разбирают завалы на балконе жилого дома, 2 декабря 2026 года Полицейские осматривают фрагмент беспилотника, 2 декабря 2026 года Обломок «Шахеда» в жилом районе Киева, 2 декабря 2026 года Горящие автомобили у здания Национальной оперы, 2 декабря 2026 года Раненая женщина обнимает свою дочь, 2 декабря 2026 года Пострадавшему при атаке оказывают помощь, 2 декабр",
     "tags": [
      "ロシア",
-     "中露関係"
+     "その他"
     ],
     "score": 7,
     "author_group": null,
@@ -708,18 +1351,54 @@
     "place": null
    },
    {
+    "id": "url:c6f12ca24ee33b26",
+    "kind": "news",
+    "tab": "ruscn",
+    "section": null,
+    "title": "打破惯例 特朗普G20峰会未邀IMF与世行掌门人",
+    "title_ja": "トランプ氏、G20サミットでIMF・世銀トップを招待せず",
+    "summary_ja": [
+     "トランプ氏はG20サミットにおいて、慣例を破りIMF（国際通貨基金）と世界銀行の総裁を招待しなかった。",
+     "この決定は国際金融機関との関係性において異例の対応として注目されている。",
+     "具体的な招待見送りの理由や背景については、現時点で詳細な説明はなされていない。"
+    ],
+    "reason_ja": "米国の対中政策や国際秩序の変化を追う研究者向けです。",
+    "authors": [],
+    "venue": "聯合早報",
+    "date": "2026-12-03",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11TU5XbzZkU0gzSEtIdWUzVGx0bTNvUUE5LWZKWjMtdVhsa3VLMHlHWUpRZnlRRF9jeXQ2SEZQTlpRWTUxX1RVTzQ5ZEdxQWFjMEJPRHZLUm1nSWs3b0xWZFhGeEJ3eTFJYTA0?oc=5",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "打破惯例 特朗普G20峰会未邀IMF与世行掌门人 联合早报",
+    "tags": [
+     "中露関係",
+     "ロシア",
+     "中国"
+    ],
+    "score": 7,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "zh",
+    "source": "rss",
+    "label": "シンガポール紙",
+    "headline_only": false,
+    "pinned": false,
+    "period": null,
+    "place": null
+   },
+   {
     "id": "url:c5991abda8b52c7b",
     "kind": "news",
     "tab": "ruscn",
     "section": null,
     "title": "AP: правительство США заработает свыше $3,5 млрд на покупке активов ЛУКОЙЛа",
-    "title_ja": "米国政府、ルクオイルの海外資産買収で35億ドル超の利益見込み",
+    "title_ja": "米政府、ルクオイルの海外資産買収で35億ドル超の利益見込み",
     "summary_ja": [
      "米国際開発金融公社（DFC）がルクオイルの海外資産買収コンソーシアムに参加した。",
-     "同社はルクオイルの国際事業において17.5%の株式を取得する可能性がある。",
-     "AP通信によると、この取引により米国政府は35億ドル以上の利益を得る見通しである。"
+     "同社はルクオイルの国際事業の17.5%の株式を取得する可能性がある。",
+     "AP通信によると、この取引により米政府は35億ドル以上の利益を得る見通しである。"
     ],
-    "reason_ja": "ロシア企業の海外資産再編と米国の関与を示す事例です。",
+    "reason_ja": "ロシアのエネルギー企業に対する米国の制裁・関与の動向です。",
     "authors": [],
     "venue": "Коммерсантъ",
     "date": "2026-12-04",
@@ -748,13 +1427,13 @@
     "tab": "ruscn",
     "section": null,
     "title": "Axios: советники трех стран Европы приехали в США на переговоры по Украине",
-    "title_ja": "欧州3カ国の安全保障担当者が訪米しウクライナ情勢を協議",
+    "title_ja": "欧州3カ国の安全保障顧問が訪米、ウクライナ情勢を協議",
     "summary_ja": [
-     "フランス、ドイツ、英国の国家安全保障担当者がワシントンを訪問した。",
-     "ウクライナ情勢および将来的な欧州とロシア間の安全保障枠組みについて協議した。",
-     "Axiosが情報筋の話として報じたもので、欧州側の対露戦略の調整が示唆される。"
+     "フランス、ドイツ、英国の国家安全保障顧問がワシントンを訪問した。",
+     "ウクライナ情勢および欧州とロシア間の将来的な安全保障の枠組みについて協議した。",
+     "この協議は、欧州の安全保障環境の変化に対応するための調整の一環とみられる。"
     ],
-    "reason_ja": "ロシアを巡る欧米の外交方針の動向を確認できます。",
+    "reason_ja": "ロシアと欧州の安全保障関係の行方を知る上で重要です。",
     "authors": [],
     "venue": "Коммерсантъ",
     "date": "2026-12-04",
@@ -783,13 +1462,13 @@
     "tab": "ruscn",
     "section": null,
     "title": "В Сербии двух россиян заподозрили в отмывании 272 миллионов евро через криптовалюты",
-    "title_ja": "セルビアでロシア人2人を暗号資産によるマネーロンダリング容疑で逮捕",
+    "title_ja": "セルビアでロシア人2人を逮捕、仮想通貨による2億7200万ユーロのマネーロンダリング容疑",
     "summary_ja": [
-     "ドイツ当局の要請に基づき、ベオグラードでロシア人2人が逮捕された。",
-     "容疑者らはダークネットやテレグラムで宣伝していた暗号資産プラットフォームを運営していた。",
-     "同プラットフォームを通じて計2億7200万ユーロが洗浄された疑いがある。"
+     "ベオグラードで、仮想通貨プラットフォームを悪用した資金洗浄の疑いでロシア人2人が逮捕された。",
+     "ドイツ当局の捜査要請に基づくもので、総額2億7200万ユーロが洗浄されたとみられる。",
+     "容疑者らはダークネットやテレグラムで「Seva」というプラットフォームを運営していた。"
     ],
-    "reason_ja": "ロシア関連の金融犯罪と国際的な捜査協力の動向です。",
+    "reason_ja": "ロシアの制裁回避手段や国際的な捜査網の現状を示します。",
     "authors": [],
     "venue": "Meduza",
     "date": "2026-12-03",
@@ -813,53 +1492,18 @@
     "place": null
    },
    {
-    "id": "url:2455f7282519eba4",
-    "kind": "news",
-    "tab": "ruscn",
-    "section": null,
-    "title": "【交易簿】万字拆解Anthropic招股书：“芯片美元”来了，股价为何4天破发？",
-    "title_ja": "Anthropicの新規株式公開と株価下落の分析",
-    "summary_ja": [
-     "AI企業Anthropicの目論見書を詳細に分析し、市場の反応を検証した。",
-     "「チップ・ドル（AI半導体関連の資金）」の流入が注目されている。",
-     "上場から4日間で株価が公開価格を割り込んだ要因について考察している。"
-    ],
-    "reason_ja": "中国のテック市場におけるAI投資動向の参考になります。",
-    "authors": [],
-    "venue": "財新 Caixin",
-    "date": "2026-12-03",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IYnAtOTl3cTNHZFktRWVEdFZHUXVicXZoWlBkQ0l5VURCOUI0V1htaHdleVloNjRCcHAyVVBSWlBiVk1CNTRtVGVydlNlYmV3d19iQVlLYkJkTExnUFFkYk1zOA?oc=5",
-    "doi": null,
-    "arxiv_id": null,
-    "abstract": "【交易簿】万字拆解Anthropic招股书：“芯片美元”来了，股价为何4天破发？ 财新数据",
-    "tags": [
-     "中国",
-     "経済・資源"
-    ],
-    "score": 6,
-    "author_group": null,
-    "author_hits": null,
-    "lang": "zh",
-    "source": "rss",
-    "label": "民間・経済",
-    "headline_only": false,
-    "pinned": false,
-    "period": null,
-    "place": null
-   },
-   {
     "id": "url:121a3df123ccc782",
     "kind": "news",
     "tab": "ruscn",
     "section": null,
     "title": "【华尔街原声】OpenAI首席经济学家：AI生产率效应或两年内显现",
-    "title_ja": "OpenAI首席エコノミストが語るAIの生産性向上効果",
+    "title_ja": "OpenAI首席エコノミスト：AIによる生産性向上効果は2年以内に顕在化",
     "summary_ja": [
-     "OpenAIの首席エコノミストがAI技術による生産性への影響について見解を示した。",
-     "AI導入による経済的な生産性向上効果は、今後2年以内に顕在化する可能性がある。",
-     "技術革新が労働市場や産業構造に与える影響についての分析である。"
+     "OpenAIの首席エコノミストは、AIがもたらす生産性向上の効果が2年以内に現れるとの見通しを示した。",
+     "AI技術の導入が経済活動や労働生産性に与える影響が、短期間で具体化すると予測している。",
+     "この予測は、AIの社会実装が加速する中での経済的インパクトを強調するものとなっている。"
     ],
-    "reason_ja": "AI技術が経済に与える影響を追う研究に有用です。",
+    "reason_ja": "中国の技術開発戦略と比較する上で有益な情報です。",
     "authors": [],
     "venue": "財新 Caixin",
     "date": "2026-12-03",
@@ -888,13 +1532,13 @@
     "tab": "ruscn",
     "section": null,
     "title": "今日开盘：两市双双低开 沪指跌幅0.27%",
-    "title_ja": "中国株式市場の寄り付き状況",
+    "title_ja": "中国株式市場：上海・深セン両市場は揃って下落スタート",
     "summary_ja": [
-     "中国の主要な株式市場は、両指数ともに下落して取引を開始した。",
-     "上海総合指数（滬指）は、前日比0.27%安で寄り付いた。",
-     "市場の低調な滑り出しが示されており、投資家心理の冷え込みが懸念される。"
+     "中国の上海および深センの両株式市場が、揃って下落して取引を開始した。",
+     "上海総合指数（SSE Composite Index）は、前日比0.27％安で推移した。",
+     "市場の動向を伝える財新（Caixin）の速報により、朝方の値動きが明らかになった。"
     ],
-    "reason_ja": "中国東北部の経済環境を左右する市場動向です。",
+    "reason_ja": "中国経済の現状把握に役立つ市場動向のため。",
     "authors": [],
     "venue": "財新 Caixin",
     "date": "2026-12-03",
@@ -918,25 +1562,25 @@
     "place": null
    },
    {
-    "id": "url:f57ac90659784d67",
+    "id": "url:25db926c0c1c2d9e",
     "kind": "news",
     "tab": "ruscn",
     "section": null,
-    "title": "DeepSeek开源生产级昇腾推理代码",
-    "title_ja": "DeepSeekが昇騰（Ascend）向けの本番環境用推論コードをオープンソース化",
+    "title": "T早报｜黄仁勋现身英伟达GTC大会；美通过法案要求数据中心承担新增电力成本；华为鸿蒙终端设备数量破亿",
+    "title_ja": "テック系朝刊：エヌビディアGTC大会、米データセンター電力規制、ファーウェイ鴻蒙OS",
     "summary_ja": [
-     "DeepSeekは、ファーウェイのAIチップ「昇騰（Ascend）」に対応した本番環境向けの推論コードを公開した。",
-     "この取り組みにより、中国国内のAIインフラ環境におけるDeepSeekモデルの導入と運用が加速すると見られる。",
-     "国産AIチップへの最適化が進むことで、ロシア等の周辺国における技術環境への影響も注視される。"
+     "エヌビディアのジェンスン・フアンCEOがGTC大会に登場し、注目を集めた。",
+     "米国でデータセンターに対し、新規電力コストの負担を義務付ける法案が可決された。",
+     "ファーウェイの独自OS「鴻蒙（HarmonyOS）」搭載端末数が1億台を突破した。"
     ],
-    "reason_ja": "中国のAIインフラの国産化動向を把握する上で重要な情報です。",
+    "reason_ja": "中国の技術動向と米中関係の参考になるため。",
     "authors": [],
-    "venue": "澎湃新聞",
+    "venue": "財新 Caixin",
     "date": "2026-12-03",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGbjE1ZjFzYnlDdWFVZVhLR3AwLUpQaFpJZmE4V1d6aDAwRWRoVm5zV1c4UDZyamlxZngyU2VxMDRwb2F3dlMwQTVUVERhOHh1WnVFVnhuVFpMMFo2ejZwRDgwY09hLWJwQzB5SEplcnRzdw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NU2hkMGhHVnBUOF83Y2hPZUh2T2lVYWdsbVdvMWs3eFY5bmZTTjhGYy11NkJadXpPLW1rUGRPaGFlQTc0MGJnV1JiNWpUMHRYWWdfZW5xT2pmV01vUXdSWmVPUzc?oc=5",
     "doi": null,
     "arxiv_id": null,
-    "abstract": "DeepSeek开源生产级昇腾推理代码 ThePaper.cn",
+    "abstract": "T早报｜黄仁勋现身英伟达GTC大会；美通过法案要求数据中心承担新增电力成本；华为鸿蒙终端设备数量破亿 财新",
     "tags": [
      "中国",
      "経済・資源"
@@ -946,78 +1590,7 @@
     "author_hits": null,
     "lang": "zh",
     "source": "rss",
-    "label": "国有系",
-    "headline_only": false,
-    "pinned": false,
-    "period": null,
-    "place": null
-   },
-   {
-    "id": "url:940c3c5d630fd8b2",
-    "kind": "news",
-    "tab": "ruscn",
-    "section": null,
-    "title": "增资落地！商汤注册资本增至210.5亿元，增幅近19%！",
-    "title_ja": "商湯集団（センスタイム）の登録資本金が約19％増の210.5億元に拡大",
-    "summary_ja": [
-     "AI大手の商湯集団（センスタイム）は、登録資本金を約19％増資し、210.5億元に引き上げたことを発表した。",
-     "今回の増資は、同社の財務基盤を強化し、AI技術開発および市場展開を加速させる狙いがある。",
-     "中国の主要AI企業の資本増強は、周辺地域におけるデジタル経済圏の拡大にも関連する可能性がある。"
-    ],
-    "reason_ja": "中国の主要AI企業の資本動向と影響力を確認できます。",
-    "authors": [],
-    "venue": "澎湃新聞",
-    "date": "2026-12-03",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGQzNpRU9kQkdSMzdEd1NtZ2tuMUd5Y19NYnFYZ195UlluZVJ0Q21Pd3RjTnk5b1lhVlpWbmkzR1dnRnJtU3VjMzJWUnhmQzNyQ2c2Q29iTkg3bHF1cFg1OQ?oc=5",
-    "doi": null,
-    "arxiv_id": null,
-    "abstract": "增资落地！商汤注册资本增至210.5亿元，增幅近19%！ ThePaper.cn",
-    "tags": [
-     "中国",
-     "経済・資源"
-    ],
-    "score": 6,
-    "author_group": null,
-    "author_hits": null,
-    "lang": "zh",
-    "source": "rss",
-    "label": "国有系",
-    "headline_only": false,
-    "pinned": false,
-    "period": null,
-    "place": null
-   },
-   {
-    "id": "url:c6f12ca24ee33b26",
-    "kind": "news",
-    "tab": "ruscn",
-    "section": null,
-    "title": "打破惯例 特朗普G20峰会未邀IMF与世行掌门人",
-    "title_ja": "トランプ氏、G20サミットでIMFと世界銀行のトップを招待せず",
-    "summary_ja": [
-     "トランプ氏は、開催予定のG20サミットにおいて、国際通貨基金（IMF）と世界銀行の総裁を招待しない方針を示した。",
-     "これは従来の慣例を打破する異例の措置であり、国際金融機関との関係性に変化が生じている。",
-     "米国の外交方針の転換は、中国やロシアを含む国際経済秩序の枠組みに影響を及ぼす可能性がある。"
-    ],
-    "reason_ja": "米国の外交方針転換が国際経済に与える影響を把握できます。",
-    "authors": [],
-    "venue": "聯合早報",
-    "date": "2026-12-03",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11TU5XbzZkU0gzSEtIdWUzVGx0bTNvUUE5LWZKWjMtdVhsa3VLMHlHWUpRZnlRRF9jeXQ2SEZQTlpRWTUxX1RVTzQ5ZEdxQWFjMEJPRHZLUm1nSWs3b0xWZFhGeEJ3eTFJYTA0?oc=5",
-    "doi": null,
-    "arxiv_id": null,
-    "abstract": "打破惯例 特朗普G20峰会未邀IMF与世行掌门人 联合早报",
-    "tags": [
-     "ロシア",
-     "中国",
-     "中露関係"
-    ],
-    "score": 6,
-    "author_group": null,
-    "author_hits": null,
-    "lang": "zh",
-    "source": "rss",
-    "label": "シンガポール紙",
+    "label": "民間・経済",
     "headline_only": false,
     "pinned": false,
     "period": null,
@@ -1029,13 +1602,13 @@
     "tab": "ruscn",
     "section": null,
     "title": "报告：中国游戏市场今年销售收入料突破3700亿元人民币",
-    "title_ja": "中国のゲーム市場、今年の売上高は3700億元を突破する見通し",
+    "title_ja": "報告書：中国ゲーム市場の年間売上高は3700億元を突破見通し",
     "summary_ja": [
-     "最新の報告書によると、中国のゲーム市場における今年の売上高は3700億人民元を超える見通しである。",
-     "市場の拡大は、デジタルコンテンツ産業の成長と、関連する技術開発の進展を反映している。",
-     "中国東北部を含む各地域のデジタル経済の動向を理解する上での重要な指標となる。"
+     "最新の報告書によると、中国のゲーム市場における年間売上高が予測された。",
+     "2026年の市場規模は3700億人民元を超える見通しであることが示された。",
+     "聯合早報が報じた内容に基づき、中国国内のエンターテインメント産業の成長が示唆される。"
     ],
-    "reason_ja": "中国のデジタル経済の成長規模とトレンドを把握できます。",
+    "reason_ja": "中国の消費市場と産業動向を把握するため。",
     "authors": [],
     "venue": "聯合早報",
     "date": "2026-12-03",
@@ -1057,31 +1630,66 @@
     "pinned": false,
     "period": null,
     "place": null
+   },
+   {
+    "id": "url:2af91b3efdcabf36",
+    "kind": "news",
+    "tab": "ruscn",
+    "section": null,
+    "title": "Задержанного корреспондента Первого канала собираются выдворить из США. Его посчитали «нелегальным мигрантом с криминальным прошлым»",
+    "title_ja": "ロシア第一チャンネルの特派員が米国で拘束、国外退去の可能性",
+    "summary_ja": [
+     "ロシア第一チャンネルのミハイル・アキンチェンコ特派員が米国で拘束された。",
+     "米国土安全保障省は、同氏を犯罪歴のある不法移民とみなし、国外退去手続きを進めている。",
+     "同氏は制裁対象メディアでの活動や過去の家庭内暴力容疑などが指摘されている。"
+    ],
+    "reason_ja": "米露関係の悪化とメディア規制の動向を知るため。",
+    "authors": [],
+    "venue": "Meduza",
+    "date": "2026-12-04",
+    "url": "https://meduza.io/news/2026/12/04/zaderzhannogo-korrespondenta-pervogo-kanala-sobirayutsya-vydvorit-iz-ssha-ego-poschitali-nelegalnym-migrantom-s-kriminalnym-proshlym",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "В отношении задержанного корреспондента российского Первого канала Михаила Акинченко рассматривают дело о выдворении из США, сообщили «Русской службе Би-би-си» в Министерстве внутренней безопасности Соединенных Штатов (DHS). Акинченко был задержан 2 декабря в Арлингтоне, штат Вирджиния, сотрудниками Службы расследований (HSI) министерства при содействии ФБР. До завершения разбирательства сотрудник Первого канала останется под стражей иммиграционной службы ICE. В DHS назвали Акинченко «нелегальным мигрантом с криминальным прошлым». Ведомство сообщило, что в феврале 2024 года полиция задержала корреспондента по обвинению в домашнем насилии в отношении его жены и малолетней дочери. Признали ли Акинченко в итоге виновным, DHS не уточнило. Кроме того, Акинченко работает на Первом канале, который находится под санкциями США. В DHS утверждают, что любое лицо в США, кто получает деньги от канала без лицензии Управления по контролю за иностранными активами (OFAC), нарушает законодательство о санкциях. При этом неясно, предъявили ли Акинченко обвинения в нарушении санкций. Сам он связывал задержание именно с этим. О задержании корреспондента Первого канала сообщило посольство России в США. В МИД РФ заявили, что задержание Акинченко — «очередное звено в давлении на российские СМИ». Миграционная политика США при Трампе Трамп обещал устроить самую масштабную депортацию нелегальных иммигрантов в истории США. И он очень-очень старается Цепочка решений, которые привели его к массовым протестам Весь год из США в РФ массово депортируют россиян, которые бежали туда от Путина и войны. На родине их встречают военные и полицейские Можно ли это как-то изменить? «Напоминает жизнь в России» Многие россияне бегут от репрессий — в США. Однако при Трампе их все чаще депортируют обратно в Россию. Мы поговорили с теми, кто пытается спастись от высылки",
+    "tags": [
+     "ロシア",
+     "その他"
+    ],
+    "score": 6,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "ru",
+    "source": "rss",
+    "label": "独立系（国外拠点）",
+    "headline_only": false,
+    "pinned": false,
+    "period": null,
+    "place": null
    }
   ],
   "art": [
    {
-    "id": "url:cbba3cd1fd25af77",
+    "id": "url:a13e6d8abd52776f",
     "kind": "news",
     "tab": "art",
     "section": null,
-    "title": "写真3/5｜東京都美術館 (Tokyo Metropolitan Art Museum) - 上野周辺/名所・有名スポット",
-    "title_ja": "東京都美術館",
+    "title": "日本最大のアートフェア「ART FAIR TOKYO",
+    "title_ja": "アートフェア東京",
     "summary_ja": [
-     "上野公園内に位置し、公募展や大規模な企画展を数多く開催する都立美術館です。",
-     "建築家・前川國男による設計で、歴史ある上野の文化施設群の象徴的存在です。",
-     "国内外の美術作品を幅広く紹介し、市民に親しまれるアートの拠点となっています。"
+     "日本最大規模を誇るアートフェアです。",
+     "国内外のギャラリーが参加し、現代アートから古美術まで幅広い作品が展示・販売されます。",
+     "アート市場の動向を把握し、コレクターや愛好家が交流する重要な機会となっています。"
     ],
-    "reason_ja": "上野で現代アートの企画展を探す際の定番スポットです。",
+    "reason_ja": "日本のアート市場の現状を知るのに最適です。",
     "authors": [],
-    "venue": "ファッションプレス",
-    "date": "2026-12-03",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PRVRvOVRJU2FxZGd6eVF3OTBGQzBPSHJvdEZnSzZfUjFDVWVYNktOdlc5a0R2MmhTSy1kcF9hU2RFNzJ5US1pRmxxUlA5RlhPbnNXZ0VUSFlTeWVvbERiZGtRQQ?oc=5",
+    "venue": "ニコニコニュース",
+    "date": "2026-12-01",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1USlAzZlRGcXJvRGRkUzkyaHhiMEtnbzBlZi1rTkh0U0UteTNLdHQtTElUR1BkZnkxVENJSFpGcjB3Ti1rZjhaTzJBLTU5SWdmS21yNQ?oc=5",
     "doi": null,
     "arxiv_id": null,
-    "abstract": "写真3/5｜東京都美術館 (Tokyo Metropolitan Art Museum) - 上野周辺/名所・有名スポット ファッションプレス",
+    "abstract": "日本最大のアートフェア「ART FAIR TOKYO ニコニコニュース",
     "tags": [
-     "美術館",
+     "市場・オークション",
      "日本の展覧会"
     ],
     "score": 8,
@@ -1089,42 +1697,7 @@
     "author_hits": null,
     "lang": "ja",
     "source": "rss",
-    "label": "行きつけ",
-    "headline_only": false,
-    "pinned": false,
-    "period": null,
-    "place": "東京都美術館（東京）"
-   },
-   {
-    "id": "url:68614aa84efb8bed",
-    "kind": "news",
-    "tab": "art",
-    "section": null,
-    "title": "地域レビュー（関東）：柴山陽生評「Under Commons Vol.2 - アクセスを仮設する -」（Art Center NEW）／「Fly to the Moon: 月をめぐる５つの物語」（原美術館 ARC）",
-    "title_ja": "地域レビュー：Under Commons Vol.2と月をめぐる5つの物語",
-    "summary_ja": [
-     "Art Center NEWで開催の「Under Commons Vol.2」と原美術館ARCの企画展を論評します。",
-     "原美術館ARCは、現代美術の先駆的なコレクションで知られる美術館の別館です。",
-     "柴山陽生氏による、現代の社会状況やテーマを掘り下げた鋭い批評が展開されます。"
-    ],
-    "reason_ja": "現代アートの批評的視点を養うのに最適なレビューです。",
-    "authors": [],
-    "venue": "美術手帖",
-    "date": "2026-12-03",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LU1NKczdOcjdKeHBGQktZT2JxS3JqeXhoWUtPMXdFaFRVYnBZRUxfN2VRN2pQVXRoc1h6WVJucGxCU1JnQzF2TUp5OV9oaEU3MWQ0WV9VaWtLUQ?oc=5",
-    "doi": null,
-    "arxiv_id": null,
-    "abstract": "地域レビュー（関東）：柴山陽生評「Under Commons Vol.2 - アクセスを仮設する -」（Art Center NEW）／「Fly to the Moon: 月をめぐる５つの物語」（原美術館 ARC） 美術手帖",
-    "tags": [
-     "日本の展覧会",
-     "批評・論考"
-    ],
-    "score": 8,
-    "author_group": null,
-    "author_hits": null,
-    "lang": "ja",
-    "source": "rss",
-    "label": "日本",
+    "label": "市場",
     "headline_only": false,
     "pinned": false,
     "period": null,
@@ -1136,13 +1709,13 @@
     "tab": "art",
     "section": null,
     "title": "【プレビュー】皇居三の丸尚蔵館グランドオープン記念特別展 「国宝 動植綵絵 いろどりの世界」 前半分のチケット発売は12月19日午前10時から 会期は2月4日から3月14日まで",
-    "title_ja": "国宝 動植綵絵 いろどりの世界",
+    "title_ja": "皇居三の丸尚蔵館グランドオープン記念特別展「国宝 動植綵絵 いろどりの世界」",
     "summary_ja": [
      "江戸時代の絵師・伊藤若冲による傑作「動植綵絵」を展示する特別展です。",
-     "皇居三の丸尚蔵館のグランドオープンを記念し、国宝の全貌を紹介します。",
-     "緻密な描写と鮮やかな色彩で知られる若冲の代表作を間近で鑑賞できます。"
+     "皇室ゆかりの美術品を収蔵する三の丸尚蔵館のグランドオープンを記念して開催されます。",
+     "緻密な描写と鮮やかな色彩で知られる若冲の代表作を間近で鑑賞できる貴重な機会です。"
     ],
-    "reason_ja": "日本美術の最高峰を体験できる貴重な機会です。",
+    "reason_ja": "日本美術の至宝を鑑賞できる必見の展覧会です。",
     "authors": [],
     "venue": "美術展ナビ",
     "date": "2026-12-03",
@@ -1171,13 +1744,13 @@
     "tab": "art",
     "section": null,
     "title": "【東京】『Session（セッション）』刊行記念「1980年代の雑誌展」",
-    "title_ja": "1980年代の雑誌展",
+    "title_ja": "『Session（セッション）』刊行記念「1980年代の雑誌展」",
     "summary_ja": [
-     "グラフィックデザイナー松田行正の著書刊行を記念した雑誌デザインの展覧会です。",
-     "杉浦康平のメソッドに影響を受けたデザイナーたちのサブカル雑誌を展示します。",
-     "80年代の「過剰」と「知」をテーマに、貴重な雑誌資料を直接手に取れます。"
+     "グラフィックデザイナー松田行正の著書刊行を記念した、80年代の雑誌デザイン展です。",
+     "杉浦康平のメソッドに影響を受けたデザイナーたちのサブカルチャー誌を中心に展示します。",
+     "「過剰」と「知」をテーマに、当時の先鋭的なエディトリアルデザインを実際に手に取れます。"
     ],
-    "reason_ja": "デザイン史とサブカルチャーの交差を学べます。",
+    "reason_ja": "デザイン史の熱気を感じられる貴重な展示です。",
     "authors": [],
     "venue": "artscape",
     "date": "2026-12-03",
@@ -1201,25 +1774,25 @@
     "place": "Book&Design（東京）"
    },
    {
-    "id": "url:12b1adf924373fa5",
+    "id": "url:7bbf4570a0f96814",
     "kind": "news",
     "tab": "art",
     "section": null,
-    "title": "写真8/12｜展覧会「デュフィ展」東京都美術館で2027年開催、“色と光”の画家が描く《電気の精》の原画など",
+    "title": "写真3/12｜展覧会「デュフィ展」東京都美術館で2027年開催、“色と光”の画家が描く《電気の精》の原画など",
     "title_ja": "デュフィ展",
     "summary_ja": [
-     "フランスの画家ラウル・デュフィの色彩豊かな作品を紹介する回顧展です。",
-     "デュフィは20世紀前半に活躍し、軽快な線と明るい色彩で独自の様式を確立しました。",
-     "巨大壁画《電気の精》の原画など、作家の代表的な世界観を堪能できます。"
+     "フランスの画家ラウル・デュフィの作品を紹介する展覧会です。",
+     "「色と光の画家」として知られ、軽快な筆致と鮮やかな色彩で近代フランス絵画を牽引しました。",
+     "代表作である巨大壁画《電気の精》の原画などが展示される予定です。"
     ],
-    "reason_ja": "近代美術の巨匠の色彩感覚を学べる展覧会です。",
+    "reason_ja": "色彩豊かな近代絵画の魅力を堪能できます。",
     "authors": [],
     "venue": "ファッションプレス",
     "date": "2026-12-04",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BMGlXYlV3dkFCT0VDOXNpUllMQjVFTnVURmIwaWdHQ0kxU2JCaFp0ZnhrakJybS1aeDZwdUxjYkhIWnd4MXdpQ2FTdll2b0FxN0pEX1Jtem5YelJibWZKQXR5VVd6R2dD?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SeWFGWlpWdTU2cGdrS05BazJ3TXJRbXlHSVd5MEUxRE5qZlJxdUdKVFhKak9sclNldUlPZ1lrLTdodlB3MnNhQmNWYkFfb0lpSkxzV2x5YzJ5QTZvQVlJeEFKYkpjTGlS?oc=5",
     "doi": null,
     "arxiv_id": null,
-    "abstract": "写真8/12｜展覧会「デュフィ展」東京都美術館で2027年開催、“色と光”の画家が描く《電気の精》の原画など ファッションプレス",
+    "abstract": "写真3/12｜展覧会「デュフィ展」東京都美術館で2027年開催、“色と光”の画家が描く《電気の精》の原画など ファッションプレス",
     "tags": [
      "美術館",
      "日本の展覧会"
@@ -1236,62 +1809,62 @@
     "place": "東京都美術館（東京）"
    },
    {
-    "id": "url:a13e6d8abd52776f",
+    "id": "url:3f339b07fe0b979f",
     "kind": "news",
     "tab": "art",
     "section": null,
-    "title": "日本最大のアートフェア「ART FAIR TOKYO",
-    "title_ja": "アートフェア東京",
+    "title": "The Arts Edit replay: Inside Christie's first fine art auction in Abu Dhabi",
+    "title_ja": "クリスティーズ初のアブダビ・ファインアートオークション",
     "summary_ja": [
-     "日本最大級の規模を誇る、現代アートを中心とした国際的なアートフェアです。",
-     "国内外のギャラリーが集結し、最新のアートマーケットの動向を確認できます。",
-     "若手から巨匠まで幅広い作家の作品が展示・販売される交流の場です。"
+     "世界的なオークションハウスであるクリスティーズが、アブダビで初めて開催した美術品競売です。",
+     "中東におけるアート市場の拡大と、国際的なアート取引の拠点の変化を象徴する出来事です。",
+     "どのような作品が取り扱われたのか、市場の動向を垣間見ることができます。"
     ],
-    "reason_ja": "現在のアート市場の潮流を把握するのに最適です。",
+    "reason_ja": "グローバルなアート市場の動向を知るために。",
     "authors": [],
-    "venue": "ニコニコニュース",
+    "venue": "The National",
     "date": "2026-12-01",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1USlAzZlRGcXJvRGRkUzkyaHhiMEtnbzBlZi1rTkh0U0UteTNLdHQtTElUR1BkZnkxVENJSFpGcjB3Ti1rZjhaTzJBLTU5SWdmS21yNQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdG9fRmFzUXlFOENPaUFFcmFsR3p2RnpqM2ZEWlo3dnpmNmtHOEJ4RFdBYl9jZm82endveHQ3akZFY0NneWNRWmRtaXE0UkRyTF9YWVJEblpzbEN4S0xnLUtNakt4V0h4SzRPbVpaNGlMRUx5RU51UHZzVUxlcVREVS1YM1Z2SmZmamV3VE11VmU2eVhrUGc?oc=5",
     "doi": null,
     "arxiv_id": null,
-    "abstract": "日本最大のアートフェア「ART FAIR TOKYO ニコニコニュース",
+    "abstract": "The Arts Edit replay: Inside Christie's first fine art auction in Abu Dhabi The National",
     "tags": [
-     "市場・オークション",
-     "日本の展覧会"
+     "市場・オークション"
     ],
     "score": 7,
     "author_group": null,
     "author_hits": null,
-    "lang": "ja",
+    "lang": "en",
     "source": "rss",
     "label": "市場",
     "headline_only": false,
     "pinned": false,
     "period": null,
-    "place": "東京国際フォーラム（東京）"
+    "place": null
    },
    {
-    "id": "url:159208936eb81726",
+    "id": "url:4b9a92cdbd767f9d",
     "kind": "news",
     "tab": "art",
     "section": null,
-    "title": "【東京都美術館】広報誌最新号（No.484）発行！開館100周年記念号！黒柳徹子さんと高橋館長のスペシャル対談を掲載",
-    "title_ja": "東京都美術館広報誌最新号",
+    "title": "「この指とまれ」で集まり、続けるために解散する。東京都美術館×東京藝大「とびらプロジェクト」に聞く、立場を超えて共創するチームのつくり方（熊谷香寿美さん・小牟田悠介さん）",
+    "title_ja": "東京都美術館×東京藝大「とびらプロジェクト」の共創チームづくり",
     "summary_ja": [
-     "東京都美術館の開館100周年を記念した広報誌の最新号が発行されました。",
-     "黒柳徹子と館長による対談を通じ、美術館の歴史と未来を振り返ります。",
-     "美術館の活動や今後の展望を知るための重要な資料となっています。"
+     "東京都美術館と東京藝術大学が連携し、アートを介したコミュニティ形成を目指すプロジェクトです。",
+     "「とびら」と呼ばれるアート・コミュニケーターが、立場を超えて対話を生み出しています。",
+     "美術館を拠点とした社会的なアート活動のあり方を学ぶことができます。"
     ],
-    "reason_ja": "美術館の背景知識を深めるのに役立ちます。",
+    "reason_ja": "美術館の新しい役割と可能性を学べます。",
     "authors": [],
-    "venue": "PR TIMES",
+    "venue": "WORK MILL",
     "date": "2026-12-03",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5INldqM3l6NEdhMno5czNMQURSdDU1TUJPZFUtQTRnTlZ6bmVIM0NLZXRMbHNNOXUzZXJLaUhYQ0ZEakVJMEJEQ1BRTi1ZRVZHTzRpVl92aEIxSXBqMFNia2NZS21kRUgtUXc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FSV8ySkU5bEpRS19MWXc1M3NhRmxIRWdOZWF6XzZQcHd2alZPMktXSDEzYmloTHZSdlNwNENLVGtENnppT3VwcnZ6SkMtcmdIQTZSc1NEZm9pZWZxc2VjRDBNekU?oc=5",
     "doi": null,
     "arxiv_id": null,
-    "abstract": "【東京都美術館】広報誌最新号（No.484）発行！開館100周年記念号！黒柳徹子さんと高橋館長のスペシャル対談を掲載 PR TIMES",
+    "abstract": "「この指とまれ」で集まり、続けるために解散する。東京都美術館×東京藝大「とびらプロジェクト」に聞く、立場を超えて共創するチームのつくり方（熊谷香寿美さん・小牟田悠介さん） WORK MILL",
     "tags": [
-     "美術館"
+     "美術館",
+     "その他"
     ],
     "score": 7,
     "author_group": null,
@@ -1312,11 +1885,11 @@
     "title": "第37回サンパウロ・ビエンナーレのテーマは「熱」。2027年9月に開幕へ",
     "title_ja": "第37回サンパウロ・ビエンナーレ",
     "summary_ja": [
-     "世界で最も歴史ある国際美術展の一つであるサンパウロ・ビエンナーレの次回予告です。",
-     "「熱」をテーマに掲げ、現代社会の課題や環境問題を考察する展示が期待されます。",
-     "世界各地から多様な作家が選出され、現代アートの最前線が提示されます。"
+     "ブラジルで開催される、南半球最大規模の国際現代美術展です。",
+     "「熱」をテーマに掲げ、世界各地から現代アーティストが参加する予定です。",
+     "現代アートの最前線や、グローバルな社会課題を反映した表現に触れられます。"
     ],
-    "reason_ja": "国際的な現代アートの動向を知る指標です。",
+    "reason_ja": "世界の現代アートの潮流を把握できます。",
     "authors": [],
     "venue": "美術手帖",
     "date": "2026-12-03",
@@ -1339,6 +1912,42 @@
     "place": null
    },
    {
+    "id": "url:68614aa84efb8bed",
+    "kind": "news",
+    "tab": "art",
+    "section": null,
+    "title": "地域レビュー（関東）：柴山陽生評「Under Commons Vol.2 - アクセスを仮設する -」（Art Center NEW）／「Fly to the Moon: 月をめぐる５つの物語」（原美術館 ARC）",
+    "title_ja": "関東のアートレビュー：Under Commonsと月をめぐる物語",
+    "summary_ja": [
+     "関東で開催中の展覧会に関する批評をまとめたレビュー記事です。",
+     "「Under Commons」や「Fly to the Moon」といった個別の展覧会について論じています。",
+     "専門家による視点を通して、現代アートの展示構成やコンセプトを深く理解できます。"
+    ],
+    "reason_ja": "展覧会の見方を深めるための批評です。",
+    "authors": [],
+    "venue": "美術手帖",
+    "date": "2026-12-03",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LU1NKczdOcjdKeHBGQktZT2JxS3JqeXhoWUtPMXdFaFRVYnBZRUxfN2VRN2pQVXRoc1h6WVJucGxCU1JnQzF2TUp5OV9oaEU3MWQ0WV9VaWtLUQ?oc=5",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "地域レビュー（関東）：柴山陽生評「Under Commons Vol.2 - アクセスを仮設する -」（Art Center NEW）／「Fly to the Moon: 月をめぐる５つの物語」（原美術館 ARC） 美術手帖",
+    "tags": [
+     "日本の展覧会",
+     "サブカル・アングラ",
+     "批評・論考"
+    ],
+    "score": 7,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "ja",
+    "source": "rss",
+    "label": "日本",
+    "headline_only": false,
+    "pinned": false,
+    "period": null,
+    "place": "Art Center NEW（東京）、原美術館 ARC（群馬）"
+   },
+   {
     "id": "url:4d0ce6171c8830e9",
     "kind": "news",
     "tab": "art",
@@ -1346,11 +1955,11 @@
     "title": "【プレビュー】「ザ・ベスト・オブ・山種コレクションⅡ」山種美術館で12月12日から 近代日本画の巨匠から気鋭の現代作家まで名品が一堂に",
     "title_ja": "ザ・ベスト・オブ・山種コレクションⅡ",
     "summary_ja": [
-     "日本画専門の山種美術館（東京）による開館60周年記念展です。",
-     "近代日本画の巨匠である東山魁夷や平山郁夫の作品を展示します。",
-     "現代日本画を牽引する千住博や山口晃の名品もあわせて紹介します。"
+     "日本画専門の山種美術館（東京）が所蔵する名品を紹介する開館60周年記念展です。",
+     "近代日本画の巨匠である東山魁夷や平山郁夫から、現代の千住博、山口晃までを網羅します。",
+     "伝統的な日本画の技法を継承しつつ、現代的な感性で再解釈する作家たちの作品を鑑賞できます。"
     ],
-    "reason_ja": "日本画の歴史と現代の展開を一度に学べます。",
+    "reason_ja": "日本画の歴史と現代の展開を一度に学べる好機です。",
     "authors": [],
     "venue": "美術展ナビ",
     "date": "2026-12-03",
@@ -1379,13 +1988,13 @@
     "tab": "art",
     "section": null,
     "title": "【開館60周年記念特別展4】 ザ・ベスト・オブ・山種コレクションⅡ ―東山魁夷、平山郁夫から千住博、山口晃へ",
-    "title_ja": "開館60周年記念特別展：ザ・ベスト・オブ・山種コレクションⅡ",
+    "title_ja": "ザ・ベスト・オブ・山種コレクションⅡ ―東山魁夷、平山郁夫から千住博、山口晃へ",
     "summary_ja": [
-     "山種美術館のコレクションから選りすぐりの名品を展示します。",
-     "東山魁夷や平山郁夫ら近代日本画の大家の作品が並びます。",
-     "現代作家の千住博や山口晃まで、日本画の系譜を辿ります。"
+     "山種美術館の開館60周年を記念し、コレクションの精華を辿る特別展の第4弾です。",
+     "風景画で知られる東山魁夷や平山郁夫といった巨匠の作品と、現代作家の対比が楽しめます。",
+     "現代日本画を牽引する千住博や、独自の視点で歴史を描く山口晃の作品も展示されます。"
     ],
-    "reason_ja": "日本画の主要な作家を網羅的に知る好機です。",
+    "reason_ja": "日本画の系譜を代表的な作家で辿れる展覧会です。",
     "authors": [],
     "venue": "美術展ナビ",
     "date": "2026-12-03",
@@ -1416,11 +2025,11 @@
     "title": "迷いを抱えたまま、未来へ。小舟『春の祭典』ほか『Idemitsu Art Award 2026』若手作家の現在地",
     "title_ja": "Idemitsu Art Award 2026：若手作家の現在地",
     "summary_ja": [
-     "若手作家の登竜門であるIdemitsu Art Awardの展覧会です。",
-     "応募数が前年比25％増となるなど、注目度が高まっています。",
-     "小舟ら新進気鋭の作家による現代アートの最新動向を紹介します。"
+     "若手作家の登竜門として知られる「Idemitsu Art Award」の最新の動向を伝える記事です。",
+     "今回は応募者数が前年比約25％増の911名に達し、若手アーティストの関心の高さが伺えます。",
+     "小舟による『春の祭典』など、現代の若手作家が抱える迷いや未来への視点に注目しています。"
     ],
-    "reason_ja": "次世代を担う若手作家の作品を先取りできます。",
+    "reason_ja": "次世代を担う若手作家の傾向を知るのに最適です。",
     "authors": [],
     "venue": "CINRA",
     "date": "2026-12-03",
@@ -1430,7 +2039,7 @@
     "abstract": "応募者数・応募作品数ともに前年から約25％増え、911名の作家から1,174作品が寄せられた。",
     "tags": [
      "作家",
-     "市場・オークション"
+     "その他"
     ],
     "score": 7,
     "author_group": null,
@@ -1451,11 +2060,11 @@
     "title": "Decision to fine Netflix over joke about Michelangelo’s David’s penis sets crucial precedent in era of AI, Accademia director says",
     "title_ja": "ミケランジェロのダヴィデ像を巡るNetflixへの罰金判決",
     "summary_ja": [
-     "イタリアの裁判所がNetflixに対し、ダヴィデ像のデジタル複製使用で罰金を命じました。",
-     "アカデミア美術館の館長は、オリジナル作品の権利保護の重要性を強調しています。",
-     "AI時代におけるデジタルコンテンツと著作権のあり方に一石を投じる判決です。"
+     "Netflixがダヴィデ像のデジタル再現をジョークに使用したことに対し、罰金判決が下されました。",
+     "アカデミア美術館の館長は、この判決がAI時代におけるオリジナル作品の権利保護に重要だと述べています。",
+     "文化財のデジタル利用と著作権・肖像権の境界線が問われる象徴的な事例となっています。"
     ],
-    "reason_ja": "アートとテクノロジーの法的課題がわかります。",
+    "reason_ja": "アートとテクノロジーの法的課題を学べます。",
     "authors": [],
     "venue": "The Art Newspaper",
     "date": "2026-12-03",
@@ -1486,11 +2095,11 @@
     "title": "Design Miami: Marine life, mailboxes and musical furniture",
     "title_ja": "デザイン・マイアミ：日常の形に宿る革新的なアイデア",
     "summary_ja": [
-     "世界的なデザインフェア「デザイン・マイアミ」が開催されました。",
-     "海洋生物や郵便受けなど、身近なモチーフを再解釈した作品が並びます。",
-     "家具やプロダクトデザインにおける現代の創造的な試みを紹介します。"
+     "世界的なデザインフェア「デザイン・マイアミ」の最新エディションに関するレポートです。",
+     "海洋生物や郵便受けなど、身近なモチーフを再解釈した家具やデザイン作品が展示されています。",
+     "機能性と芸術性を兼ね備えた、現代デザインの最前線にあるユニークな試みが紹介されています。"
     ],
-    "reason_ja": "最新のデザインのトレンドを把握できます。",
+    "reason_ja": "現代デザインのトレンドを把握するのに役立ちます。",
     "authors": [],
     "venue": "The Art Newspaper",
     "date": "2026-12-03",
@@ -1499,7 +2108,8 @@
     "arxiv_id": null,
     "abstract": "This year's edition of the design fair reveals the novel ideas contained in familiar forms",
     "tags": [
-     "市場・オークション"
+     "市場・オークション",
+     "その他"
     ],
     "score": 7,
     "author_group": null,
@@ -1520,11 +2130,11 @@
     "title": "Luis Manuel Otero Alcántara celebrates his newfound freedom at Art Basel",
     "title_ja": "ルイス・マヌエル・オテロ・アルカンタラがアート・バーゼルでパフォーマンス",
     "summary_ja": [
-     "亡命中のキューバ人アーティスト、オテロ・アルカンタラがアート・バーゼルに登場しました。",
-     "19世紀の軍人の衣装を纏い、英雄という概念を問うパフォーマンスを行いました。",
-     "社会的なメッセージを込めた現代アートの表現手法を提示しています。"
+     "キューバ出身のアーティスト、ルイス・マヌエル・オテロ・アルカンタラがアート・バーゼルに登場しました。",
+     "19世紀の軍服を纏い、「英雄」という概念をテーマにしたパフォーマンスを展開しました。",
+     "政治的抑圧を経て自由を得た作家が、自身の身体を通して社会的なメッセージを発信しています。"
     ],
-    "reason_ja": "国際的なアートフェアの熱気と表現の今を知れます。",
+    "reason_ja": "現代アートの政治的側面に関心がある方へ。",
     "authors": [],
     "venue": "The Art Newspaper",
     "date": "2026-12-03",
@@ -1533,8 +2143,8 @@
     "arxiv_id": null,
     "abstract": "Dressed as a 19th-century military leader, the exiled Cuban artist took his performance work on the concept of the hero around the fair",
     "tags": [
-     "作家",
-     "市場・オークション"
+     "海外の展覧会",
+     "作家"
     ],
     "score": 7,
     "author_group": null,
@@ -1545,7 +2155,7 @@
     "headline_only": false,
     "pinned": false,
     "period": null,
-    "place": "アート・バーゼル（マイアミ）"
+    "place": "アート・バーゼル（バーゼル）"
    },
    {
     "id": "url:2a869764c6cbc395",
@@ -1553,13 +2163,13 @@
     "tab": "art",
     "section": null,
     "title": "Bennett College Elicits Controversy in Sale of Aaron Douglas Painting of Harriet Tubman",
-    "title_ja": "アーロン・ダグラスによるハリエット・タブマンの絵画売却を巡る議論",
+    "title_ja": "ベネット大学によるアーロン・ダグラスの絵画売却が物議を醸す",
     "summary_ja": [
-     "ハーレム・ルネサンスを代表する画家アーロン・ダグラスの作品が売却されました。",
-     "描かれたのは奴隷解放運動家ハリエット・タブマンの象徴的な肖像です。",
-     "歴史的な黒人大学が資金調達のために名画を手放したことに議論が起きています。"
+     "歴史的黒人大学であるベネット大学が、所蔵するアーロン・ダグラスの絵画を売却しました。",
+     "売却されたのは、地下鉄道の指導者ハリエット・タブマンを描いた歴史的に重要な作品です。",
+     "ハーレム・ルネサンスを代表する作家の作品が、大学の資金難を理由に売却されたことに議論が起きています。"
     ],
-    "reason_ja": "美術品売却と歴史的価値の議論を追えます。",
+    "reason_ja": "美術館の収蔵品売却と倫理的議論を追えます。",
     "authors": [],
     "venue": "Artforum",
     "date": "2026-12-03",
