@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "basis": {
   "authors": 38,
-  "feed_papers": 239
+  "feed_papers": 251
  },
  "items": [
   {
@@ -366,6 +366,46 @@
    "rank": 8
   },
   {
+   "id": "W3177243356",
+   "score": 41.5,
+   "n_authors": 20,
+   "n_feed": 1,
+   "cited_by_authors": [
+    "David McCarthy",
+    "Edi Karni",
+    "Eric Danan",
+    "Frank Cowell",
+    "Hun Chung",
+    "James E. Foster",
+    "John A. Weymark",
+    "Kaname Miyagishima",
+    "Kensei Nakamura",
+    "Kohei Kamaga",
+    "Koichi Tadenuma",
+    "Marc Fleurbaey",
+    "Marcus Pivato",
+    "Matthew D. Adler",
+    "Rolf Aaberge",
+    "Stéphane Zuber",
+    "Susumu Cato",
+    "Thibault Gajdos",
+    "Valentino Dardanoni",
+    "Walter Bossert"
+   ],
+   "title": "A Theory of Justice",
+   "year": 1971,
+   "type": "book",
+   "doi": "10.4159/9780674257689",
+   "venue": "Harvard University Press eBooks",
+   "authors": [
+    "John Rawls"
+   ],
+   "cited_by_count": 16401,
+   "abstract": "Though the revised edition of A Theory of Justice , published in 1999, is the definitive statement of John Rawls’s view, much of the extensive literature on his theory refers to the first edition. This reissue makes it once again available for scholars and serious students of Rawls’s work.",
+   "url": "https://doi.org/10.4159/9780674257689",
+   "rank": 9
+  },
+  {
    "id": "W2511444485",
    "score": 40.0,
    "n_authors": 20,
@@ -403,7 +443,7 @@
    "cited_by_count": 2435,
    "abstract": "The book presents a concise yet mathematically complete treatment of modern utility theories that covers nonprobabilistic preference theory, the von Neumann-Morgenstern expected-utility theory and its extensions, and the joint axiomatization of utility and subjective probability.",
    "url": "https://doi.org/10.21236/ad0708563",
-   "rank": 9
+   "rank": 10
   },
   {
    "id": "W2011481463",
@@ -443,7 +483,7 @@
    "cited_by_count": 561,
    "abstract": "",
    "url": "https://doi.org/10.1016/0165-4896(81)90018-4",
-   "rank": 10
+   "rank": 11
   },
   {
    "id": "W3011865677",
@@ -483,7 +523,7 @@
    "cited_by_count": 68595,
    "abstract": "This paper presents a critique of expected utility theory as a descriptive model of decision making under risk, and develops an alternative model, called prospect theory. Choices among risky prospects exhibit several pervasive effects that are inconsistent with the basic tenets of utility theory. In particular, people underweight outcomes that are merely probable in comparison with outcomes that are obtained with certainty. This tendency, called the certainty effect, contributes to risk aversion in choices involving sure gains and to risk seeking in choices involving sure losses. In addition, people generally discard components that are shared by all prospects under consideration. This tendency, called the isolation effect, leads to inconsistent preferences when the same choice is presented in different forms. An alternative theory of choice is developed, in which value is assigned to gains and losses rather than to final assets and in which probabilities are replaced by decision weights. The value function is normally concave for gains, commonly convex for losses, and is generally steeper for losses than for gains. Decision weights are generally lower than the corresponding probabilities, except in the range of low probabilities. Overweighting of low probabilities may contribute to the attractiveness of both insurance and gambling.",
    "url": "https://doi.org/10.2307/1914185",
-   "rank": 11
+   "rank": 12
   },
   {
    "id": "W2027047704",
@@ -521,7 +561,7 @@
    "cited_by_count": 9553,
    "abstract": "I. Are there uncertainties that are not risks? 643. — II. Uncertainties that are not risks, 647. — III. Why are some uncertainties not risks? — 656.",
    "url": "https://doi.org/10.2307/1884324",
-   "rank": 12
+   "rank": 13
   },
   {
    "id": "W2169779928",
@@ -560,7 +600,7 @@
    "cited_by_count": 685,
    "abstract": "",
    "url": "https://doi.org/10.1007/s102030200006",
-   "rank": 13
+   "rank": 14
   },
   {
    "id": "W2146271262",
@@ -600,7 +640,7 @@
    "cited_by_count": 193,
    "abstract": "",
    "url": "https://doi.org/10.1016/j.jmateco.2011.07.003",
-   "rank": 14
+   "rank": 15
   },
   {
    "id": "W2056819186",
@@ -638,7 +678,7 @@
    "cited_by_count": 2811,
    "abstract": "This paper investigates the consequences of the following modification of expected utility theory: Instead of requiring independence with respect to probability mixtures of risky prospects, require independence with respect to direct mixing of payments of risky prospects. A new theory of choice under risk--a so-called dual theory--is obtained. Within this new theory, the following questions are considered: (i) numerical representation of preferences; (ii) properties of the utility function; (iii) the possibility for resolving the \"paradoxes\" of expected utility theory; (iv) the characterization of risk aversion; (v) comparative statics. The paper ends with a discussion of other non-expected-utility theories proposed recently.",
    "url": "https://doi.org/10.2307/1911158",
-   "rank": 15
+   "rank": 16
   },
   {
    "id": "W2005467652",
@@ -677,81 +717,7 @@
    "cited_by_count": 733,
    "abstract": "",
    "url": "https://doi.org/10.2307/2297061",
-   "rank": 16
-  },
-  {
-   "id": "W4213439731",
-   "score": 35.5,
-   "n_authors": 17,
-   "n_feed": 1,
-   "cited_by_authors": [
-    "David McCarthy",
-    "Edi Karni",
-    "Frank Cowell",
-    "Hun Chung",
-    "James E. Foster",
-    "John A. Weymark",
-    "Kaname Miyagishima",
-    "Kensei Nakamura",
-    "Kohei Kamaga",
-    "Koichi Tadenuma",
-    "Marc Fleurbaey",
-    "Marcus Pivato",
-    "Matthew D. Adler",
-    "Susumu Cato",
-    "Thibault Gajdos",
-    "Valentino Dardanoni",
-    "Walter Bossert"
-   ],
-   "title": "A theory of justice original edition",
-   "year": 1971,
-   "type": "book",
-   "doi": "10.4159/9780674042605",
-   "venue": "",
-   "authors": [
-    "John Rawls"
-   ],
-   "cited_by_count": 25639,
-   "abstract": "John Rawls aims to express an essential part of the common core of the democratic tradition—justice as fairness—and to provide an alternative to utilitarianism, which had dominated the Anglo-Saxon tradition of political thought since the nineteenth century. Rawls substitutes the ideal of the social contract as a more satisfactory account of the basic rights and liberties of citizens as free and equal persons. \"Each person,\" writes Rawls, \"possesses an inviolability founded on justice that even the welfare of society as a whole cannot override.\" Advancing the ideas of Rousseau, Kant, Emerson, and Lincoln, Rawls’s theory is as powerful today as it was when first published. Though the revised edition of A Theory of Justice, published in 1999, is the definitive statement of Rawls’s view, much of the extensive literature on his theory refers to the original. This first edition is available for scholars and serious students of Rawls’s work",
-   "url": "https://doi.org/10.4159/9780674042605",
    "rank": 17
-  },
-  {
-   "id": "W3177243356",
-   "score": 35.5,
-   "n_authors": 17,
-   "n_feed": 1,
-   "cited_by_authors": [
-    "David McCarthy",
-    "Eric Danan",
-    "Frank Cowell",
-    "Hun Chung",
-    "James E. Foster",
-    "John A. Weymark",
-    "Kaname Miyagishima",
-    "Koichi Tadenuma",
-    "Marc Fleurbaey",
-    "Marcus Pivato",
-    "Matthew D. Adler",
-    "Rolf Aaberge",
-    "Stéphane Zuber",
-    "Susumu Cato",
-    "Thibault Gajdos",
-    "Valentino Dardanoni",
-    "Walter Bossert"
-   ],
-   "title": "A Theory of Justice",
-   "year": 1971,
-   "type": "book",
-   "doi": "10.4159/9780674257689",
-   "venue": "Harvard University Press eBooks",
-   "authors": [
-    "John Rawls"
-   ],
-   "cited_by_count": 16401,
-   "abstract": "Though the revised edition of A Theory of Justice , published in 1999, is the definitive statement of John Rawls’s view, much of the extensive literature on his theory refers to the first edition. This reissue makes it once again available for scholars and serious students of Rawls’s work.",
-   "url": "https://doi.org/10.4159/9780674257689",
-   "rank": 18
   },
   {
    "id": "W1716622255",
@@ -790,6 +756,43 @@
    "cited_by_count": 508,
    "abstract": "This book presents an exploration of the idea of the common or social good, extended so that alternatives with different populations can be ranked. The approach is, in the main, welfarist, basing rankings on the well-being, broadly conceived, of those who are alive (or ever lived). The axiomatic method is employed, and topics investigated include: the measurement of individual well-being, social attitudes toward inequality of well-being, the main classes of population principles, principles that provide incomplete rankings, principles that rank uncertain alternatives, best choices from feasible sets, and applications. The chapters are divided, with mathematical arguments confined to the second part. The first part is intended to make the arguments accessible to a more general readership. Although the book can be read as a defense of the critical-level generalized-utilitarian class of principles, comprehensive examinations of other classes are included.",
    "url": "https://doi.org/10.1017/ccol0521825512",
+   "rank": 18
+  },
+  {
+   "id": "W1995118028",
+   "score": 35.0,
+   "n_authors": 16,
+   "n_feed": 2,
+   "cited_by_authors": [
+    "Claudio Zoli",
+    "Edi Karni",
+    "Efe A. Ok",
+    "Ehud Lehrer",
+    "Fabio Maccheroni",
+    "Frank Cowell",
+    "James E. Foster",
+    "Jean-Marc Tallon",
+    "John A. Weymark",
+    "Massimo Marinacci",
+    "Matthew D. Adler",
+    "Rolf Aaberge",
+    "Thibault Gajdos",
+    "Valentino Dardanoni",
+    "Walter Bossert",
+    "Özgür Evren"
+   ],
+   "title": "Increasing risk: I. A definition",
+   "year": 1970,
+   "type": "article",
+   "doi": "10.1016/0022-0531(70)90038-4",
+   "venue": "Journal of Economic Theory",
+   "authors": [
+    "Michael Rothschild",
+    "Joseph Eugène Stiglitz"
+   ],
+   "cited_by_count": 4509,
+   "abstract": "",
+   "url": "https://doi.org/10.1016/0022-0531(70)90038-4",
    "rank": 19
   },
   {
@@ -1162,42 +1165,6 @@
    "rank": 29
   },
   {
-   "id": "W1995118028",
-   "score": 33.0,
-   "n_authors": 15,
-   "n_feed": 2,
-   "cited_by_authors": [
-    "Claudio Zoli",
-    "Edi Karni",
-    "Ehud Lehrer",
-    "Fabio Maccheroni",
-    "Frank Cowell",
-    "James E. Foster",
-    "Jean-Marc Tallon",
-    "John A. Weymark",
-    "Massimo Marinacci",
-    "Matthew D. Adler",
-    "Rolf Aaberge",
-    "Thibault Gajdos",
-    "Valentino Dardanoni",
-    "Walter Bossert",
-    "Özgür Evren"
-   ],
-   "title": "Increasing risk: I. A definition",
-   "year": 1970,
-   "type": "article",
-   "doi": "10.1016/0022-0531(70)90038-4",
-   "venue": "Journal of Economic Theory",
-   "authors": [
-    "Michael Rothschild",
-    "Joseph Eugène Stiglitz"
-   ],
-   "cited_by_count": 4509,
-   "abstract": "",
-   "url": "https://doi.org/10.1016/0022-0531(70)90038-4",
-   "rank": 30
-  },
-  {
    "id": "W4254971466",
    "score": 32.0,
    "n_authors": 16,
@@ -1231,7 +1198,7 @@
    "cited_by_count": 1433,
    "abstract": "",
    "url": "https://doi.org/10.1086/257416",
-   "rank": 31
+   "rank": 30
   },
   {
    "id": "W2333311386",
@@ -1267,7 +1234,7 @@
    "cited_by_count": 5403,
    "abstract": "",
    "url": "https://doi.org/10.2307/1907921",
-   "rank": 32
+   "rank": 31
   },
   {
    "id": "W2139823358",
@@ -1303,7 +1270,7 @@
    "cited_by_count": 1801,
    "abstract": "This paper investigates Bohm-Bawerk's idea of a preference for advancing the timing of future satisfactions from a somewhat different point of view. It is shown that simple postulates about the utility function of a consumption program for an infinite future logically imply impatience at least for certain broad classes of programs. The postulates assert continuity, sensitivity, stationarity of the utility function, the absence of intertemporal complementarity, and the existence of a best and a worst program. The more technical parts of the proof are set off in starred sections.",
    "url": "https://doi.org/10.2307/1907722",
-   "rank": 33
+   "rank": 32
   },
   {
    "id": "W1974210025",
@@ -1339,7 +1306,7 @@
    "cited_by_count": 691,
    "abstract": "An Arrow social welfare function was designed not to incorporate any interpersonal comparisons. But some notions of equity rest on interpersonal comparisons. It is shown that a generalized social welfare function, incorporating interpersonal comparisons, can satisfy modifications of the Arrow conditions, and also a strong version of an equity axiom due to Sen. One such generalized social welfare function is the lexicographic form of Rawls' ARRow (1) INVESTIGATED the problem of how to amalgamate the personal welfare orderings of the members of a society into a social welfare ordering. His approach was deliberately designed to avoid making any kind of interpersonal comparison. He was then able to show that such an approach must fail as long as one insists on certain other apparently appropriate conditions. It would therefore seem that an obvious way around Arrow's impossibility theorem is to make interpersonal comparisons and to use them in the construc- tion of a social ordering. Moreover, some considerations of equity which many people would think relevant for making social choices are specifically excluded by Arrow's approach. This paper shows how, if interpersonal comparisons are made in a certain way, one can construct a social welfare ordering by a method which satisfies suitably modified forms of Arrow's 1963 conditions. Moreover-as is just as well, given that the interpersonal comparisons are deliberately based on a notion of equity- it is also possible to satisfy an extra condition, which is a kind of equity axiom. The lexicographic extension of Rawls' difference principle, or maximin rule, satisfies all these conditions. In addition, it is the only rule or principle which satisfies a condition which underlies Suppes' grading principle, together with these condi- tions. Section 2 presents preliminary definitions and notation, and shows how some considerations of equity are excluded by Arrow's approach to social choice. Section 3 shows how these considerations of equity may be represented by ordinal interpersonal comparisons of the kind discussed in Sen (6), how they are related to an equity axiom due to Sen (7), and how Sen's equity axiom may be generalized. Section 4 defines generalized social welfare functions (GSWF's) and shows how Arrow's conditions can be modified to apply to GSWF's. Section 5 'This is an expanded and subsequently revised version of a paper presented to the European",
    "url": "https://doi.org/10.2307/1913445",
-   "rank": 34
+   "rank": 33
   },
   {
    "id": "W2017990047",
@@ -1374,7 +1341,7 @@
    "cited_by_count": 9577,
    "abstract": "A new treatment is presented of a classical economic problem, one which occurs in many forms, as bargaining, bilateral monopoly, etc. It may also be regarded as a nonzero-sum two-person game. In this treatment a few general assumptions are made concerning the behavior of a single individual and of a group of two individuals in certain economic environments. From these, the solution (in the sense of this paper) of classical problem may be obtained. In the terms of game theory, values are found for the game. См. также: Two-person cooperative games, автор - Джо Нэш.",
    "url": "https://doi.org/10.2307/1907266",
-   "rank": 35
+   "rank": 34
   },
   {
    "id": "W1991710188",
@@ -1409,7 +1376,7 @@
    "cited_by_count": 1713,
    "abstract": "This is a paperback edition of a major contribution to the field, first published in hard covers in 1977. The book outlines a general theory of rational behaviour consisting of individual decision theory, ethics, and game theory as its main branches. Decision theory deals with a rational pursuit of individual utility; ethics with a rational pursuit of the common interests of society; and game theory with an interaction of two or more rational individuals, each pursuing his own interests in a rational manner.",
    "url": "https://doi.org/10.1017/cbo9780511571756",
-   "rank": 36
+   "rank": 35
   },
   {
    "id": "W1550380623",
@@ -1446,7 +1413,7 @@
    "cited_by_count": 1368,
    "abstract": "We characterize, in the Anscombe–Aumann framework, the preferences for which there are a utility functionu on outcomes and an ambiguity indexc on the set of probabilities on the states of the world such that, for all acts f and g, . The function u represents the decision maker's risk attitudes, while the index c captures his ambiguity attitudes. These preferences include the multiple priors preferences of Gilboa and Schmeidler and the multiplier preferences of Hansen and Sargent. This provides a rigorous decision-theoretic foundation for the latter model, which has been widely used in macroeconomics and finance.",
    "url": "https://doi.org/10.1111/j.1468-0262.2006.00716.x",
-   "rank": 37
+   "rank": 36
   },
   {
    "id": "W4253758054",
@@ -1482,7 +1449,7 @@
    "cited_by_count": 62,
    "abstract": "",
    "url": "https://doi.org/10.1016/j.geb.2007.07.002",
-   "rank": 38
+   "rank": 37
   },
   {
    "id": "W3122592429",
@@ -1519,7 +1486,7 @@
    "cited_by_count": 2286,
    "abstract": "We propose and axiomatize a model of preferences over acts such that the decision maker evaluates acts according to the expectation (over a set of probability measures) of an increasing transformation of an act's expected utility. This expectation is calculated using a subjective probability over the set of probability measures that the decision maker thinks are relevant given her subjective information. A key feature of our model is that it achieves a separation between ambiguity, identified as a characteristic of the decision maker's subjective information, and ambiguity attitude, a characteristic of the decision maker's tastes. We show that attitudes towards risk are characterized by the shape of the von Neumann-Morgenstern utility function, as usual, while attitudes towards ambiguity are characterized by the shape of the increasing transformation applied to expected utilities. We show that the negative exponential form of this transformation is the special case of constant ambiguity aversion. Ambiguity itself is defined behaviorally and is shown to be characterized by properties of the subjective set of measures. This characterization of ambiguity is formally related to the definitions of subjective ambiguity advanced by Epstein-Zhang (2001) and Ghirardato-Marinacci (2002). One advantage of this model is that the well-developed machinery for dealing with risk attitudes can be applied as well to ambiguity attitudes. The model is also distinct from many in the literature on ambiguity in that it allows smooth, rather than kinked, indifference curves. This leads to different behavior and improved tractability, while still sharing the main features (e.g., Ellsberg's Paradox, etc.). The Maxmin EU model (e.g., Gilboa and Schmeidler (1989)) with a given set of measures may be seen as an extreme case of our model with infinite ambiguity aversion. Two illustrative applications to portfolio choice are offered.",
    "url": "https://doi.org/10.1111/j.1468-0262.2005.00640.x",
-   "rank": 39
+   "rank": 38
   },
   {
    "id": "W2316181194",
@@ -1554,7 +1521,7 @@
    "cited_by_count": 946,
    "abstract": "The language of the theory of consumers' demand is still somewhat confused despite the great progress that has been made in recent years.2 The basic purpose of the theory is to explain the demand vector d (p, M) chosen by an individual when faced with a price vector p and an income M. Cournot, who introduced the concept of the demand function, and others, simply postulated some properties such as monotonic decrease of demand for any commodity with respect to its own price. The development of utility theory in the second half of the 19th century by Gossen, Jevons, Menger, and Walras and its subsequent reinterpretation on an ordinal basis by Pareto led to an alternative formulation in terms of an ordering of all conceivable commodity bundles. The demand vector for a particular p and M is that vector among all those compatible with the budget limitation which is most preferred. The derivation of demand functions from orderings (expressed as indifference maps or utility functions) became standard and its fruitfulness in yielding implications for demand functions was made evident by the work of Slutzky [14], Hicks and Allen [7], Hotelling [8], and",
    "url": "https://doi.org/10.2307/2550390",
-   "rank": 40
+   "rank": 39
   },
   {
    "id": "W2153611288",
@@ -1592,7 +1559,7 @@
    "cited_by_count": 287,
    "abstract": "A decision maker (DM) is characterized by two binary relations. The first reflects choices that are rational in an “objective” sense: the DM can convince others that she is right in making them. The second relation models choices that are rational in a “subjective” sense: the DM cannot be convinced that she is wrong in making them. In the context of decision under uncertainty, we propose axioms that the two notions of rationality might satisfy. These axioms allow a joint representation by a single set of prior probabilities and a single utility index. It is “objectively rational” to choose f in the presence of g if and only if the expected utility of f is at least as high as that of g given each and every prior in the set. It is “subjectively rational” to choose f rather than g if and only if the minimal expected utility of f (with respect to all priors in the set) is at least as high as that of g. In other words, the objective and subjective rationality relations admit, respectively, a representation à la Bewley (2002) and à la Gilboa and Schmeidler (1989). Our results thus provide a bridge between these two classic models, as well as a novel foundation for the latter.",
    "url": "https://doi.org/10.3982/ecta8223",
-   "rank": 41
+   "rank": 40
   },
   {
    "id": "W2141748714",
@@ -1629,7 +1596,7 @@
    "cited_by_count": 129,
    "abstract": "",
    "url": "https://doi.org/10.1006/jeth.1997.2280",
-   "rank": 42
+   "rank": 41
   },
   {
    "id": "W2140124933",
@@ -1665,7 +1632,7 @@
    "cited_by_count": 87,
    "abstract": "",
    "url": "https://doi.org/10.1016/j.jet.2014.12.013",
-   "rank": 43
+   "rank": 42
   },
   {
    "id": "W2086114316",
@@ -1700,7 +1667,7 @@
    "cited_by_count": 81,
    "abstract": "",
    "url": "https://doi.org/10.1016/s0304-4068(97)00011-6",
-   "rank": 44
+   "rank": 43
   },
   {
    "id": "W2043858175",
@@ -1736,7 +1703,7 @@
    "cited_by_count": 845,
    "abstract": "Previous treatments of this approach brought topological considerations of the prospects space into the axioms. In this paper considerations of the topology of the prospect space itself are removed, the previous axioms are weakened an infinite number of sure prospects are allowed. On the basis of these axioms the existence of a measurable utility is established.",
    "url": "https://doi.org/10.2307/1905540",
-   "rank": 45
+   "rank": 44
   },
   {
    "id": "W1965532028",
@@ -1773,7 +1740,7 @@
    "cited_by_count": 1096,
    "abstract": "",
    "url": "https://doi.org/10.1016/j.jet.2003.12.004",
-   "rank": 46
+   "rank": 45
   },
   {
    "id": "W1595438301",
@@ -1810,7 +1777,7 @@
    "cited_by_count": 149,
    "abstract": "We investigate the classical Anscombe–Aumann model of decision-making under uncertainty without the completeness axiom. We distinguish between the dual traits of “indecisiveness in beliefs” and “indecisiveness in tastes.” The former is captured by the Knightian uncertainty model, the latter by the single-prior expected multi-utility model. We characterize axiomatically the latter model. Then we show that, under independence and continuity, these two models can be jointly characterized by means of a partial completeness property.",
    "url": "https://doi.org/10.3982/ecta8040",
-   "rank": 47
+   "rank": 46
   },
   {
    "id": "W14462173",
@@ -1845,7 +1812,7 @@
    "cited_by_count": 102,
    "abstract": "Incomplete preferences provide the epistemic foundation for models of imprecise subjective probabilities and utilities that are used in robust Bayesian analysis and in theories of bounded rationality. This paper presents a simple axiomatization of incomplete preferences and characterizes the shape of their representing sets of probabilities and utilities. Deletion of the completeness assumption from the axiom system of Anscombe and Aumann yields preferences represented by a convex set of state-dependent expected utilities, of which at least one must be a probability/utility pair. A strengthening of the state-independence axiom is needed to obtain a representation purely in terms of a set of probability/utility pairs.",
    "url": "https://doi.org/10.1214/009053606000000740",
-   "rank": 48
+   "rank": 47
   },
   {
    "id": "W3203406682",
@@ -1883,6 +1850,38 @@
    "merged_ids": [
     "W4310300362"
    ],
+   "rank": 48
+  },
+  {
+   "id": "W2127238399",
+   "score": 28.5,
+   "n_authors": 12,
+   "n_feed": 3,
+   "cited_by_authors": [
+    "Claudio Zoli",
+    "Efe A. Ok",
+    "Frank Cowell",
+    "James E. Foster",
+    "John A. Weymark",
+    "Kaname Miyagishima",
+    "Marc Fleurbaey",
+    "Matthew D. Adler",
+    "Oriol Carbonell-Nicolau",
+    "Rolf Aaberge",
+    "Stéphane Zuber",
+    "Yves Sprumont"
+   ],
+   "title": "An Exploration in the Theory of Optimum Income Taxation",
+   "year": 1971,
+   "type": "article",
+   "doi": "10.2307/2296779",
+   "venue": "The Review of Economic Studies",
+   "authors": [
+    "James A. Mirrlees"
+   ],
+   "cited_by_count": 5795,
+   "abstract": "",
+   "url": "https://doi.org/10.2307/2296779",
    "rank": 49
   },
   {
@@ -2025,6 +2024,40 @@
    "rank": 53
   },
   {
+   "id": "W1997205548",
+   "score": 28.0,
+   "n_authors": 14,
+   "n_feed": 0,
+   "cited_by_authors": [
+    "Efe A. Ok",
+    "Eric Danan",
+    "Gil Riella",
+    "Jean-Marc Tallon",
+    "John A. Weymark",
+    "Kensei Nakamura",
+    "Kohei Kamaga",
+    "Leandro Nascimento",
+    "Marc Fleurbaey",
+    "Satoshi Nakada",
+    "Susumu Cato",
+    "Walter Bossert",
+    "Yves Sprumont",
+    "Özgür Evren"
+   ],
+   "title": "Choice Functions and Revealed Preference",
+   "year": 1971,
+   "type": "article",
+   "doi": "10.2307/2296384",
+   "venue": "The Review of Economic Studies",
+   "authors": [
+    "Amartya Kumar Sen"
+   ],
+   "cited_by_count": 917,
+   "abstract": "",
+   "url": "https://doi.org/10.2307/2296384",
+   "rank": 54
+  },
+  {
    "id": "W1883239598",
    "score": 28.0,
    "n_authors": 14,
@@ -2057,7 +2090,7 @@
    "cited_by_count": 3535,
    "abstract": "This book, which was first published in 1973, presents a systematic treatment of the conceptual framework as well as the practical problems of the measurement of economic inequality. Alternative approaches are evaluated in terms of their philosophical assumptions, economic content, and statistical requirements. In a new annexe added in 1997, which is as large as the original book, Amartya Sen, jointly with James Foster, critically surveys the literature that followed the publication of the first edition of the book, and evaluates the main analytical issues in the appraisal of economic inequality and poverty. The technical and non‐technical sections of the book are not presented separately, but it is possible to skip or skim through the formal sections and go directly from the intuitive presentation of the axioms to the intuitive explanation of the results.",
    "url": "https://doi.org/10.1093/0198281935.001.0001",
-   "rank": 54
+   "rank": 55
   },
   {
    "id": "W1588177898",
@@ -2091,7 +2124,7 @@
    "cited_by_count": 988,
    "abstract": "",
    "url": "https://openalex.org/W1588177898",
-   "rank": 55
+   "rank": 56
   },
   {
    "id": "W4249667877",
@@ -2124,7 +2157,7 @@
    "cited_by_count": 18461,
    "abstract": "Available for the first time in paperback, R. Tyrrell Rockafellar's classic study presents readers with a coherent branch of nonlinear mathematical analysis that is especially suited to the study of optimization problems. Rockafellar's theory differs from classical analysis in that differentiability assumptions are replaced by convexity assumptions. The topics treated in this volume include: systems of inequalities, the minimum or maximum of a convex function over a convex set, Lagrange multipliers, minimax theorems and duality, as well as basic results about the structure of convex sets and the continuity and differentiability of convex functions and saddle- functions. This book has firmly established a new and vital area not only for pure mathematics but also for applications to economics and engineering. A sound knowledge of linear algebra and introductory real analysis should provide readers with sufficient background for this book. There is also a guide for the reader who may be using the book as an introduction, indicating which parts are essential and which may be skipped on a first reading.",
    "url": "https://doi.org/10.1515/9781400873173",
-   "rank": 56
+   "rank": 57
   },
   {
    "id": "W2073981548",
@@ -2159,7 +2192,7 @@
    "cited_by_count": 7061,
    "abstract": "",
    "url": "https://doi.org/10.2307/1913475",
-   "rank": 57
+   "rank": 58
   },
   {
    "id": "W2025258580",
@@ -2192,7 +2225,7 @@
    "cited_by_count": 3972,
    "abstract": "The primary aim of this paper is to propose a new measure of poverty, which should avoid some of the shortcomings of the measures currently in use. An axiomatic approach is used to derive the measure. The conception of welfare in the axiom set is ordinal. The information requirement for the new measure is quite limited, permitting practical use.",
    "url": "https://doi.org/10.2307/1912718",
-   "rank": 58
+   "rank": 59
   },
   {
    "id": "W1963883253",
@@ -2225,7 +2258,7 @@
    "cited_by_count": 7279,
    "abstract": "",
    "url": "https://doi.org/10.2307/2224098",
-   "rank": 59
+   "rank": 60
   },
   {
    "id": "W1514677183",
@@ -2258,7 +2291,7 @@
    "cited_by_count": 319,
    "abstract": "This paper reexamines the welfare economics of risk. It singles out a class of criteria, the “expected equally distributed equivalent,” as the unique class that avoids serious drawbacks of existing approaches. Such criteria behave like ex post criteria when the final statistical distribution of well-being is known ex ante and like ex ante criteria when risk generates no inequality. The paper also provides a new result on the tension between inequality aversion and respect of individual ex ante preferences, in the vein of Harsanyi’s aggregation theorem.",
    "url": "https://doi.org/10.1086/656513",
-   "rank": 60
+   "rank": 61
   },
   {
    "id": "W3011924088",
@@ -2290,7 +2323,7 @@
    "cited_by_count": 1532,
    "abstract": "",
    "url": "https://openalex.org/W3011924088",
-   "rank": 61
+   "rank": 62
   },
   {
    "id": "W2129678216",
@@ -2321,37 +2354,6 @@
    "cited_by_count": 3402,
    "abstract": "",
    "url": "https://doi.org/10.1016/0022-0531(75)90050-2",
-   "rank": 62
-  },
-  {
-   "id": "W2127238399",
-   "score": 26.5,
-   "n_authors": 11,
-   "n_feed": 3,
-   "cited_by_authors": [
-    "Claudio Zoli",
-    "Frank Cowell",
-    "James E. Foster",
-    "John A. Weymark",
-    "Kaname Miyagishima",
-    "Marc Fleurbaey",
-    "Matthew D. Adler",
-    "Oriol Carbonell-Nicolau",
-    "Rolf Aaberge",
-    "Stéphane Zuber",
-    "Yves Sprumont"
-   ],
-   "title": "An Exploration in the Theory of Optimum Income Taxation",
-   "year": 1971,
-   "type": "article",
-   "doi": "10.2307/2296779",
-   "venue": "The Review of Economic Studies",
-   "authors": [
-    "James A. Mirrlees"
-   ],
-   "cited_by_count": 5795,
-   "abstract": "",
-   "url": "https://doi.org/10.2307/2296779",
    "rank": 63
   },
   {
@@ -2724,39 +2726,6 @@
    "rank": 74
   },
   {
-   "id": "W1997205548",
-   "score": 26.0,
-   "n_authors": 13,
-   "n_feed": 0,
-   "cited_by_authors": [
-    "Efe A. Ok",
-    "Eric Danan",
-    "Gil Riella",
-    "Jean-Marc Tallon",
-    "John A. Weymark",
-    "Kohei Kamaga",
-    "Leandro Nascimento",
-    "Marc Fleurbaey",
-    "Satoshi Nakada",
-    "Susumu Cato",
-    "Walter Bossert",
-    "Yves Sprumont",
-    "Özgür Evren"
-   ],
-   "title": "Choice Functions and Revealed Preference",
-   "year": 1971,
-   "type": "article",
-   "doi": "10.2307/2296384",
-   "venue": "The Review of Economic Studies",
-   "authors": [
-    "Amartya Kumar Sen"
-   ],
-   "cited_by_count": 917,
-   "abstract": "",
-   "url": "https://doi.org/10.2307/2296384",
-   "rank": 75
-  },
-  {
    "id": "W1982488265",
    "score": 26.0,
    "n_authors": 13,
@@ -2787,7 +2756,7 @@
    "cited_by_count": 223,
    "abstract": "",
    "url": "https://doi.org/10.1007/bf00135080",
-   "rank": 76
+   "rank": 75
   },
   {
    "id": "W2001910686",
@@ -2820,7 +2789,7 @@
    "cited_by_count": 2091,
    "abstract": "A two-person bargaining problem is considered. It is shown that under four axioms that describe the behavior of players there is a unique solution to such a problem. The axioms and the solution presented are different from those suggested by Nash. Also, families of solutions which satisfy a more limited set of axioms and which are continuous are discussed.",
    "url": "https://doi.org/10.2307/1914280",
-   "rank": 77
+   "rank": 76
   },
   {
    "id": "W968309248",
@@ -2852,7 +2821,7 @@
    "cited_by_count": 882,
    "abstract": "",
    "url": "https://doi.org/10.4064/fm-16-1-386-389",
-   "rank": 78
+   "rank": 77
   },
   {
    "id": "W4300694379",
@@ -2882,7 +2851,7 @@
    "cited_by_count": 3029,
    "abstract": "",
    "url": "https://doi.org/10.1016/c2009-0-22048-4",
-   "rank": 79
+   "rank": 78
   },
   {
    "id": "W2297132971",
@@ -2917,7 +2886,7 @@
    "cited_by_count": 80,
    "abstract": "We propose and operationalize normative principles to guide social decisions when individuals potentially have imprecise and heterogeneous beliefs, in addition to conflicting tastes or interests. To do so, we adapt the standard Pareto principle to those preference comparisons that are robust to belief imprecision and characterize social preferences that respect this robust principle. We also characterize a suitable restriction of this principle. The former principle provides stronger guidance when it can be satisfied; when it cannot, the latter always provides minimal guidance. (JEL D71, D81)",
    "url": "https://doi.org/10.1257/aer.20150678",
-   "rank": 80
+   "rank": 79
   },
   {
    "id": "W2168876784",
@@ -2953,7 +2922,7 @@
    "cited_by_count": 122,
    "abstract": "",
    "url": "https://doi.org/10.1007/s00199-011-0643-5",
-   "rank": 81
+   "rank": 80
   },
   {
    "id": "W2162356129",
@@ -2987,7 +2956,7 @@
    "cited_by_count": 71,
    "abstract": "",
    "url": "https://doi.org/10.1016/j.jet.2011.06.018",
-   "rank": 82
+   "rank": 81
   },
   {
    "id": "W2135410596",
@@ -3020,7 +2989,7 @@
    "cited_by_count": 6338,
    "abstract": "We demonstrate that a simple model, constructed on the premise that people are motivated by both their pecuniary payoff and their relative payoff standing, organizes a large and seemingly disparate set of laboratory observations as one consistent pattern. The model is incomplete information but nevertheless posed entirely in terms of directly observable variables. The model explains observations from games where equity is thought to be a factor, such as ultimatum and dictator, games where reciprocity is thought to play a role, such as the prisoner's dilemma and gift exchange, and games where competitive behavior is observed, such as Bertrand markets. (JEL C78, C90, D63, D64, H41)",
    "url": "https://doi.org/10.1257/aer.90.1.166",
-   "rank": 83
+   "rank": 82
   },
   {
    "id": "W2122522863",
@@ -3054,7 +3023,7 @@
    "cited_by_count": 189,
    "abstract": "This essay considers decision-theoretic foundations for robust Bayesian statistics. We modify the approach of Ramsey, de Finetti, Savage and Anscombe and Aumann in giving axioms for a theory of robust preferences. We establish that preferences which satisfy axioms for robust preferences can be represented by a set of expected utilities. In the presence of two axioms relating to state-independent utility, robust preferences are represented by a set of probability/utility pairs, where the utilities are almost state-independent (in a sense which we make precise). Our goal is to focus on preference alone and to extract whatever probability and/or utility information is contained in the preference relation when that is merely a partial order. This is in contrast with the usual approach to Bayesian robustness that begins with a class of \"priors\" or \"likelihoods,\" and a single loss function, in order to derive preferences from these probability/utility assumptions.",
    "url": "https://doi.org/10.1214/aos/1034713653",
-   "rank": 84
+   "rank": 83
   },
   {
    "id": "W2113742563",
@@ -3087,7 +3056,7 @@
    "cited_by_count": 218,
    "abstract": "It has been known that, in aggregating infinite utility streams, there does not exist any social welfare function, which satisfies the axioms of Pareto, intergenerational equity, and continuity. We show that the impossibility result persists even without imposing the continuity axiom, and in frameworks allowing for more general domains of utilities than those used in the existing literature.",
    "url": "https://doi.org/10.1111/1468-0262.00458",
-   "rank": 85
+   "rank": 84
   },
   {
    "id": "W2080578227",
@@ -3119,7 +3088,7 @@
    "cited_by_count": 404,
    "abstract": "",
    "url": "https://doi.org/10.2307/1911893",
-   "rank": 86
+   "rank": 85
   },
   {
    "id": "W2078137956",
@@ -3153,7 +3122,7 @@
    "cited_by_count": 896,
    "abstract": "",
    "url": "https://doi.org/10.1016/0022-0531(73)90033-1",
-   "rank": 87
+   "rank": 86
   },
   {
    "id": "W2069421855",
@@ -3187,7 +3156,7 @@
    "cited_by_count": 313,
    "abstract": "",
    "url": "https://doi.org/10.2307/2526200",
-   "rank": 88
+   "rank": 87
   },
   {
    "id": "W2053567787",
@@ -3220,7 +3189,7 @@
    "cited_by_count": 465,
    "abstract": "Transfer sensitivity has been seen as a means of strengthening the Pigou-Dalton “principle of transfers”, by ensuring that more weight in the inequality assessment is attached to transfers taking place lower down in the distribution. This paper examines the concept of transfer sensitivity in detail and proposes a new definition that can be usefully applied in general contexts. The definition is based on the notion of “favourable composite transfers” which involve a regressive transfer combined with a simultaneous progressive transfer at a lower income level. The paper proceeds to identify when one distribution can be obtained from another using a sequence of progressive transfers and favourable composite transfers, and hence when all transfer sensitive Pigou-Dalton indices agree on their pairwise inequality ranking. Since agreement occurs in some situations when Pigou-Dalton indices are not unanimous, transfer sensitivity adds power to the “unambiguous” inequality judgements based on the Pigou-Dalton condition and, in particular, enables distributions whose Lorenz curves intersect to be conclusively ranked.",
    "url": "https://doi.org/10.2307/2297571",
-   "rank": 89
+   "rank": 88
   },
   {
    "id": "W1975280174",
@@ -3252,7 +3221,7 @@
    "cited_by_count": 35,
    "abstract": "",
    "url": "https://doi.org/10.1007/s00199-007-0252-5",
-   "rank": 90
+   "rank": 89
   },
   {
    "id": "W1971312499",
@@ -3285,7 +3254,7 @@
    "cited_by_count": 72,
    "abstract": "",
    "url": "https://doi.org/10.1016/0165-1765(94)00531-6",
-   "rank": 91
+   "rank": 90
   },
   {
    "id": "W1755795713",
@@ -3317,7 +3286,7 @@
    "cited_by_count": 123,
    "abstract": "The Pareto principle states that if the members of society express the same preference judgement between two options, this judgement is compelling for society. A building block of normative economics and social choice theory, and often borrowed by contemporary political philosophy, the principle has rarely been subjected to philosophical criticism. The paper objects to it on the ground that it applies indifferently to those cases in which the individuals agree both on their expressed preferences and on their reasons for entertaining them, and those cases in which they agree on their expressed preferences while differing on their reasons. The latter are cases of ‘spurious unanimity’, and it is normatively inappropriate, or so the paper argues, to defend unanimity preservation at the social level for such cases: thus the Pareto principle is formulated much too broadly. The objection seems especially powerful when the principle is applied in an ex ante context of uncertainty, in which individuals can disagree on both their probabilities and utilities, and nonetheless agree on their preferences over prospects.",
    "url": "https://doi.org/10.1017/s0266267115000371",
-   "rank": 92
+   "rank": 91
   },
   {
    "id": "W1703435302",
@@ -3349,7 +3318,7 @@
    "cited_by_count": 642,
    "abstract": "",
    "url": "https://doi.org/10.1007/978-94-017-3329-8",
-   "rank": 93
+   "rank": 92
   },
   {
    "id": "W617973407",
@@ -3380,7 +3349,7 @@
    "cited_by_count": 713,
    "abstract": "This book describes the classical axiomatic theories of decision under uncertainty, as well as critiques thereof and alternative theories. It focuses on the meaning of probability, discussing some definitions and surveying their scope of applicability. The behavioral definition of subjective probability serves as a way to present the classical theories, culminating in Savage's theorem. The limitations of this result as a definition of probability lead to two directions - first, similar behavioral definitions of more general theories, such as non-additive probabilities and multiple priors, and second, cognitive derivations based on case-based techniques.",
    "url": "https://doi.org/10.1017/cbo9780511840203",
-   "rank": 94
+   "rank": 93
   },
   {
    "id": "W2041946752",
@@ -3412,7 +3381,7 @@
    "cited_by_count": 18819,
    "abstract": "",
    "url": "https://doi.org/10.1007/bf00122574",
-   "rank": 95
+   "rank": 94
   },
   {
    "id": "W2008287663",
@@ -3444,7 +3413,7 @@
    "cited_by_count": 516,
    "abstract": "Foreword, 671. — I. Introduction, 671. — II. The concept of Pareto-efficient-egalitarian-equivalent-allocations (PEEEA), 674. — III. PEEEA as a fair arbitration scheme for allocations, 676. — IV. Maximin properties of PEEEA, 678. — V. PEEEA in economies with production, 680. — Mathematical appendices, 682.",
    "url": "https://doi.org/10.2307/1883182",
-   "rank": 96
+   "rank": 95
   },
   {
    "id": "W1972557934",
@@ -3476,7 +3445,7 @@
    "cited_by_count": 998,
    "abstract": "The literature on inequality measurement has been largely concerned with single-dimensioned indicators. This paper explores some of the issues which arise when there are several dimensions to inequality, and these are not readily reduced to a single index, concentrating particularly on the two-dimensioned case. We make use of results on multi-variate stochastic dominance in portfolio theory, extending these and applying them to the measurement of inequality. The use of the dominance conditions is illustrated by an application to the international distribution of income and life expectancy.",
    "url": "https://doi.org/10.2307/2297269",
-   "rank": 97
+   "rank": 96
   },
   {
    "id": "W1970380565",
@@ -3507,7 +3476,7 @@
    "cited_by_count": 3620,
    "abstract": "",
    "url": "https://doi.org/10.1086/293126",
-   "rank": 98
+   "rank": 97
   },
   {
    "id": "W1557733319",
@@ -3539,7 +3508,7 @@
    "cited_by_count": 252,
    "abstract": "",
    "url": "https://doi.org/10.1007/978-1-4020-7964-1_7",
-   "rank": 99
+   "rank": 98
   },
   {
    "id": "W4243743288",
@@ -3570,7 +3539,7 @@
    "cited_by_count": 283,
    "abstract": "",
    "url": "https://doi.org/10.1007/bf00485084",
-   "rank": 100
+   "rank": 99
   },
   {
    "id": "W4239444232",
@@ -3602,6 +3571,37 @@
    "cited_by_count": 166,
    "abstract": "‘If empirically meaningful interpersonal comparisons have to be based on indifference maps, as we have argued, then the Independence of Irrelevant Alternatives must be violated. The information which enables us to assert that individual A prefers x to y more strongly than B prefers y to x must be based on comparisons by A and B of x and y not only to each other but also to other alternatives. Kenneth J. Arrow, ‘Social Choice and Individual Values, p. 112. In a framework of preferences over lotteries, we show that an axiom system consisting of weakened versions of Arrow's axioms has a unique solution. ‘Relative Utilitarianism’ consists of first normalizing individual von Neumann-Morgenstern utilities between 0 and 1 and then summing them.",
    "url": "https://doi.org/10.1111/1468-0262.00033",
+   "rank": 100
+  },
+  {
+   "id": "W3125812486",
+   "score": 22.0,
+   "n_authors": 11,
+   "n_feed": 0,
+   "cited_by_authors": [
+    "Edi Karni",
+    "Efe A. Ok",
+    "Eric Danan",
+    "Fabio Maccheroni",
+    "Gil Riella",
+    "Jean-Marc Tallon",
+    "Leandro Nascimento",
+    "Marcus Pivato",
+    "Massimo Marinacci",
+    "Walter Bossert",
+    "Özgür Evren"
+   ],
+   "title": "Knightian Decision Theory: Part 1",
+   "year": 1986,
+   "type": "preprint",
+   "doi": null,
+   "venue": "RePEc: Research Papers in Economics",
+   "authors": [
+    "Truman F. Bewley"
+   ],
+   "cited_by_count": 257,
+   "abstract": "A theory of choice under uncertainty is proposed which removes the completeness assumption from the Anscombe-Aumann formulation of Savage's theory and introduces an inertia assumption. The inertia assumption is that there is such a thing as the status quo and an alternative is accepted only if it is preferred to the status quo. This theory is one way of giving rigorous expression to Frank Knight's distinction between risk and uncertainty.",
+   "url": "https://openalex.org/W3125812486",
    "rank": 101
   },
   {
@@ -4411,36 +4411,6 @@
    "rank": 127
   },
   {
-   "id": "W3125812486",
-   "score": 20.0,
-   "n_authors": 10,
-   "n_feed": 0,
-   "cited_by_authors": [
-    "Efe A. Ok",
-    "Eric Danan",
-    "Fabio Maccheroni",
-    "Gil Riella",
-    "Jean-Marc Tallon",
-    "Leandro Nascimento",
-    "Marcus Pivato",
-    "Massimo Marinacci",
-    "Walter Bossert",
-    "Özgür Evren"
-   ],
-   "title": "Knightian Decision Theory: Part 1",
-   "year": 1986,
-   "type": "preprint",
-   "doi": null,
-   "venue": "RePEc: Research Papers in Economics",
-   "authors": [
-    "Truman F. Bewley"
-   ],
-   "cited_by_count": 257,
-   "abstract": "A theory of choice under uncertainty is proposed which removes the completeness assumption from the Anscombe-Aumann formulation of Savage's theory and introduces an inertia assumption. The inertia assumption is that there is such a thing as the status quo and an alternative is accepted only if it is preferred to the status quo. This theory is one way of giving rigorous expression to Frank Knight's distinction between risk and uncertainty.",
-   "url": "https://openalex.org/W3125812486",
-   "rank": 128
-  },
-  {
    "id": "W2335299587",
    "score": 20.0,
    "n_authors": 10,
@@ -4468,7 +4438,7 @@
    "cited_by_count": 509,
    "abstract": "",
    "url": "https://doi.org/10.2307/1906925",
-   "rank": 129
+   "rank": 128
   },
   {
    "id": "W2318064754",
@@ -4498,7 +4468,7 @@
    "cited_by_count": 1170,
    "abstract": "In the theory of preferences underlying utility theory it is generally assumed that the indifference relation is transitive, and this leads to equivalence classes of indifferent elements or, equally, to indifference curves. It has been pointed out that utility is not perfectly discriminable, as such a theory necessitates. In this paper intransitive indifference relations are admitted and a class of them are axiomatized. This class is shown to be substantially equivalent to a utility theory in which there are just noticeable difference functions which state for any value of utility the change in utility so that the change is just noticeable. In the case of risk represented by a linear utility function over a mixture space, the precise form of the function is examined in detail.",
    "url": "https://doi.org/10.2307/1905751",
-   "rank": 130
+   "rank": 129
   },
   {
    "id": "W2317523599",
@@ -4528,7 +4498,7 @@
    "cited_by_count": 443,
    "abstract": "There has been a considerable revival of interest in models of the type discussed by Ramsey as early as 1928 [8]. In the new discussion about the Ramsey approach to the problem of optimal growth the question has been raised whether there always exists an optimal accumulation program in such a model. It turned out that this question is quite",
    "url": "https://doi.org/10.2307/2296054",
-   "rank": 131
+   "rank": 130
   },
   {
    "id": "W2301206017",
@@ -4558,7 +4528,7 @@
    "cited_by_count": 34,
    "abstract": "",
    "url": "https://doi.org/10.1007/s00199-015-0944-1",
-   "rank": 132
+   "rank": 131
   },
   {
    "id": "W2226377306",
@@ -4588,7 +4558,7 @@
    "cited_by_count": 33,
    "abstract": "",
    "url": "https://doi.org/10.1016/j.jmateco.2015.12.007",
-   "rank": 133
+   "rank": 132
   },
   {
    "id": "W2145897424",
@@ -4620,7 +4590,7 @@
    "cited_by_count": 758,
    "abstract": "",
    "url": "https://doi.org/10.1017/ccol052123736x.007",
-   "rank": 134
+   "rank": 133
   },
   {
    "id": "W2124778546",
@@ -4650,7 +4620,7 @@
    "cited_by_count": 935,
    "abstract": "",
    "url": "https://doi.org/10.1016/0304-4068(87)90022-x",
-   "rank": 135
+   "rank": 134
   },
   {
    "id": "W2110931788",
@@ -4681,7 +4651,7 @@
    "cited_by_count": 31,
    "abstract": "We introduce a procedural model of risky choice in which an individual is endowed with a core preference relation that may be highly incomplete. She can, however, derive further rankings of alternatives from her core preferences by means of a procedure based on the independence axiom. We find that the preferences that are generated from an initial set of rankings according to this procedure can be represented by means of a set of von Neumann–Morgenstern utility functions, thereby allowing for incompleteness of preference relations. The proposed theory also yields new characterizations of the stochastic dominance orderings.",
    "url": "https://doi.org/10.1111/1468-2354.t01-1-00048",
-   "rank": 136
+   "rank": 135
   },
   {
    "id": "W2098796958",
@@ -4714,7 +4684,7 @@
    "cited_by_count": 84,
    "abstract": "Harsanyi's impartial observer must consider two types of lotteries: imaginary identity lotteries (“accidents of birth”) that she faces as herself and the real outcome lotteries (“life chances”) to be faced by the individuals she imagines becoming. If we maintain a distinction between identity and outcome lotteries, then Harsanyi-like axioms yield generalized utilitarianism, and allow us to accommodate concerns about different individuals' risk attitudes and concerns about fairness. Requiring an impartial observer to be indifferent as to which individual should face similar risks restricts her social welfare function, but still allows her to accommodate fairness. Requiring an impartial observer to be indifferent between identity and outcome lotteries, however, forces her to ignore both fairness and different risk attitudes, and yields a new axiomatization of Harsanyi's utilitarianism.",
    "url": "https://doi.org/10.3982/ecta6712",
-   "rank": 137
+   "rank": 136
   },
   {
    "id": "W2098437796",
@@ -4746,7 +4716,7 @@
    "cited_by_count": 232,
    "abstract": "This article proposes a welfare criterion for economies in which agents have heterogeneously distorted beliefs. Instead of taking a stand on whose belief is correct, our criterion asserts that an allocation is belief-neutral efficient (inefficient) if it is efficient (inefficient) under any convex combination of agents’ beliefs. Although this criterion gives an incomplete ranking of social allocations, it can identify positive- and negative-sum speculation driven by conflicting beliefs in a broad range of economic environments.",
    "url": "https://doi.org/10.1093/qje/qju025",
-   "rank": 138
+   "rank": 137
   },
   {
    "id": "W2092389564",
@@ -4778,7 +4748,7 @@
    "cited_by_count": 235,
    "abstract": "\"This paper considers the problem of social evaluation in a model where population size, individual lifetime utilities, lengths of life, and birth dates vary across states. In an intertemporal framework, we investigate principles for social evaluation that allow history to matter to some extent. Using an axiom called independence of the utilities of the dead, we provide a characterization of critical-level generalized utilitarian rules. As a by-product of our analysis, we show that social discounting is ruled out in an intertemporal welfarist environment. A simple population-planning example is also discussed.\"",
    "url": "https://doi.org/10.2307/2171771",
-   "rank": 139
+   "rank": 138
   },
   {
    "id": "W2086377195",
@@ -4809,7 +4779,7 @@
    "cited_by_count": 129,
    "abstract": "",
    "url": "https://doi.org/10.1007/s00355-003-0258-2",
-   "rank": 140
+   "rank": 139
   },
   {
    "id": "W2085424962",
@@ -4840,7 +4810,7 @@
    "cited_by_count": 528,
    "abstract": "",
    "url": "https://doi.org/10.1016/0022-0531(73)90034-3",
-   "rank": 141
+   "rank": 140
   },
   {
    "id": "W2078544711",
@@ -4870,7 +4840,7 @@
    "cited_by_count": 245,
    "abstract": "Two theorems are derived about social choice functions, which are defined on comprehensive convex subsets of utility allocation space. Theorem 1 asserts that a linearity condition, together with Pareto optimality, implies that a social choice function must be utilitarian. Theorem 2 asserts that a concavity condition, together with Pareto optimality and independence of irrelevant alternatives, implies that a social choice function must be either utilitarian or egalitarian. These linearity and concavity conditions have natural interpretations in terms of the timing of social welfare analysis (before or after the resolution of uncertainties) and its impact on social choices.",
    "url": "https://doi.org/10.2307/1912508",
-   "rank": 142
+   "rank": 141
   },
   {
    "id": "W2073014451",
@@ -4900,7 +4870,7 @@
    "cited_by_count": 295,
    "abstract": "",
    "url": "https://doi.org/10.2307/1913446",
-   "rank": 143
+   "rank": 142
   },
   {
    "id": "W2067226621",
@@ -4930,7 +4900,7 @@
    "cited_by_count": 98,
    "abstract": "",
    "url": "https://doi.org/10.1016/0022-0531(90)90086-y",
-   "rank": 144
+   "rank": 143
   },
   {
    "id": "W2049061754",
@@ -4961,7 +4931,7 @@
    "cited_by_count": 51,
    "abstract": "",
    "url": "https://doi.org/10.1007/bf00295858",
-   "rank": 145
+   "rank": 144
   },
   {
    "id": "W2040337494",
@@ -4991,7 +4961,7 @@
    "cited_by_count": 90,
    "abstract": "",
    "url": "https://doi.org/10.2307/1913353",
-   "rank": 146
+   "rank": 145
   },
   {
    "id": "W2029914495",
@@ -5023,7 +4993,7 @@
    "cited_by_count": 48,
    "abstract": "",
    "url": "https://doi.org/10.1007/s001480050055",
-   "rank": 147
+   "rank": 146
   },
   {
    "id": "W2021466440",
@@ -5054,7 +5024,7 @@
    "cited_by_count": 128,
    "abstract": "2Bayesian paradigm. Following it, probability assessments and utility functions are defined independently. It seems reasonable to suggest that groups adopt a similar approach.3 That is, the group should deal separately with the two areas of potential disagreement. By some prescribed procedure, the group aggregates the individual probability assessments into a group probability assessment. Similarly, a group utility function is constructed by aggregating individual utility functions. The group probability assessment and utility function are multiplied in the usual manner to give expected utilities. The action offering the highest expected utility is chosen.4 Most real world decision processes, we recognize, make less than conscientious attempts to separate beliefs from values, either in debate or at time of decision.5",
    "url": "https://doi.org/10.2307/1914003",
-   "rank": 148
+   "rank": 147
   },
   {
    "id": "W2006665281",
@@ -5085,7 +5055,7 @@
    "cited_by_count": 340,
    "abstract": "",
    "url": "https://doi.org/10.1016/0047-2727(84)90042-2",
-   "rank": 149
+   "rank": 148
   },
   {
    "id": "W1993313925",
@@ -5115,7 +5085,7 @@
    "cited_by_count": 1667,
    "abstract": "The purpose of this paper is to present an impossibility result that seems to have some disturbing consequences for principles of social choice. A common objection to the method of majority decision is that it is illiberal. The argument takes the following form: Given other things in the society, if you prefer to have pink walls rather than white, then society should permit you to have this, even if a majority of the community would like to see your walls white. Similarly, whether you should sleep on your back or on your belly is a matter in which the society should permit you absolute freedom, even if a majority of the community is nosey enough to feel that you must sleep on your back. We formalize this concept of individual liberty in an extremely weak form and examine its consequences.",
    "url": "https://doi.org/10.1086/259614",
-   "rank": 150
+   "rank": 149
   },
   {
    "id": "W1990426971",
@@ -5145,7 +5115,7 @@
    "cited_by_count": 1351,
    "abstract": "",
    "url": "https://doi.org/10.1086/292913",
-   "rank": 151
+   "rank": 150
   },
   {
    "id": "W1989959848",
@@ -5176,7 +5146,7 @@
    "cited_by_count": 427,
    "abstract": "",
    "url": "https://openalex.org/W1989959848",
-   "rank": 152
+   "rank": 151
   },
   {
    "id": "W1986336883",
@@ -5207,7 +5177,7 @@
    "cited_by_count": 126,
    "abstract": "",
    "url": "https://doi.org/10.2307/2526436",
-   "rank": 153
+   "rank": 152
   },
   {
    "id": "W1985656750",
@@ -5237,7 +5207,7 @@
    "cited_by_count": 106,
    "abstract": "I would like to dedicate this paper to the memory of Louis-André Gérard-Varet. His premature death in January 2001 deprived us all of a genuinely broad theoretical economist with deep foundational interests. He was one of the few to be conversant with the intricacies of the theory of subjective probability, and he himself co-authored a formal reconstruction of the Impartial Observer Theorem (d'Aspremont and Gérard-Varet, 1991). At the time of publishing this alternative reconstruction, I cannot refrain from remembering his exceptionally active intelligence, as well as the fruitful interchanges we had.",
    "url": "https://doi.org/10.1017/s0266267101000219",
-   "rank": 154
+   "rank": 153
   },
   {
    "id": "W1982304593",
@@ -5267,7 +5237,7 @@
    "cited_by_count": 159,
    "abstract": "",
    "url": "https://doi.org/10.1016/0022-0531(72)90161-5",
-   "rank": 155
+   "rank": 154
   },
   {
    "id": "W1981346557",
@@ -5298,7 +5268,7 @@
    "cited_by_count": 77,
    "abstract": "",
    "url": "https://doi.org/10.1006/jeth.1997.2360",
-   "rank": 156
+   "rank": 155
   },
   {
    "id": "W1979502718",
@@ -5330,7 +5300,7 @@
    "cited_by_count": 66,
    "abstract": "",
    "url": "https://doi.org/10.1016/j.jet.2007.10.001",
-   "rank": 157
+   "rank": 156
   },
   {
    "id": "W1971991356",
@@ -5362,7 +5332,7 @@
    "cited_by_count": 88,
    "abstract": "",
    "url": "https://doi.org/10.1016/j.jet.2006.03.005",
-   "rank": 158
+   "rank": 157
   },
   {
    "id": "W1907312885",
@@ -5393,7 +5363,7 @@
    "cited_by_count": 305,
    "abstract": "The definition and measurement of social welfare have been a vexed issue for the past century. This book makes a constructive, easily applicable proposal and suggests how to evaluate the economic situation of a society in a way that gives priority to the worse-off and that respects each individual's preferences over his or her own consumption, work, leisure and so on. This approach resonates with the current concern to go 'beyond the GDP' in the measurement of social progress. Compared to technical studies in welfare economics, this book emphasizes constructive results rather than paradoxes and impossibilities, and shows how one can start from basic principles of efficiency and fairness and end up with concrete evaluations of policies. Compared to more philosophical treatments of social justice, this book is more precise about the definition of social welfare and reaches conclusions about concrete policies and institutions only after a rigorous derivation from clearly stated principles.",
    "url": "https://doi.org/10.1017/ccol9780521887427",
-   "rank": 159
+   "rank": 158
   },
   {
    "id": "W1883896725",
@@ -5423,7 +5393,7 @@
    "cited_by_count": 2821,
    "abstract": ": Because psychology systematically explores human judgment, behavior, and well-being, it can teach us important facts about how humans differ from traditional economic assumptions. In this essay I discuss a selection of psychological findings relevant to economics. Standard economics assumes that each person has stable, well-defined preferences, and that she rationally maximizes those preferences. Section 2 considers what psychological research teaches us about the true form of preferences, allowing us to make economics more realistic within the rationalchoice framework. Section 3 reviews research on biases in judgment under uncertainty; because those biases lead people to make systematic errors in their attempts to maximize their preferences, this research poses a more radical challenge to the economics model. The array of psychological findings reviewed in Section 4 points to an even more radical critique of the economics model: Even if we are willing to modify our familia...",
    "url": "https://openalex.org/W1883896725",
-   "rank": 160
+   "rank": 159
   },
   {
    "id": "W1584805628",
@@ -5454,7 +5424,7 @@
    "cited_by_count": 71,
    "abstract": "",
    "url": "https://doi.org/10.1007/s00199-004-0529-x",
-   "rank": 161
+   "rank": 160
   },
   {
    "id": "W1574786337",
@@ -5485,7 +5455,7 @@
    "cited_by_count": 4854,
    "abstract": "This paper develops a class of recursive, but not necessarily expected utility, preferences over intertemporal consumption lotteries. An important feature of these general preferences is that they permit risk attitudes to be disentangled from the degree of intertemporal substitutability. Moreover, in an infinite horizon, representative-agent context, these preference specifications lead to a model of asset returns in which appropriate versions of both the atemporal CAPM and the intertemporal consumption CAPM are nested as special cases. In the authors' general model, systematic risk of an asset is determined by covariance with both the return to the market portfolio and consumption growth. Copyright 1989 by The Econometric Society.",
    "url": "https://doi.org/10.2307/1913778",
-   "rank": 162
+   "rank": 161
   },
   {
    "id": "W1525331742",
@@ -5516,7 +5486,7 @@
    "cited_by_count": 672,
    "abstract": "The goal of choice-theoretic derivations of subjective probability is to separate a decision maker's underlying beliefs (subjective probabilities of events) from their preferences (attitudes toward risk). Classical derivations have all relied upon some form of the Marschak-Samuelson \"Independence Axiom\" or the Savage \"Sure-Thing Principle,\" which imply that preferences over lotteries conform to the expected utility hypothesis. This paper presents a choice-theoretic derivation of subjective probability, in a Savage-type setting of purely subjective uncertainty, which neither assumes nor implies that the decision maker's preferences over lotteries necessarily conform to the expected utility hypothesis.",
    "url": "https://doi.org/10.2307/2951565",
-   "rank": 163
+   "rank": 162
   },
   {
    "id": "W1510955143",
@@ -5546,7 +5516,7 @@
    "cited_by_count": 94,
    "abstract": "",
    "url": "https://doi.org/10.1016/b978-0-444-86487-1.50017-4",
-   "rank": 164
+   "rank": 163
   },
   {
    "id": "W3123738291",
@@ -5576,7 +5546,7 @@
    "cited_by_count": 85,
    "abstract": "\"Welfarism\" is the principle that social policy should be based solely on individual well-being, with no reference to \"fairness\" or \"rights.\" The propriety of this approach has recently been the subject of extensive debate within legal scholarship. Rather than contributing (directly) to this debate, we identify and analyze a problem within welfarism that has received far too little attention--call this the \"ex ante/ex post\" problem. The problem arises from the combination of uncertainty--an inevitable feature of real policy choice--and a social preference for equality. If the policymaker is not a utilitarian, but rather has a \"social welfare function\" that is equity regarding to some degree, then she faces a critical choice. Should she care about the equalization of expected well-being (the ex ante approach), or should she care about the expected equalization of actual well-being (the ex post approach)? Should she focus on the equality of prospects or the prospects for equality? In this Article, we bring the ex ante/ex post problem to the attention of legal academics, provide novel insight into when and why the problem arises, and highlight legal applications where the problem figures prominently. We ultimately conclude that welfarism requires an ex post approach. This is a counterintuitive conclusion, because the ex post approach can conflict with ex ante Pareto superiority. Indeed, this Article demonstrates that the ex post application of every equity-regarding social welfare function--whatever its particular form--must conflict with ex ante Pareto superiority in specific situations. Among other things, then, this Article shows that legal academics who care about equity must abandon either their commitment to welfarism or their commitment to ex ante Pareto superiority.",
    "url": "https://doi.org/10.2307/40041309",
-   "rank": 165
+   "rank": 164
   },
   {
    "id": "W2073378287",
@@ -5608,7 +5578,7 @@
    "cited_by_count": 282,
    "abstract": "",
    "url": "https://doi.org/10.1016/j.jet.2007.09.002",
-   "rank": 166
+   "rank": 165
   },
   {
    "id": "W2053887477",
@@ -5637,7 +5607,7 @@
    "cited_by_count": 893,
    "abstract": "A bargaining situation is described by a set of alternative which are feasible to n individuals when they do cooperate, and an alternative which comes about when they do not cooperate. The paper addresses the question of which cooperative outcome will be chosen. A Nash-type approach is used to prove that, under plausible axioms describing the underlying bargaining process, the individuals must be doing interpersonal comparison of utility. The model and the solution overcome some difficulties recently described by Nydegger and Owen.",
    "url": "https://doi.org/10.2307/1913954",
-   "rank": 167
+   "rank": 166
   },
   {
    "id": "W2046584593",
@@ -5666,7 +5636,7 @@
    "cited_by_count": 129,
    "abstract": "",
    "url": "https://doi.org/10.2307/2232707",
-   "rank": 168
+   "rank": 167
   },
   {
    "id": "W1594183550",
@@ -5695,7 +5665,7 @@
    "cited_by_count": 712,
    "abstract": "The main result of this paper is a generalization of the quasilinear mean of Nagumo [29], Kolmogorov [26], and de Finetti [17]. We prove that the most general class of mean values, denoted by $M_{\\alpha \\phi}$ , satisfying Consistency with Certainty, Betweenness, Substitution-independence, Continuity, and Extension, is characterized by a continuous, nonvanishing weight function α and a continuous, strictly monotone value-like function φ. The quasilinear mean $M_{\\phi}$ results whenever the weight function α is constant. Existence conditions and consistency conditions with first and higher degree stochastic dominance are derived and an extension of a well known inequality among quasilinear means, which is related to Pratt's [31] condition for comparative risk aversion, is obtained. Under the interpretation of mean value as a certainty equivalent for a lottery, the $M_{\\alpha \\phi}$ mean gives rise to a generalization of the expected utility hypothesis which has testable implications, one of which is the resolution of the Allais \"paradox.\" The $M_{\\alpha \\phi}$ mean can also be used to model the equally-distributed-equivalent or representative income corresponding to an income distribution. This generates a family of relative and absolute inequality measures and a related family of weighted utilitarian social welfare functions.",
    "url": "https://doi.org/10.2307/1912052",
-   "rank": 169
+   "rank": 168
   },
   {
    "id": "W4250744658",
@@ -5723,7 +5693,7 @@
    "cited_by_count": 3517,
    "abstract": "The paper develops a new theory for the analysis of games with incomplete information where the players are uncertain about some important parameters of the game situation, such as the payoff functions, the strategies available to various players, the information other players have about the game, etc. However, each player has a subjective probability distribution over the alternative possibilities. In most of the paper it is assumed that these probability distributions entertained by the different players are mutually “consistent”, in the sense that they can be regarded as conditional probability distributions derived from a certain “basic probability distribution” over the parameters unknown to the various players. But later the theory is extended also to cases where the different players' subjective probability distributions fail to satisfy this consistency assumption. In cases where the consistency assumption holds, the original game can be replaced by a game where nature first conducts a lottery in accordance with the basic probability distribution, and the outcome of this lottery will decide which particular subgame will be played, i.e., what the actual values of the relevant parameters will be in the game. Yet, each player will receive only partial information about the outcome of the lottery, and about the values of these parameters. However, every player will know the “basic probability distribution” governing the lottery. Thus, technically, the resulting game will be a game with complete information. It is called the Bayes-equivalent of the original game. Part I of the paper describes the basic model and discusses various intuitive interpretations for the latter. Part II shows that the Nash equilibrium points of the Bayes-equivalent game yield “Bayesian equilibrium points” for the original game. Finally, Part III considers the main properties of the “basic probability distribution”.",
    "url": "https://doi.org/10.1287/mnsc.14.3.159",
-   "rank": 170
+   "rank": 169
   },
   {
    "id": "W2004220372",
@@ -5752,6 +5722,35 @@
    "cited_by_count": 1597,
    "abstract": "This paper describes links between the max-min expected utility theory of Gilboa and Schmeidler (1989) and the applications of robust control theory proposed by Anderson, Hansen and Sargent (2000) and Dupuis, James and Petersen (1998).",
    "url": "https://doi.org/10.1257/aer.91.2.60",
+   "rank": 170
+  },
+  {
+   "id": "W4388156513",
+   "score": 18.0,
+   "n_authors": 9,
+   "n_feed": 0,
+   "cited_by_authors": [
+    "David McCarthy",
+    "Frank Cowell",
+    "James E. Foster",
+    "Kohei Kamaga",
+    "Marc Fleurbaey",
+    "Matthew D. Adler",
+    "Stéphane Zuber",
+    "Susumu Cato",
+    "Walter Bossert"
+   ],
+   "title": "Inequality",
+   "year": 1993,
+   "type": "book",
+   "doi": "10.1093/oso/9780195078602.001.0001",
+   "venue": "",
+   "authors": [
+    "Larry S. Temkin"
+   ],
+   "cited_by_count": 689,
+   "abstract": "In this book Larry Temkin examines the concepts of equality and inequality, and addresses one particular question in depth: how can we judge between different sorts of inequality? When is one inequality worse than another? Temkin shows that there are many different factors underlying and influencing our egalitarian judgements and that the notion of inequality is surprisingly complex. He looks at inequality as applied to individuals and to groups, and at the standard measures of inequality employed by economists and others, and considers whether inequality matters more in a poor society than a rich one. The arguments of non-egalitarians are also examined. Temkin’s book presents a new way of thinking about equality and inequality which challenges the assumptions of philosophers, welfare economists, and others concerned with these notions on a practical as well as a theoretical level.",
+   "url": "https://doi.org/10.1093/oso/9780195078602.001.0001",
    "rank": 171
   },
   {
@@ -6297,6 +6296,123 @@
    "abstract": "",
    "url": "https://doi.org/10.1007/bf01075296",
    "rank": 189
+  },
+  {
+   "id": "W2071998394",
+   "score": 18.0,
+   "n_authors": 9,
+   "n_feed": 0,
+   "cited_by_authors": [
+    "Claudio Zoli",
+    "Efe A. Ok",
+    "Fabio Maccheroni",
+    "Frank Cowell",
+    "James E. Foster",
+    "Marcus Pivato",
+    "Rolf Aaberge",
+    "Thibault Gajdos",
+    "Walter Bossert"
+   ],
+   "title": "A controversial proposal concerning inequality measurement",
+   "year": 1988,
+   "type": "article",
+   "doi": "10.1016/0022-0531(88)90010-5",
+   "venue": "Journal of Economic Theory",
+   "authors": [
+    "Menahem E. Yaari"
+   ],
+   "cited_by_count": 319,
+   "abstract": "",
+   "url": "https://doi.org/10.1016/0022-0531(88)90010-5",
+   "rank": 190
+  },
+  {
+   "id": "W2068257996",
+   "score": 18.0,
+   "n_authors": 9,
+   "n_feed": 0,
+   "cited_by_authors": [
+    "John A. Weymark",
+    "Kensei Nakamura",
+    "Kohei Kamaga",
+    "Marcus Pivato",
+    "Matthew D. Adler",
+    "Norihito Sakamoto",
+    "Satoshi Nakada",
+    "Stéphane Zuber",
+    "Walter Bossert"
+   ],
+   "title": "Leximin and utilitarian rules: A joint characterization",
+   "year": 1978,
+   "type": "article",
+   "doi": "10.1016/0022-0531(78)90068-6",
+   "venue": "Journal of Economic Theory",
+   "authors": [
+    "Robert Deschamps",
+    "Louis Gevers"
+   ],
+   "cited_by_count": 219,
+   "abstract": "",
+   "url": "https://doi.org/10.1016/0022-0531(78)90068-6",
+   "rank": 191
+  },
+  {
+   "id": "W2067377985",
+   "score": 18.0,
+   "n_authors": 9,
+   "n_feed": 0,
+   "cited_by_authors": [
+    "Efe A. Ok",
+    "Eric Danan",
+    "Jean-Marc Tallon",
+    "Marcus Pivato",
+    "Susumu Cato",
+    "Thibault Gajdos",
+    "Walter Bossert",
+    "Yves Sprumont",
+    "Özgür Evren"
+   ],
+   "title": "Semicontinuous extension of a partial order",
+   "year": 1975,
+   "type": "article",
+   "doi": "10.1016/0304-4068(75)90005-1",
+   "venue": "Journal of Mathematical Economics",
+   "authors": [
+    "Jean‐Yves Jaffray"
+   ],
+   "cited_by_count": 46,
+   "abstract": "",
+   "url": "https://doi.org/10.1016/0304-4068(75)90005-1",
+   "rank": 192
+  },
+  {
+   "id": "W2062476261",
+   "score": 18.0,
+   "n_authors": 9,
+   "n_feed": 0,
+   "cited_by_authors": [
+    "Dino Borie",
+    "Edi Karni",
+    "Ehud Lehrer",
+    "Fabio Maccheroni",
+    "Gil Riella",
+    "Jean-Marc Tallon",
+    "Massimo Marinacci",
+    "Thibault Gajdos",
+    "Özgür Evren"
+   ],
+   "title": "Axiomatic utility theories with the betweenness property",
+   "year": 1989,
+   "type": "article",
+   "doi": "10.1007/bf02283525",
+   "venue": "Annals of Operations Research",
+   "authors": [
+    "Soo Hong Chew"
+   ],
+   "cited_by_count": 285,
+   "abstract": "",
+   "url": "https://doi.org/10.1007/bf02283525",
+   "rank": 193
   }
  ]
 }
