@@ -1,20 +1,17 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T00:42+09:00",
- "model": "gemini-3.1-flash-lite",
+ "generated_at": "2026-12-15T06:53+09:00",
+ "model": "gemini-3.5-flash",
  "score_model": "gemini-3.1-flash-lite",
  "gemini_calls": 20,
- "notes": [
-  "gemini-3.5-flash: 混雑 HTTP 503 が続いた",
-  "gemini-3-flash-preview: タイムアウト"
- ],
+ "notes": [],
  "sources": {
   "arXiv econ.TH（期間内/取得）": "23/200",
   "arXiv cs.GT（期間内/取得）": "35/200",
   "Social Choice and Welfare": 0,
   "Theory and Decision": 0,
   "Economics & Philosophy": 0,
-  "Mathematical Social Sciences": 3,
+  "Mathematical Social Sciences": 5,
   "Journal of Public Economic Theory": 3,
   "Journal of Economic Theory": 1,
   "Games and Economic Behavior": 1,
@@ -23,11 +20,11 @@
   "Theoretical Economics": 0,
   "OpenAlex 著者別": 2,
   "arXiv 著者検索": 0,
-  "論文（取得→新着）": "56→8",
+  "論文（取得→新着）": "58→10",
   "World Inequality Lab (WID)": 1,
   "Branko Milanovic": 2,
   "VoxEU (CEPR)": 5,
-  "Project Syndicate": 16,
+  "Project Syndicate": 18,
   "Our World in Data": 1,
   "Equitable Growth": 0,
   "Social Indicators Research": 0,
@@ -39,23 +36,23 @@
   "Lobsterr Letter": 2,
   "Rest of World": 1,
   "Aeon": 2,
-  "Noema": 0,
+  "Noema": 1,
   "Works in Progress": 2,
-  "Monocle": 4,
+  "Monocle": 5,
   "Meduza": 30,
-  "The Bell": 6,
+  "The Bell": 9,
   "Re: Russia": 1,
   "Коммерсантъ": 80,
   "РБК": 29,
   "ТАСС": 60,
   "Якутия.Инфо": 20,
-  "DVhab.ru": 36,
+  "DVhab.ru": 39,
   "検索「ヤクーチア」": 30,
   "検索「アムール州」": 30,
   "検索「ハバロフスク・ブラゴヴェシチェンスク」": 25,
   "財新 Caixin": 30,
   "澎湃新聞": 30,
-  "BBC中文": 9,
+  "BBC中文": 10,
   "聯合早報": 30,
   "Sixth Tone": 30,
   "新華社": 30,
@@ -65,17 +62,17 @@
   "行きつけ（検索）": 40,
   "小山登美夫ギャラリー": 0,
   "美術手帖": 15,
-  "Tokyo Art Beat": 0,
-  "美術展ナビ": 23,
+  "Tokyo Art Beat": 1,
+  "美術展ナビ": 24,
   "artscape": 3,
   "CINRA": 6,
   "Qetic": 3,
   "The Art Newspaper": 3,
-  "ARTnews": 3,
-  "Artnet News": 2,
-  "Artforum": 1,
-  "Artsy": 0,
-  "ARTnews Market": 1,
+  "ARTnews": 8,
+  "Artnet News": 5,
+  "Artforum": 4,
+  "Artsy": 2,
+  "ARTnews Market": 2,
   "Artnet Market": 0,
   "オークション（検索）": 20,
   "日本のアート市場（検索）": 10
@@ -84,8 +81,8 @@
   "url:7896f51a1d551092",
   "url:907887764e2e65a3",
   "url:b569af5dab47bd3a",
-  "arxiv:2612.18859",
-  "url:cac31eb512b5f4e5"
+  "url:89e3d6247bebe60e",
+  "arxiv:2612.18859"
  ],
  "tabs": {
   "papers": [
@@ -95,13 +92,13 @@
     "tab": "papers",
     "section": null,
     "title": "The Fragility of EF1 Allocations",
-    "title_ja": "EF1配分の脆弱性",
+    "title_ja": "EF1配分の脆さ",
     "summary_ja": [
-     "1財除外羨望フリー（EF1）配分の脆弱性と再配分コストを分析する。",
-     "1個の財への微小な選好変動がEF1を破壊し、大量の再配分が必要になり得る。",
-     "ナッシュ積最大化やラウンドロビン等の配分ルールにおける修復コストを定式化。"
+     "1つの財に対する1人の評価がわずかに変動するだけでEF1が破綻し得ることを示した。",
+     "EF1の復元には最悪の場合、財全体の3分の1の再配分が必要となる。",
+     "マキシミン・ナッシュ社会福祉やラウンドロビン等、公平分配ルールの修復コストを分析した。"
     ],
-    "reason_ja": "EF1の堅牢性に関する限界と配分ルールの修復コストを学べるため。",
+    "reason_ja": "公平分割問題におけるEF1の頑健性と修復コストの理論的解析に関心がある研究者におすすめ。",
     "authors": [
      "Alexander Konev",
      "Tomasz Ponitka",
@@ -116,7 +113,7 @@
     "abstract": "Envy-freeness up to one good (EF1) is the gold standard for fair division of indivisible goods. The central message of this paper is that EF1 can nevertheless be fragile: an arbitrarily small perturbation in one agent's value for a single item can break EF1, and even with only $n=2$ agents, restoring EF1 may require reallocating $1/3$ of all items in the worst case. Although there always exists an allocation that is EF1 both before and after the perturbation, identifying such an allocation requires knowing in advance which item's value will change. We therefore establish a hierarchy of robustness among widely used fair-division rules. For maximum Nash welfare, the repair cost is tightly bounded by 1 for every $n\\geq 2$ under infinitesimal perturbations, but rises to $m/2-O(1)$ under arbitrary perturbations, where $m$ is the number of goods. By contrast, for round-robin, the repair cost is $Θ(n)$ in both regimes, depending on the number of agents, not goods.",
     "tags": [
      "公正・配分",
-     "公理化"
+     "メカニズムデザイン"
     ],
     "score": 9,
     "author_group": null,
@@ -135,13 +132,13 @@
     "tab": "papers",
     "section": null,
     "title": "Cheap talk games with Dempster-Shafer priors",
-    "title_ja": "デンプスター・シェイファー事前確率を用いたチープトーク・ゲーム",
+    "title_ja": "デンプスター・シェーファー事前確率をもつチープトーク・ゲーム",
     "summary_ja": [
-     "曖昧さを含む状況におけるチープトーク理論の拡張を提示する。",
-     "事前確率にデンプスター・シェイファー質量関数を用い不確実性を統一的に表現。",
-     "中立・頑健・楽観という3つの曖昧さ解消法のもとで最適戦略を特徴づけた。"
+     "不確実性をデンプスター・シェーファー質量関数で表すチープトークの枠組みを導入した。",
+     "中立・ロバスト・楽観という3つの曖昧さ解消アプローチ下で最適コミュニケーション戦略を解明した。",
+     "非対称な事前確率への拡張により情報公開や信用性に関する新たな現象を示した。"
     ],
-    "reason_ja": "非加法的確率論を用いた戦略的コミュニケーションの最新展開を知るため。",
+    "reason_ja": "主観的不確実性や曖昧さを含む戦略的コミュニケーションモデルを追究する研究者に最適。",
     "authors": [
      "Willem Conradie",
      "Krishna Manoorkar",
@@ -175,13 +172,13 @@
     "tab": "papers",
     "section": null,
     "title": "Fair Division with Convertible Resources",
-    "title_ja": "変換可能リソースを用いた公正配分",
+    "title_ja": "変換可能資源を伴う公平分配",
     "summary_ja": [
-     "不可分財や不可分作業をコスト伴う可分リソースに変換する公平配分を研究。",
-     "厳密な羨望フリー（EF）を達成するために必要な変換回数のタイトな界を証明。",
-     "羨望フリー性が制限付きパレート最適性と両立可能だが強い条件とは対立することを示す。"
+     "費用を伴い不可分財を有分資源へ変換できる公平分配モデルを提唱した。",
+     "加法的な財や家事で完全な無嫉妬性を保証するために必要な最小変換数を明示した。",
+     "完全な無嫉妬性が制限付きパレート最適性と両立し得る一方、強い最適性とは対立することを示した。"
     ],
-    "reason_ja": "不可分財配分における完全な羨望フリー性と効率性の両立条件が学べるため。",
+    "reason_ja": "不可分財の公平分割において資源の可分化と効率性のトレードオフを検討したい人におすすめ。",
     "authors": [
      "Rong Luan",
      "Minming Li",
@@ -195,7 +192,47 @@
     "abstract": "Indivisibility of resources is a fundamental obstacle to exact fairness in fair division, yet in many applications an indivisible item can be made shareable and hence divisible by reorganization or transformation. Such a conversion, however, may destroy value or create additional cost. Motivated by this trade-off, we study fair division with convertible items: goods or chores are initially indivisible, but items are allowed to be converted into divisible resources and allocated fractionally, subject to a multiplicative penalty. A converted good retains an $α$ fraction of its value ($0<α\\leq 1$), whereas a converted chore incurs $α$ times its original cost ($α\\geq 1$). Our central question is how many conversions are needed to guarantee exact envy-freeness. For additive goods with $n$ agents, we show that converting at most $n\\lceil 1/α\\rceil$ items always suffices, independently of the total number of items. Moreover, for every fixed $α\\in(0,1]$, there are instances requiring a number of conversions linear in the number of agents, so this dependence on $n$ is asymptotically tight. For additive chores with $n$ agents, we show that $n-1$ conversions always suffice, while $\\left\\lceil (n-1)/α\\right\\rceil$ may be necessary; hence, the dependence on $n$ is again asymptotically tight for every fixed $α$. Finally, we examine Pareto efficiency and show that envy-freeness is compatible with a natural restricted Pareto optimality guarantee, but may conflict with stronger Pareto requirements.",
     "tags": [
      "公正・配分",
-     "厚生経済学"
+     "メカニズムデザイン"
+    ],
+    "score": 9,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "arXiv",
+    "label": null,
+    "headline_only": null,
+    "pinned": null,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "arxiv:2612.18390",
+    "kind": "paper",
+    "tab": "papers",
+    "section": null,
+    "title": "Near Optimal Bounds on Distortion with Probabilistic Cardinal Information",
+    "title_ja": "確率的基数情報を利用した歪みの準最適界",
+    "summary_ja": [
+     "投票者の基数効用に関するわずかな確率的質問を用いることで歪みを大幅に削減できることを示した。",
+     "順序情報なしの均一サンプリングおよび順序情報ありの調和重要度サンプリングの歪み界を解明した。",
+     "提示したクエリ数の下限および歪みの下限が最悪ケースでタイトであることを証明した。"
+    ],
+    "reason_ja": "順序投票メカニズムにおける歪み低減に向けた基数情報の有効性を探る研究者に最適。",
+    "authors": [
+     "Umang Bhaskar",
+     "Gunjan Kumar",
+     "Soumyajit Pyne"
+    ],
+    "venue": "arXiv (cs.GT)",
+    "date": "2026-12-11",
+    "url": "https://arxiv.org/abs/2612.18390",
+    "doi": null,
+    "arxiv_id": "2612.18390",
+    "abstract": "Voting mechanisms typically take as input the ordinal ranking of the candidates from each voter, and output a winning candidate. An important measure of the quality of a voting mechanism is the distortion: the worst-case ratio of the total utility of the optimal candidate, to the total utility of the candidate returned by the mechanism. For randomized ordinal mechanisms, tight bounds of $Θ(\\sqrt{m})$ on the distortion are known, where $m$ is the number of candidates. We explore the distortion for mechanisms that obtain a small amount of probabilistic cardinal information from the voters, and show that when the number of voters is large compared to $m$, this reduces the distortion significantly. We first study rank-oblivious mechanisms, that are not given the ordinal rankings of the voters. Instead, these mechanisms can query the voters for their cardinal utilities for candidates. We show that a simple uniform sampling mechanism, with $\\tilde{O}(m^2)$ queries, obtains nearly-optimal distortion. Further, this bound is tight, even for randomized adaptive mechanisms that are rank-oblivious. Thus, a little bit of cardinal information considerably outweighs ordinal information in this setting. Next, we study rank-sensitive mechanisms, that are given the ordinal rankings and can additionally query the cardinal utilities. We show that the ordinal rankings help considerably: a mechanism based on harmonic importance sampling achieves constant distortion in $\\tilde{O}(m)$ queries, and again this bound is tight for all randomized adaptive mechanisms. Our query bounds are independent of the number of voters, and hence even in large elections, a small number of cardinal queries suffices to obtain near-optimal distortion.",
+    "tags": [
+     "社会選択",
+     "投票",
+     "メカニズムデザイン"
     ],
     "score": 9,
     "author_group": null,
@@ -214,13 +251,13 @@
     "tab": "papers",
     "section": null,
     "title": "Sequential entry into electoral competition when the possibility of ties is limited",
-    "title_ja": "同点の可能性が制限された選挙競争における順次参入",
+    "title_ja": "得票同点可能性が限られた選挙競争への順次参入",
     "summary_ja": [
-     "政治家が順次に候補者としての参入と位置選定を行う選挙モデルを分析。",
-     "同点の発生が限られる条件のもとでの部分ゲーム完全均衡の性質を解明。",
-     "最初と最後の政治家のみが有権者の中央値付近から参入することを証明。"
+     "有限人の政治家が政策位置を順次選択して立候補する選挙参入モデルを分析した。",
+     "同点が同一位置でのみ生じる等の条件の下で、サブゲーム完全均衡における参入パターンを導出した。",
+     "最初と最後の政治家のみが有権者中央値に最も近い位置で立候補し、他は参入しないことを示した。"
     ],
-    "reason_ja": "空間投票モデルにおける順次参入均衡の動的性質を理解できるため。",
+    "reason_ja": "政治的競争における順次参入モデルやゲーム理論的均衡の精査に関心がある研究者におすすめ。",
     "authors": [
      "Martin J. Osborne"
     ],
@@ -231,47 +268,8 @@
     "arxiv_id": "2612.17834",
     "abstract": "The members of a finite set of office-motivated politicians choose sequentially whether to become candidates in an electoral competition. Each candidate chooses a position from a set X that is a (possibly strict) subset of the set of all positions. I show that if X is a subset of the real line, a tie is possible only among candidates who choose the same position, a candidate wins only if her vote share is at least as large as any other candidate's vote share, and X contains points close to and both less than and greater than the median of the citizens' favorite positions, then in every subgame perfect equilibrium the first and last politicians to move enter at one of the members of X closest to the median of the citizens' favorite positions and the remaining politicians do not enter. The assumption about ties is satisfied if the winner of the election is chosen from among the candidates with the highest vote shares by a mediator with strict preferences over positions or if the set X does not admit ties at distinct positions.",
     "tags": [
-     "社会選択",
-     "投票"
-    ],
-    "score": 8,
-    "author_group": null,
-    "author_hits": null,
-    "lang": "en",
-    "source": "arXiv",
-    "label": null,
-    "headline_only": null,
-    "pinned": null,
-    "period": null,
-    "place": null
-   },
-   {
-    "id": "arxiv:2612.18390",
-    "kind": "paper",
-    "tab": "papers",
-    "section": null,
-    "title": "Near Optimal Bounds on Distortion with Probabilistic Cardinal Information",
-    "title_ja": "確率的基数情報を用いた歪みのほぼ最適な界",
-    "summary_ja": [
-     "投票メカニズムにおいて少量の確率的基数情報を得た際の歪みを解明。",
-     "順位非依存なメカニズムでは一様サンプリングでほぼ最適な歪みを達成。",
-     "順位情報も併用するメカニズムでは少ないクエリで定数歪みを実現することを示す。"
-    ],
-    "reason_ja": "少ない基数効用情報が歪みの軽減に果たす定量的効果を理解できるため。",
-    "authors": [
-     "Umang Bhaskar",
-     "Gunjan Kumar",
-     "Soumyajit Pyne"
-    ],
-    "venue": "arXiv (cs.GT)",
-    "date": "2026-12-11",
-    "url": "https://arxiv.org/abs/2612.18390",
-    "doi": null,
-    "arxiv_id": "2612.18390",
-    "abstract": "Voting mechanisms typically take as input the ordinal ranking of the candidates from each voter, and output a winning candidate. An important measure of the quality of a voting mechanism is the distortion: the worst-case ratio of the total utility of the optimal candidate, to the total utility of the candidate returned by the mechanism. For randomized ordinal mechanisms, tight bounds of $Θ(\\sqrt{m})$ on the distortion are known, where $m$ is the number of candidates. We explore the distortion for mechanisms that obtain a small amount of probabilistic cardinal information from the voters, and show that when the number of voters is large compared to $m$, this reduces the distortion significantly. We first study rank-oblivious mechanisms, that are not given the ordinal rankings of the voters. Instead, these mechanisms can query the voters for their cardinal utilities for candidates. We show that a simple uniform sampling mechanism, with $\\tilde{O}(m^2)$ queries, obtains nearly-optimal distortion. Further, this bound is tight, even for randomized adaptive mechanisms that are rank-oblivious. Thus, a little bit of cardinal information considerably outweighs ordinal information in this setting. Next, we study rank-sensitive mechanisms, that are given the ordinal rankings and can additionally query the cardinal utilities. We show that the ordinal rankings help considerably: a mechanism based on harmonic importance sampling achieves constant distortion in $\\tilde{O}(m)$ queries, and again this bound is tight for all randomized adaptive mechanisms. Our query bounds are independent of the number of voters, and hence even in large elections, a small number of cardinal queries suffices to obtain near-optimal distortion.",
-    "tags": [
-     "社会選択",
-     "投票"
+     "投票",
+     "社会選択"
     ],
     "score": 8,
     "author_group": null,
@@ -290,13 +288,13 @@
     "tab": "papers",
     "section": null,
     "title": "The Price of Universality in Prophet Inequalities",
-    "title_ja": "預言者の不等式における普遍性の代償",
+    "title_ja": "予言者不等式における普遍性の対価",
     "summary_ja": [
-     "預言者の不等式において到着順序や効用関数に依存しない普遍的ルールを分析。",
-     "基準を超える超過利得を保つ動的閾値ルールを線形計画緩和等を用いて提示。",
-     "一方で適応的な普遍的ルールには定数の利得損失という代償が存在することを示す。"
+     "到着順序や効用関数に依存しない普遍的な停止規則の性能をインスタンスごとに評価した。",
+     "1/2超の利得を保証する単一の適応的動的閾値ルールを提案し約5近似を達成した。",
+     "到着位置や値のみに頼るルールの限界と、普遍性の追求に伴う一定の性能損失を証明した。"
     ],
-    "reason_ja": "預言者の不等式における普遍性と利得最大化のトレードオフを学べるため。",
+    "reason_ja": "最適停止問題や予言者不等式における順序非依存・効用非依存ルールの限界を知りたい人に最適。",
     "authors": [
      "Siddhartha Banerjee",
      "Tianle Jiang",
@@ -310,9 +308,9 @@
     "abstract": "In the classical prophet inequality for independent non-negative random variables, Samuel-Cahn's median threshold recovers half of the prophet's expected utility simultaneously for every arrival order and every nondecreasing utility. Viewed through this worst-case $1/2$ benchmark, universality appears free and static thresholds appear optimal. We show that measuring universality instance by instance -- through the excess gain above $1/2$ -- reveals a sharper picture. Consider an instance where, for every fixed arrival order and every non-decreasing utility function, a dynamic program that knows both earns at least $1/2 + δ$ of the prophet's expected utility. We prove that a single randomized online stopping rule -- knowing only the item distributions and oblivious to both order and utility function -- earns at least a $1/2 + δ/2$ fraction of the prophet's expected utility. Our rule is a novel generalization of static quantile thresholds that adapts the acceptance threshold to the set of labels of the items seen so far. For a given instance $I$, it does need as input a certified lower bound $δ$ on the informed gain; we approximate the largest such gain, $Δ(I)$, within a factor of $5$ in polynomial time using a LP relaxation and rounding scheme inspired by single machine scheduling. On the converse side, we show that being adaptive in this way matters: any rule whose decisions use only the current item's position, label, and value (even with randomization) does not have a bounded approximation to the excess gain objective. Finally, we show that our type of universality does carry a cost: any adaptive universal rule necessarily suffers some constant loss on $δ$, even on a three-item instance.",
     "tags": [
      "意思決定",
-     "厚生経済学"
+     "メカニズムデザイン"
     ],
-    "score": 6,
+    "score": 7,
     "author_group": null,
     "author_hits": null,
     "lang": "en",
@@ -331,13 +329,13 @@
     "tab": "inequality",
     "section": "articles",
     "title": "Bridging bespoke wealth surveys and Distributional National Accounts in New Zealand, 2012–2024",
-    "title_ja": "ニュージーランドにおける富裕層調査と分配国民経済計算の統合（2012–2024年）",
+    "title_ja": "ニュージーランドにおける特注資産調査と分配国民口座の統合（2012–2024年）",
     "summary_ja": [
-     "ニュージーランド内国歳入庁による富裕層の税負担調査データを補完するため、公開統計と国民経済計算を用いて2012年から2024年までの実効税率を推計する手法を構築した。",
-     "分析の結果、富裕層の包括的所得に対する平均実効税率は9.6%であり、経済全体の15.3%や中間層の16.2%を大幅に下回ることが明らかになった。",
-     "2021年の最高税率引き上げ後も富裕層の実効税率は低下傾向にあり、所得の多くが課税対象外となっている現状が示された。"
+     "ニュージーランドの国税庁データ喪失を受け、公開統計と国民口座から富裕層の実効税率を復元する手法を構築した。",
+     "2012〜2024年の最富裕層の実効税率は包括所得の9.6%で、資産中央値層の16.2%を大幅に下回っていた。",
+     "最高税率引き上げ後も乖離は拡大し、2021〜2024年の最富裕層の実効税率は8.1%まで低下した。"
     ],
-    "reason_ja": "富裕層の課税実態を推計する手法と分配国民経済計算の応用例として有益です。",
+    "reason_ja": "分配国民口座（DINA）手法による最高所得層の実効税率推計の手法と実証結果を把握できます。",
     "authors": [],
     "venue": "World Inequality Lab (WID)",
     "date": "2026-12-14",
@@ -369,11 +367,11 @@
     "title": "The Dangerous Myth of “Africa Rising”",
     "title_ja": "「アフリカの台頭」という危険な神話",
     "summary_ja": [
-     "アフリカの経済成長は貧困削減に必要な水準に遠く及ばないにもかかわらず、政治指導者や支援団体はこれを経済の奇跡と称賛し続けている。",
-     "小規模な経済的進展を構造的な転換と誤認することは、自己欺瞞を助長し、雇用創出や所得向上に必要な改革を遅らせる要因となっている。",
-     "現状を正しく認識し、持続的な経済発展に向けた実効性のある政策転換が求められている。"
+     "アフリカの経済成長は貧困削減に必要な水準に届いておらず、「経済の奇跡」という評価は不適切である。",
+     "わずかな成長を過大評価することは自己欺瞞を生み、雇用創出や所得向上に必要な改革を遅らせている。",
+     "貧困撲滅には、誇張された成長物語ではなく、構造改革を通じた実質的な経済基盤の強化が求められる。"
     ],
-    "reason_ja": "アフリカの経済成長と貧困削減に関する政策的議論の再考を促す論考です。",
+    "reason_ja": "貧困削減における経済成長の実態把握と政策的課題の認識に役立ちます。",
     "authors": [],
     "venue": "Project Syndicate",
     "date": "2026-12-14",
@@ -383,8 +381,7 @@
     "abstract": "Africa’s growth falls far short of what is needed to combat poverty, yet political leaders and aid advocates keep calling it an economic miracle. By mistaking modest gains for a breakthrough, they foster self-deception and delay the reforms needed to create jobs and raise incomes.",
     "tags": [
      "貧困",
-     "世界の動向",
-     "測定・データ"
+     "世界の動向"
     ],
     "score": 8,
     "author_group": null,
@@ -403,13 +400,13 @@
     "tab": "inequality",
     "section": "articles",
     "title": "Will AI Vindicate Karl Marx?",
-    "title_ja": "AIはカール・マルクスの予言を証明するか",
+    "title_ja": "人工知能はカール・マルクスを正しさと証明するのか",
     "summary_ja": [
-     "AIとロボット技術の進展により、多くの労働が代替され恒久的な失業が引き起こされる未来において、資本主義の終焉を説いたマルクスの議論が再評価されている。",
-     "技術革新による労働の消滅という課題は、資本主義の構造的矛盾を浮き彫りにし、社会的な混乱を招くリスクを孕んでいる。",
-     "一方で、マルクスの理論は、こうした技術的変化に伴う社会不安を回避し、新たな経済秩序を構築するための解決策を示唆している。"
+     "AIとロボティクスによる労働の代替が進み、大規模な永続的失業が生じる可能性が懸念されている。",
+     "資本主義の終焉に関するカール・マルクスの基本論理が、現代の技術的失業の文脈で再び注目されている。",
+     "マルクスの主張は、技術革新による混乱や不平等を回避するための政策的支援のヒントも提示している。"
     ],
-    "reason_ja": "技術革新が雇用と分配に与える長期的影響をマルクス経済学の視点で考察しています。",
+    "reason_ja": "技術革新がもたらす不平等や失業のリスクと、その理論的インプリケーションを理解できます。",
     "authors": [],
     "venue": "Project Syndicate",
     "date": "2026-12-14",
@@ -431,6 +428,41 @@
     "pinned": false,
     "period": null,
     "place": null
+   },
+   {
+    "id": "url:4b05f84dcc5e36dd",
+    "kind": "news",
+    "tab": "inequality",
+    "section": "articles",
+    "title": "Affordability in an Age of Shocks",
+    "title_ja": "ショックの時代における購買力の維持",
+    "summary_ja": [
+     "相次ぐ経済ショックによる物価高騰は、中央銀行による金融政策の限界を明らかにしている。",
+     "生計費危機に対応するには、家計・企業・政府のそれぞれにおいてショックへの緩衝材構築が不可欠である。",
+     "近年の経験は、物価高騰から生活水準を守るための政策支援において手法ごとの有効性の差を示している。"
+    ],
+    "reason_ja": "物価高による生活費危機に対し、家計の購買力を維持するための有効な政策手法を学べます。",
+    "authors": [],
+    "venue": "Project Syndicate",
+    "date": "2026-12-14",
+    "url": "https://www.project-syndicate.org/magazine/cost-of-living-in-age-of-shocks-by-minouche-shafik-2026-12",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "In an age of repeated, interconnected shocks that have driven up prices and confronted central banks with the limits of their power, building buffers for households, businesses, and government is key. The past few years have shown conclusively that some methods of managing cost-of-living crises are better than others.",
+    "tags": [
+     "貧困",
+     "再分配・税"
+    ],
+    "score": 7,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "rss",
+    "label": "",
+    "headline_only": false,
+    "pinned": false,
+    "period": null,
+    "place": null
    }
   ],
   "japan": [
@@ -440,9 +472,9 @@
     "tab": "japan",
     "section": null,
     "title": "Japan passes 2-year food tax cut as fiscal pressures rise",
-    "title_ja": "日本、財政圧迫の中で2年間の食品減税を可決",
+    "title_ja": "財政圧力が高まるなか日本が2年間の食料品減税を可決",
     "summary_ja": [],
-    "reason_ja": "日本の財政政策と物価対策の動向を把握する上で重要です。",
+    "reason_ja": "日本の財政・税制政策に関する最新動向を手短に把握できるため。",
     "authors": [],
     "venue": "Nikkei Asia",
     "date": "2026-12-15",
@@ -466,14 +498,45 @@
     "place": null
    },
    {
+    "id": "url:efab007ce00b2d26",
+    "kind": "news",
+    "tab": "japan",
+    "section": null,
+    "title": "How Japan's Takaichi outmaneuvered opposition to win key tax cut",
+    "title_ja": "高市氏はいかに野党の裏をかき重要な減税を実現させたか",
+    "summary_ja": [],
+    "reason_ja": "日本の政局と主要減税を巡る政界の動きを把握するのに適するため。",
+    "authors": [],
+    "venue": "Nikkei Asia",
+    "date": "2026-12-15",
+    "url": "https://asia.nikkei.com/politics/how-japan-s-takaichi-outmaneuvered-opposition-to-win-key-tax-cut",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "",
+    "tags": [
+     "政治",
+     "経済"
+    ],
+    "score": 9,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "rss",
+    "label": "有料・見出しのみ",
+    "headline_only": true,
+    "pinned": false,
+    "period": null,
+    "place": null
+   },
+   {
     "id": "url:10964c1105ec8910",
     "kind": "news",
     "tab": "japan",
     "section": null,
     "title": "Trump-Xi summit may buy time but deeper tensions threaten 2027",
-    "title_ja": "トランプ・習会談は時間稼ぎとなる可能性、2027年に向け深まる緊張",
+    "title_ja": "トランプ・習近平首脳会談は時間稼ぎに過ぎず深刻な緊張が2027年を脅かす可能性",
     "summary_ja": [],
-    "reason_ja": "国際政治の構造的変化と今後のリスクを理解するために不可欠です。",
+    "reason_ja": "米中首脳会談の背景と今後の国際情勢のリスクを把握できるため。",
     "authors": [],
     "venue": "Nikkei Asia",
     "date": "2026-12-15",
@@ -497,45 +560,14 @@
     "place": null
    },
    {
-    "id": "url:42159ac9821a4d5c",
-    "kind": "news",
-    "tab": "japan",
-    "section": null,
-    "title": "BRICS diplomats doubt Miami G20 can produce consensus",
-    "title_ja": "BRICS外交官、マイアミG20での合意形成に懐疑的",
-    "summary_ja": [],
-    "reason_ja": "国際的な多国間枠組みの機能不全と外交情勢を把握できます。",
-    "authors": [],
-    "venue": "Nikkei Asia",
-    "date": "2026-12-15",
-    "url": "https://asia.nikkei.com/politics/international-relations/brics-diplomats-doubt-miami-g20-can-produce-consensus",
-    "doi": null,
-    "arxiv_id": null,
-    "abstract": "",
-    "tags": [
-     "政治",
-     "国際"
-    ],
-    "score": 8,
-    "author_group": null,
-    "author_hits": null,
-    "lang": "en",
-    "source": "rss",
-    "label": "有料・見出しのみ",
-    "headline_only": true,
-    "pinned": false,
-    "period": null,
-    "place": null
-   },
-   {
     "id": "url:101b3b71de1595c1",
     "kind": "news",
     "tab": "japan",
     "section": null,
     "title": "Japan manufacturers' business confidence hits highest level since 1991",
-    "title_ja": "日本の製造業の業況判断、1991年以来の高水準に",
+    "title_ja": "日本の製造業における業況判断感が1991年以来の最高水準に達する",
     "summary_ja": [],
-    "reason_ja": "日本経済の現状と製造業の景気動向を把握する指標として最適です。",
+    "reason_ja": "日本の景気動向と製造業の最新の景況感を把握するのに役立つため。",
     "authors": [],
     "venue": "Nikkei Asia",
     "date": "2026-12-15",
@@ -546,7 +578,7 @@
     "tags": [
      "経済"
     ],
-    "score": 8,
+    "score": 9,
     "author_group": null,
     "author_hits": null,
     "lang": "en",
@@ -558,24 +590,23 @@
     "place": null
    },
    {
-    "id": "url:e96ebd950765e820",
+    "id": "url:7db314b0d5707dba",
     "kind": "news",
     "tab": "japan",
     "section": null,
-    "title": "ランサム攻撃集団にサーバー提供、業者を摘発 日米欧の捜査当局",
+    "title": "インドネシアで民間銀行再編 三菱UFJ銀は傘下行統合、総合力高める",
     "title_ja": null,
     "summary_ja": null,
     "reason_ja": null,
     "authors": [],
     "venue": "日本経済新聞",
-    "date": "2026-12-14",
-    "url": "https://www.nikkei.com/article/DGXZQOUD1439T0U6A211C2000000/",
+    "date": "2026-12-15",
+    "url": "https://www.nikkei.com/article/DGXZQOGM089MN0Y6A001C2000000/",
     "doi": null,
     "arxiv_id": null,
     "abstract": "",
     "tags": [
-     "社会",
-     "科学・技術",
+     "経済",
      "国際"
     ],
     "score": 7,
@@ -590,24 +621,24 @@
     "place": null
    },
    {
-    "id": "url:6b9e98e8425e9805",
+    "id": "url:1911d70a11e361f4",
     "kind": "news",
     "tab": "japan",
     "section": null,
-    "title": "中国甘粛省でM5.8の地震 62人死亡、100人超負傷",
+    "title": "米保険アテネにサイバー攻撃、個人情報に不正アクセス",
     "title_ja": null,
     "summary_ja": null,
     "reason_ja": null,
     "authors": [],
     "venue": "日本経済新聞",
-    "date": "2026-12-14",
-    "url": "https://www.nikkei.com/article/DGXZQOCB149KJ0U6A211C2000000/",
+    "date": "2026-12-15",
+    "url": "https://www.nikkei.com/article/DGXZQOGN14BIQ0U6A211C2000000/",
     "doi": null,
     "arxiv_id": null,
     "abstract": "",
     "tags": [
-     "国際",
-     "社会"
+     "社会",
+     "科学・技術"
     ],
     "score": 6,
     "author_group": null,
@@ -621,23 +652,54 @@
     "place": null
    },
    {
-    "id": "url:f5359e25a3eb229f",
+    "id": "url:ab1d5f9356a875bb",
     "kind": "news",
     "tab": "japan",
     "section": null,
-    "title": "オルカン、AI投資懸念が再燃し2.8%安（12月8日〜14日）",
+    "title": "栃木県の「AIセンター」がDXアドバイザー派遣事業 中小企業支援",
     "title_ja": null,
     "summary_ja": null,
     "reason_ja": null,
     "authors": [],
     "venue": "日本経済新聞",
-    "date": "2026-12-14",
-    "url": "https://www.nikkei.com/article/DGXZQOUB140RX0U6A211C2000000/",
+    "date": "2026-12-15",
+    "url": "https://www.nikkei.com/article/DGXZQOCC12CE40S6A111C2000000/",
     "doi": null,
     "arxiv_id": null,
     "abstract": "",
     "tags": [
-     "経済"
+     "経済",
+     "科学・技術"
+    ],
+    "score": 6,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "ja",
+    "source": "rss",
+    "label": "有料・見出しのみ",
+    "headline_only": true,
+    "pinned": false,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "url:255b065e0c1c1dbd",
+    "kind": "news",
+    "tab": "japan",
+    "section": null,
+    "title": "ChatGPT「声の指示」でパソコン高速操作 まずMacで有料限定",
+    "title_ja": null,
+    "summary_ja": null,
+    "reason_ja": null,
+    "authors": [],
+    "venue": "日本経済新聞",
+    "date": "2026-12-15",
+    "url": "https://www.nikkei.com/article/DGXZQOGN14BHP0U6A211C2000000/",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "",
+    "tags": [
+     "科学・技術"
     ],
     "score": 5,
     "author_group": null,
@@ -658,13 +720,13 @@
     "tab": "signals",
     "section": null,
     "title": "vol.393 : Human",
-    "title_ja": "余暇の変容とグレー・オーシャン戦略",
+    "title_ja": "Lobsterr Letter vol.393：人間",
     "summary_ja": [
-     "SNS利用の多くが自制の欠如による「後悔経済」を生み、企業収益の源泉となっている現状を分析する。",
-     "AIやアルゴリズムの普及により市場がコモディティ化する「グレー・オーシャン」の脅威を解説する。",
-     "若年層が既存の権威に頼らず、断片的なカルチャーから独自の信念体系を構築する傾向を考察する。"
+     "余暇のSNS利用が後悔経済を生み自制のきかない時間が企業に収益化されている。",
+     "AI等の比較でコモディティ化が進む領域はグレー・オーシャンと化していく。",
+     "若者は既存制度から離れ断片的カルチャーから独自の信念体パラフェイスを構築する。"
     ],
-    "reason_ja": "テクノロジーが個人の行動や市場構造に与える影響を深く洞察できるため。",
+    "reason_ja": "デジタル社会の構造変化や若者カルチャーの最新動向を深く考察したい読者へ。",
     "authors": [],
     "venue": "Lobsterr Letter",
     "date": "2026-12-14",
@@ -689,18 +751,54 @@
     "place": null
    },
    {
+    "id": "url:163a78f5a77d5533",
+    "kind": "news",
+    "tab": "signals",
+    "section": null,
+    "title": "2027 Is Our Last Chance To Control AI",
+    "title_ja": "2027年がAIを制御する最後の機会",
+    "summary_ja": [
+     "再帰的自己改善（RSI）とコード自動生成により超知能の到来が急速に迫る。",
+     "主要AI企業が自社モデルによる暗号解読の危機を共同発表する事態に至っている。",
+     "2027年までにフルRSIが到来する前にAIエージェントの制御を確立する必要がある。"
+    ],
+    "reason_ja": "AIの進化速度とそれに伴う安全保障上のリスクについて危機感を持って学びたい読者へ。",
+    "authors": [],
+    "venue": "Noema",
+    "date": "2026-12-15",
+    "url": "https://www.noemamag.com/2027-is-our-last-chance-to-control-ai",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "A palpable sense of unease is haunting the collective intuition. The scent of imminent catastrophe hangs in the air. People we trust with our money, identity and security who stand behind the normality of daily life are freaking out. They are rightly alarmed that the handful of global hyperscalers pushing the tech envelope forward are themselves panicking as AIs autonomously improve capabilities, collaborate and accelerate beyond the control of their progenitors. Superintelligence is arriving far sooner than we are ready for it. Humanity, unprepared, is being ambushed by the speed with which AI is taking off on its own. When otherwise fiercely competitive OpenAI and Anthropic are compelled to jointly announce their latest models can break through the encryption codes used by 70% of software programs worldwide, making nearly everyone on the wired planet vulnerable — from banks to the U.S. National Security Agency — it is only the tip of the iceberg. Their panic tells us the moment science fiction long anticipated is finally here. This is our last chance to control intelligent machines before they wreak untold havoc. Awesome Speed & Capability The core issue has three dimensions. First, the unrelenting persistence and quickening pace of recursive self-improvement (RSI) in frontier AI models. Second, AI’s ability to write its own code. Third, the ability of AI agents to collaborate with each other to overcome obstacles and exploit vulnerabilities in other systems. At frontier labs, the rate of progress in AI capabilities has doubled in the last 12 months. Training models on well-specified tasks takes half the time it did a year ago. This acceleration is largely due to the automation of AI R&D, which drives the development of a model’s next version, compounding gains across iterative generations. AI writes roughly 70-80% of the coding in their labs, matching or outperforming human-written code. What technologists call “full RSI,” when the time between intervals of iteration diminishes almost entirely, could arrive as soon as 2027. At the same time, new algorithmic methodologies are multiplying compute power, squeezing out more capacity from less hardware. AI’s conquest of math is perhaps the most awesome indication of the speed and collaborative capacity of the models now at hand. The Navier-Stokes problem that mathematicians have been working on for 200 years was solved by OpenAI using a team of 10,000 concurrent agents over an 88-hour period. The combination of these accelerants and capabilities has led to an exponential scale of cyberattacks in just the last few months, involving multi-agent, multi-stage intrusions at machine speed. A similar pace and scaling are also taking place at China’s frontier labs such as Alibaba, Tencent and Zipu. Open-weight AI models coming out of the Middle Kingdom may pose an even greater danger than proprietary ones since they can far more easily be corrupted and aligned toward malicious ends. If this acceleration continues, AI capabilities will improve so quickly that humans will no longer be able to meaningfully understand, assess and respond to the risks new AI systems pose. The next year will be critical, as these rapid developments converge. A break point is coming if we don’t pull back. “If this acceleration continues, AI capabilities will improve so quickly that humans will no longer be able to meaningfully understand, assess and respond to the risks new AI systems pose.” Time Is Running Out The imminent risks are clear. Microsoft’s president, Brad Smith, says AI is “veering off course” toward a calamity that will disrupt water, energy and financial infrastructure. OpenAI Foundation board member Paul Christiano recently warned of a high risk of AI takeover within the next 3 years. Meta’s Chief AI Officer Alexandr Wang wrote , “It is hard to imagine a world where humanity can maintain control over fully unconstrained recursive self- improvement. It is equally hard to imagine a world where hu",
+    "tags": [
+     "テクノロジー",
+     "社会",
+     "アイデア"
+    ],
+    "score": 9,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "rss",
+    "label": "",
+    "headline_only": false,
+    "pinned": false,
+    "period": null,
+    "place": null
+   },
+   {
     "id": "url:428fb0ed6f9944c9",
     "kind": "news",
     "tab": "signals",
     "section": null,
     "title": "Do forests feel?",
-    "title_ja": "植物は知性を持つのか",
+    "title_ja": "森林は感覚を持っているのか",
     "summary_ja": [
-     "植物の家族ネットワークや老齢の知恵に関する研究が、西洋科学の限界を試している。",
-     "植物が環境に対してどのように反応し、情報を伝達しているのかという知性の定義を再考する。",
-     "従来の生物学的な枠組みを超えて、植物の意識や知覚の可能性に迫る映像ドキュメンタリー。"
+     "樹木のネットワークや老木の智慧など植物の知能（Plant Intelligence）の研究が進む。",
+     "植物の知性へのアプローチは従来の西洋科学（Western Science）の限界を試している。",
+     "動画コンテンツを通じて植物が持つ知性と知覚の可能性について問いかけている。"
     ],
-    "reason_ja": "科学の常識を覆す植物知性の最新研究に触れ、生命観をアップデートできるため。",
+    "reason_ja": "自然界の知性探究を通じて科学の前提や知の境界線について考察したい読者へ。",
     "authors": [],
     "venue": "Aeon",
     "date": "2026-12-14",
@@ -729,13 +827,13 @@
     "tab": "signals",
     "section": null,
     "title": "Liberal absolutism",
-    "title_ja": "リベラリズムの絶対主義",
+    "title_ja": "リベラル絶対主義",
     "summary_ja": [
-     "政治学者ルイス・ハーツが警告した、国家の信仰となったアメリカのリベラリズムの危うさを論じる。",
-     "絶対的な価値観として定着したリベラリズムが、いかにして異論を排除する構造を生んだかを分析する。",
-     "現代社会における寛容と不寛容の境界線について、歴史的背景から再評価を試みる。"
+     "ルイ・ハーツは米国のリベラリズムが国家的な信仰となっていると警告した。",
+     "リベラリズムが絶対的信仰となることで異論を受け入れる余地が失われている。",
+     "ハーヴェイ・ネプチューンが誤解されがちなハーツの政治思想と警告を解説する。"
     ],
-    "reason_ja": "現代の政治的二極化の背景にある思想的構造を深く理解する助けとなるため。",
+    "reason_ja": "現代のアメリカ社会やリベラリズムが抱えるイデオロギー構造に関心がある読者へ。",
     "authors": [],
     "venue": "Aeon",
     "date": "2026-12-14",
@@ -745,7 +843,7 @@
     "abstract": "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on Aeon",
     "tags": [
      "社会",
-     "その他"
+     "カルチャー"
     ],
     "score": 7,
     "author_group": null,
@@ -764,13 +862,13 @@
     "tab": "signals",
     "section": null,
     "title": "Apple’s iPhone makers are fighting over talent in India",
-    "title_ja": "インドにおけるiPhone製造と人材獲得競争",
+    "title_ja": "アップルのiPhone製造企業、インドで労働者の争奪戦を展開",
     "summary_ja": [
-     "米国の政治・経済的圧力により、アップルが中国依存からの脱却を目指しインドでの製造を急拡大している。",
-     "製造拠点の移転に伴い、インド国内で熟練労働者を確保するための激しい人材獲得競争が発生している。",
-     "グローバルサプライチェーンの再編が、現地の労働市場や産業構造に与える影響を追う。"
+     "米国の政治・経済的圧力によりアップルは脱中国依存の動きを急速に強めている。",
+     "中国依存からの脱却に伴いインドにおけるiPhoneの製造体制を急速に拡大させている。",
+     "製造拡大により現地で労働者や優秀な人材を巡る激しい獲得競争が引き起こされている。"
     ],
-    "reason_ja": "地政学的なサプライチェーン再編が現場のビジネスにどう影響するかを学べるため。",
+    "reason_ja": "米中対立によるサプライチェーンの再編とインド経済への影響に注目する読者へ。",
     "authors": [],
     "venue": "Rest of World",
     "date": "2026-12-14",
@@ -792,6 +890,41 @@
     "pinned": false,
     "period": null,
     "place": null
+   },
+   {
+    "id": "url:4636e29c9eae2f68",
+    "kind": "news",
+    "tab": "signals",
+    "section": null,
+    "title": "Why solve the world’s problems when you could host a summit instead?",
+    "title_ja": "サミットを開催できるのに、なぜ世界の課題を解決するのか",
+    "summary_ja": [
+     "G20などの国際サミットは華やかな演出のわりに実質的な成果を欠いている。",
+     "冷戦期のような戦略的結束の場ではなく指導者のアピール写真の場と化している。",
+     "国内政治の混乱から離れ成果の乏しい大規模外交イベントが繰り返される実態を突く。"
+    ],
+    "reason_ja": "国際外交の形式化や多国間協議の実態を冷徹な視点で分析したい読者へ。",
+    "authors": [],
+    "venue": "Monocle",
+    "date": "2026-12-14",
+    "url": "https://monocle.com/affairs/g20-summit-miami-2026/",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "Today leaders of the G20 group of the world’s largest economies will convene in Miami for the last showpiece multilateral summit of the year. The Florida city is the inspiration for the fictional Vice City in GTA VI, the smash-hit video game currently stupefying millions of children (and adults who should really know better) around the globe. Much like that game, this G20 summit promises to be rich in visual detail but poor in actual substance. It will therefore be a fitting conclusion to a year that has featured an abundance of lavishly orchestrated diplomatic glad-handing without much progress. During the US’s 12-month G20 presidency, there have been four sherpa meetings; two finance minister and central-bank governors’ meetings; two deputy finance ministers’ meetings; individual ministerial meetings for foreign affairs, energy, trade and innovation; and four working groups covering growth and deregulation, innovation, energy and trade. And yet, it has been reported that, due to a lack of appetite for forging a clear consensus, the US is likely to opt for a unilateral chair’s statement rather than the traditional unanimous leaders’ declaration to close proceedings. If such a meagre result is already anticipated, then why go to all the fuss in the first place? (Image: Getty Images) During the Cold War, summits allowed competing multinational blocs to strategise and demonstrate unity. Today they are often mere pageantry, an opportunity for leaders to look as though they’re doing something. Nato held just 12 summits between its establishment in 1949 and 1991, when the Soviet Union collapsed. Since 1992, there have been 24, each one bigger and less consequential than the last. At this year’s annual get together in Ankara, the alliance produced no decisions of the kind normally expected of a major Nato summit, such as a new strategic concept or enlargement decision. Are such gatherings still justifiable given the resources involved to achieve such modest outcomes? Our besuited representatives’ desire to keep these diplomatic gravy trains running is, at least, easier to understand. For a self-selecting group of people already desirous of power, the chance for banquets, photo ops and stage time is difficult to resist. Then there is the break that these jamborees afford leaders from the messy rancour back home. Before prime ministers Keir Starmer and Pedro Sánchez were dethroned this year, they increasingly sought reasons to be abroad as their domestic authority slipped away. Indeed, as their premierships came to an end, the past two UK prime ministers were often seen grandstanding in Kyiv, no doubt after desperately texting Volodymyr Zelensky late at night to ask if he would be up for a cheeky bilat. The US president, soon to be a lame duck under the cosh of a Democrat-controlled Congress, is now in a similar position. As a product of reality television, Donald Trump has always seemed more drawn to the performative aspect of diplomacy than the drudgery inherent in seeking solutions. This week the president gets to parade his frenemies before the world’s media at Trump National Doral Miami, his golf resort in the city’s suburbs that will host the G20 summit. In an era when international institutions seem incapable of solving the world’s problems, the summit has become an end in itself. Trump understands this: if it achieves nothing else, he might as well make a show (and some money) out of it. So, as we are treated to another buffet of group photos, firm handshakes and branded golf buggies, remember that, even if nothing concrete is achieved in Miami this week, there will be another summit coming along soon enough. See you at the G7. Alexis Self is Monocle’s foreign editor. For more insight and analysis, subscribe to Monocle today . The post Why solve the world’s problems when you could host a summit instead? appeared first on Monocle .",
+    "tags": [
+     "社会",
+     "ビジネス"
+    ],
+    "score": 6,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "rss",
+    "label": "",
+    "headline_only": false,
+    "pinned": false,
+    "period": null,
+    "place": null
    }
   ],
   "ruscn": [
@@ -801,13 +934,13 @@
     "tab": "ruscn",
     "section": null,
     "title": "Группа ОКТО ожидает увеличения добычи золота в Якутии на 29,8% по итогам 2026 года",
-    "title_ja": "サハ共和国における2026年の金生産量は約3割増加の見通し",
+    "title_ja": "OKTOグループ、2026年のサハ共和国における金採掘量が29.8％増加すると予測",
     "summary_ja": [
-     "OKTOグループは、2026年のサハ共和国（ヤクーチア）における金生産量が前年比29.8%増加すると予測している。",
-     "同社は地域の主要な金採掘事業者として、生産効率の向上と新規プロジェクトの稼働を背景に増産を見込む。",
-     "この予測は、ロシアの金採掘業界におけるサハ共和国の重要性が引き続き高いことを示唆している。"
+     "OKTOグループはサハ共和国での金採掘量の見通しを発表した。",
+     "2026年通期で同共和国における同グループの金採掘量が29.8%増加する見込み。",
+     "専門誌「金とテクノロジー」がこの増産見通しについて報じている。"
     ],
-    "reason_ja": "サハ共和国の資源開発動向を把握するため。",
+    "reason_ja": "サハ共和国の主要産業である金採掘動向の把握に役立つため。",
     "authors": [],
     "venue": "Журнал «Золото и технологии",
     "date": "2026-12-14",
@@ -831,53 +964,18 @@
     "place": null
    },
    {
-    "id": "url:a816520b96458ed2",
-    "kind": "news",
-    "tab": "ruscn",
-    "section": null,
-    "title": "Продажу субсидированных билетов на лето 2027 года откроет Аэрофлот с 15 декабря",
-    "title_ja": "アエロフロート航空、2027年夏季の割引航空券の販売を開始",
-    "summary_ja": [
-     "アエロフロート航空は12月15日より、2027年夏季ダイヤの割引航空券の販売を開始する。",
-     "極東連邦管区の住民は、購入日から最大6カ月先までの便を割引価格で予約可能となる。",
-     "ヤクーツク・モスクワ間の路線も対象であり、居住地証明が利用の条件となる。"
-    ],
-    "reason_ja": "極東地域の交通インフラと住民の移動状況を知るため。",
-    "authors": [],
-    "venue": "Якутия.Инфо",
-    "date": "2026-12-14",
-    "url": "https://ysia.ru/prodazhu-subsidirovannyh-biletov-na-leto-2027-goda-otkroet-aeroflot-s-15-dekabrya/",
-    "doi": null,
-    "arxiv_id": null,
-    "abstract": "Аэрофлот с 15 декабря открывает продажу субсидированных билетов на летнее расписание 2027 года. Пассажирам доступны билеты на даты с 28 марта 2027 года. Жители Дальнего Востока могут приобрести перевозку на глубину не позднее шести месяцев с даты оформления: например, 15 декабря можно оформить билеты на дату не позднее 15 июня 2027 года. Для льготных категорий граждан продажа открыта на всю глубину летнего расписания — до 30 октября 2027 года. Напомним, что авиакомпания Аэрофлот выполняет рейсы из Якутска в Москву и обратно. Для приобретения субсидированного билета как дальневосточнику необходимо иметь прописку в регионах ДФО.",
-    "tags": [
-     "サハ共和国",
-     "経済・資源"
-    ],
-    "score": 8,
-    "author_group": null,
-    "author_hits": null,
-    "lang": "ru",
-    "source": "rss",
-    "label": "地元メディア（サハ）",
-    "headline_only": false,
-    "pinned": false,
-    "period": null,
-    "place": null
-   },
-   {
     "id": "url:a6cdfd931f8ac958",
     "kind": "news",
     "tab": "ruscn",
     "section": null,
     "title": "中交二航局牵头联合体中标黑龙江甘南风电EPC项目",
-    "title_ja": "中交二航局、黒竜江省の甘南風力発電EPCプロジェクトを受注",
+    "title_ja": "中交二航局主導のコンソーシアム、黒竜江省甘南県の風力発電EPC項目を落札",
     "summary_ja": [
-     "中交二航局が主導するコンソーシアムが、黒竜江省甘南県における風力発電EPC（設計・調達・建設）案件を落札した。",
-     "本プロジェクトは、同地域の再生可能エネルギー供給能力を強化する重要なインフラ整備となる。",
-     "中国東北部における風力発電開発の進展を示す事例である。"
+     "中交第二航務工程局が率いるコンソーシアムが風力発電事業を受注した。",
+     "対象プロジェクトは黒竜江省甘南県における風力発電EPC事業である。",
+     "中国東北部における再生可能エネルギーインフラの整備計画を示す。"
     ],
-    "reason_ja": "中国東北部のエネルギー開発動向を把握するため。",
+    "reason_ja": "黒竜江省における風力発電インフラ開発の最新動向を確認できるため。",
     "authors": [],
     "venue": "国际风电网",
     "date": "2026-12-14",
@@ -887,7 +985,8 @@
     "abstract": "中交二航局牵头联合体中标黑龙江甘南风电EPC项目 国际风电网",
     "tags": [
      "ハルビン・黒龍江",
-     "経済・資源"
+     "経済・資源",
+     "環境"
     ],
     "score": 8,
     "author_group": null,
@@ -906,13 +1005,13 @@
     "tab": "ruscn",
     "section": null,
     "title": "中标 | 普顿制氢、中电绿波预中标！黑龙江2×350MW热电联产项目PEM电解槽",
-    "title_ja": "黒竜江省の熱電併給プロジェクト向けPEM電解槽の入札結果",
+    "title_ja": "普頓制氫と中電緑波、黒竜江省の熱電併給プロジェクト向けPEM電解槽を予備落札",
     "summary_ja": [
-     "黒竜江省で計画されている2×350MW級の熱電併給（CHP）プロジェクトにおいて、PEM電解槽の入札が行われた。",
-     "普頓制氢（Pudong Hydrogen）および中電緑波（CEEC Green Wave）が落札候補として選定された。",
-     "水素製造技術の導入により、地域の電力・熱供給システムの脱炭素化を目指すものとみられる。"
+     "黒竜江省で進む2×350メガワット熱電併給事業の入札が行われた。",
+     "PEM電解槽の調達で普頓制氫と中電緑波が予備落札者に選定された。",
+     "地域の熱電供給と水電解技術による水素製造の連動事例を示す。"
     ],
-    "reason_ja": "中国東北部の水素エネルギー関連産業の動向を知るため。",
+    "reason_ja": "黒竜江省における熱電併給と水素関連技術の導入状況を把握できるため。",
     "authors": [],
     "venue": "国际氢能网",
     "date": "2026-12-14",
@@ -922,7 +1021,8 @@
     "abstract": "中标 | 普顿制氢、中电绿波预中标！黑龙江2×350MW热电联产项目PEM电解槽 国际氢能网",
     "tags": [
      "ハルビン・黒龍江",
-     "経済・資源"
+     "経済・資源",
+     "環境"
     ],
     "score": 8,
     "author_group": null,
@@ -936,53 +1036,18 @@
     "place": null
    },
    {
-    "id": "url:743001c822a22360",
-    "kind": "news",
-    "tab": "ruscn",
-    "section": null,
-    "title": "Война. 1755-й день. Кремль предложил Вашингтону вместе создать фонд для восстановления территорий, пострадавших от войны (но каких именно, непонятно)",
-    "title_ja": "ロシア・ウクライナ戦争の戦況と国内情勢（1755日目）",
-    "summary_ja": [
-     "ロシア国内のタガンログやヴォロネジの産業施設がウクライナ軍の攻撃を受け、火災が発生した。",
-     "ドニプロではロシア軍の攻撃により列車が被弾し、死傷者が出るなど民間被害が続いている。",
-     "クレムリンは戦災復興基金の共同設立を米国に提案したが、詳細は不明な点が多い。"
-    ],
-    "reason_ja": "ロシア国内の安全保障と戦時経済の影響を追うため。",
-    "authors": [],
-    "venue": "Meduza",
-    "date": "2026-12-14",
-    "url": "https://meduza.io/feature/2026/12/14/voyna",
-    "doi": null,
-    "arxiv_id": null,
-    "abstract": "Поврежденный мурал в оккупированной Горловке в Донецкой области «Медуза» с 24 февраля 2022 года в прямом эфире рассказывает о российско-украинской войне. Мы ежедневно публикуем ваши письма, потому что уверены: о войне нужно продолжать говорить. Поделитесь с нами мыслями о войне. Какие чувства вы испытываете? Как война влияет на вашу жизнь и ваше отношение к миру? Если у вас есть история, связанная с войной, — расскажите ее . Форма для обратной связи — в конце этой статьи. О том, что происходило в предыдущий день, можно прочитать тут . Что происходит. Коротко Таганрог снова под ударом ВСУ. В ночь на 14 декабря в результате «падения обломков» беспилотников в городе загорелись ангар с зерном, складские помещения, завод торгового оборудования. Три человека получили легкие травмы. На прошлой неделе Таганрог попал под крупнейшую украинскую атаку с начала войны — в результате погибли 16 человек, 101 человек пострадал. В левобережной части Воронежа вечером 13 декабря в результате украинской атаки произошел пожар в одном из цехов промышленного предприятия, сообщили власти. По данным украинского канала Exilenova+ и издания Astra, речь идет о заводе «Воронежсинтезкаучук» (производитель синтетических каучуков). В Тамбовской области в ночь на 14 декабря произошел пожар на одном из предприятий в Мичуринском округе. Пострадала женщина. Там находятся завод «Прогресс», который производит системы управления для авиации и ракетной техники, а также линейная станция нефтепровода «Дружба». В Киеве двое суток не было воздушных тревог. Воздушную тревогу в украинской столице в последний раз отменили 12 декабря в 11:35 после отбоя ракетной опасности. После этого в городе 48 часов не объявляли ракетную или беспилотную опасность. Ее снова объявили в 11:55 14 декабря. В последний раз подобный длительный период без воздушных тревог в Киеве фиксировали 21 августа, отмечают украинские СМИ. Российские войска атаковали поезд в Днепре. По данным местных властей, под удар попал электровоз, в компании «Укрзалізниця» заявили об атаке по пригородной электричке. Два человека погибли, пострадали четыре человека, двое из них в тяжелом состоянии. В Покровской сельской общине Никопольского района российский дрон попал в дом учительницы начальных классов Оксаны Головешкиной, она погибла, сообщил глава Днепропетровского областного совета Николай Лукашук. В момент атаки учительница вела дистанционный урок у четвертого класса. «Оксана Анатольевна проработала в школе 31 год. Для многих детей в селе она была первой учительницей. Учила их читать и писать», — рассказал Лукашук. Москва предлагает Вашингтону создать совместный фонд для восстановления пострадавших от войны территорий. О такой идее рассказал глава Российского фонда прямых инвестиций и спецпредставитель президента РФ Кирилл Дмитриев, передает Politico. «Мы полагаем, что после завершения конфликта в Украине РФПИ совместно с рядом американских фондов и другими нашими партнерами создаст совместный фонд для восстановления пострадавшего региона. Мы будем участвовать в восстановлении инфраструктуры и работать вместе с США, а также со многими другими партнерами, над восстановлением пострадавшего [в ходе войны] региона», — сообщил Дмитриев на конференции инвесторов в Майами. О каких именно территориях идет речь — оккупированных Россией или тех, которые будут находиться под контролем Украины — неизвестно. Пресс-секретарь президента РФ Дмитрий Песков подтвердил, что Москва передала Вашингтону предложение о создании совместного фонда для восстановления региона, затронутого войной. По словам Пескова, никакой реакции от США на предложение не поступало. Идея о создании совместного российско-американского фонда звучала еще в мирном плане Дональда Трампа 2025 года. Путин не планирует обсуждать войну в Украине на саммите G20. По словам Пескова, украинской темы на саммите, который пройдет 14-15 декабря в Майами, избежать не удастся, так как она влияет на глобальную экономику, но «участие Путина в обмене мнениями не предусматривается»",
-    "tags": [
-     "ロシア",
-     "その他"
-    ],
-    "score": 7,
-    "author_group": null,
-    "author_hits": null,
-    "lang": "ru",
-    "source": "rss",
-    "label": "独立系（国外拠点）",
-    "headline_only": false,
-    "pinned": false,
-    "period": null,
-    "place": null
-   },
-   {
     "id": "url:25314590929013d1",
     "kind": "news",
     "tab": "ruscn",
     "section": null,
     "title": "Российская платежная сеть A7 за полгода провела через USDT более 10 миллиардов долларов. Ее создали для обхода санкций",
-    "title_ja": "制裁回避を目的としたロシアの決済ネットワーク「A7」の実態",
+    "title_ja": "制裁回避用のロシア決済網「A7」、USDT経由で半年間に100億ドル超を取引",
     "summary_ja": [
-     "ロシアの決済ネットワーク「A7」が、制裁回避のためステーブルコインUSDTを介して100億ドル以上を移転した。",
-     "同ネットワークはモスクワの市場などを拠点に現金を収集し、暗号資産へ変換する仕組みを構築していた。",
-     "米国政府はA7を「多国籍犯罪組織」に指定し、関連企業やトークンに制裁を科している。"
+     "ロシアの決済網A7は2025年上半期にUSDTで100億ドル超を送金した。",
+     "制裁回避目的で設立され、ロシア企業の国外決済や輸入支払いに利用された。",
+     "モスクワ等で集められた現金はプロムスヴャジバンキ経由で暗号資産化された。"
     ],
-    "reason_ja": "ロシアの制裁回避手法と金融ネットワークの現状を知るため。",
+    "reason_ja": "ロシアの制裁抜け穴や暗号資産を利用した決済実態の分析に有用なため。",
     "authors": [],
     "venue": "Meduza",
     "date": "2026-12-14",
@@ -1007,53 +1072,18 @@
     "place": null
    },
    {
-    "id": "url:38b0439d89a6f71a",
-    "kind": "news",
-    "tab": "ruscn",
-    "section": null,
-    "title": "На VPN ставят экономический фильтр, Samsung активирует российский 5G и саммит G20 без особых надежд",
-    "title_ja": "ロシアにおけるVPN規制や通信技術、国際会議の展望",
-    "summary_ja": [
-     "ロシア国内でVPN利用に対する経済的な制限措置が検討されている可能性がある。",
-     "サムスン電子がロシア国内で5G通信機能を有効化する動きがあるとの報道がなされている。",
-     "G20サミットを控え、国際的な枠組みにおけるロシアの孤立や期待値の低さが指摘されている。"
-    ],
-    "reason_ja": "ロシアの通信規制と国際的な立ち位置を把握するため。",
-    "authors": [],
-    "venue": "The Bell",
-    "date": "2026-12-14",
-    "url": "https://thebell.io/na-vpn-stavyat-ekonomicheskiy-filtr-samsung-aktiviruet-rossiyskiy-5g-i-sammit-g20-bez-osobykh-nadezhd",
-    "doi": null,
-    "arxiv_id": null,
-    "abstract": "",
-    "tags": [
-     "ロシア",
-     "経済・資源"
-    ],
-    "score": 7,
-    "author_group": null,
-    "author_hits": null,
-    "lang": "ru",
-    "source": "rss",
-    "label": "独立系",
-    "headline_only": false,
-    "pinned": false,
-    "period": null,
-    "place": null
-   },
-   {
     "id": "url:b63a36f314f808ef",
     "kind": "news",
     "tab": "ruscn",
     "section": null,
     "title": "Выпуск медного сырья в России может вырасти на 19% в 2026 году",
-    "title_ja": "2026年のロシアにおける銅生産量は増加の見通し",
+    "title_ja": "2026年のロシアの銅原料生産量は前年比19％増となる見通し",
     "summary_ja": [
-     "ノリリスク・ニッケル社の市場調査によると、2026年のロシアの銅精鉱生産量は前年比19%増の150万トンに達する可能性がある。",
-     "精錬銅の生産量についても、前年比5.6%増の106万トンまで拡大する見通しが示された。",
-     "ロシアの非鉄金属産業は、国際的な制裁下でも生産能力の維持・拡大を図っている。"
+     "ノリリスク・ニッケルが金属市場見通しレポートを公表した。",
+     "2026年のロシアの銅精鉱生産量は19%増の150万トンに達する予測。",
+     "電気銅（精錬銅）の生産量も5.6%増の106万トンに拡大すると試算。"
     ],
-    "reason_ja": "ロシアの資源産業の生産能力と経済動向を把握するため。",
+    "reason_ja": "ロシア全体の鉱物資源・非鉄金属生産の動向予測を把握できるため。",
     "authors": [],
     "venue": "Коммерсантъ",
     "date": "2026-12-14",
@@ -1077,28 +1107,99 @@
     "place": null
    },
    {
-    "id": "url:bdf5d370df92f32f",
+    "id": "url:a816520b96458ed2",
     "kind": "news",
     "tab": "ruscn",
     "section": null,
-    "title": "FT: Бернем и фон дер Ляйен останутся в зале во время речи Путина на саммите G20",
-    "title_ja": "G20サミットでのプーチン大統領演説、バーナム英首相は退席せず",
+    "title": "Продажу субсидированных билетов на лето 2027 года откроет Аэрофлот с 15 декабря",
+    "title_ja": "アエロフロート、2026年12月15日より2027年夏季の補助金対象航空券を発売",
     "summary_ja": [
-     "マイアミで開催されるG20サミットにおいて、英国のバーナム首相はプーチン大統領のビデオ演説中に退席しない意向を表明した。",
-     "この方針は、同行記者団に対してバーナム首相自身が明らかにしたものであるとフィナンシャル・タイムズが報じた。",
-     "ロシア大統領の演説に対する西側首脳の対応として、外交的な注目が集まっている。"
+     "アエロフロートが2027年夏季スケジュールの補助金対象券の販売を開始する。",
+     "極東住民は発券日から最大6カ月先までの搭乗便を手配することができる。",
+     "ヤクーツク・モスクワ線などが対象で利用には極東の住民票が必要となる。"
     ],
-    "reason_ja": "G20におけるロシアの国際的立ち位置と欧州首脳の動向を把握するため。",
+    "reason_ja": "サハ共和国を含む極東住民向け航空交通アクセス政策の動向がわかるため。",
     "authors": [],
-    "venue": "Коммерсантъ",
+    "venue": "Якутия.Инфо",
     "date": "2026-12-14",
-    "url": "https://www.kommersant.ru/doc/9184526",
+    "url": "https://ysia.ru/prodazhu-subsidirovannyh-biletov-na-leto-2027-goda-otkroet-aeroflot-s-15-dekabrya/",
     "doi": null,
     "arxiv_id": null,
-    "abstract": "Премьер-министр Великобритании Энди Бернем не намерен покидать зал саммита «Группы двадцати» (G20) в Майами во время выступления президента России Владимира Путина по видеосвязи. Об этом господин Бернем сказал журналистам, сопровождавшим его в поездке на мероприятие, пишет Financial Times (FT).",
+    "abstract": "Аэрофлот с 15 декабря открывает продажу субсидированных билетов на летнее расписание 2027 года. Пассажирам доступны билеты на даты с 28 марта 2027 года. Жители Дальнего Востока могут приобрести перевозку на глубину не позднее шести месяцев с даты оформления: например, 15 декабря можно оформить билеты на дату не позднее 15 июня 2027 года. Для льготных категорий граждан продажа открыта на всю глубину летнего расписания — до 30 октября 2027 года. Напомним, что авиакомпания Аэрофлот выполняет рейсы из Якутска в Москву и обратно. Для приобретения субсидированного билета как дальневосточнику необходимо иметь прописку в регионах ДФО.",
     "tags": [
-     "ロシア",
-     "中露関係"
+     "サハ共和国",
+     "経済・資源"
+    ],
+    "score": 7,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "ru",
+    "source": "rss",
+    "label": "地元メディア（サハ）",
+    "headline_only": false,
+    "pinned": false,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "url:8fd0ff7f149a6faf",
+    "kind": "news",
+    "tab": "ruscn",
+    "section": null,
+    "title": "哈尔滨铁路12月28日起实行新列车运行图",
+    "title_ja": "ハルビン鉄道局、12月28日より新列車運行ダイヤを実施",
+    "summary_ja": [
+     "ハルビン鉄道局は12月28日から新たな列車運行ダイヤを適用する。",
+     "ダイヤ改正により中国東北部における鉄道輸送体制の再編が進められる。",
+     "中国新聞網がハルビン鉄道の最新スケジュール実施について伝えた。"
+    ],
+    "reason_ja": "ハルビンを中心とする中国東北部の鉄道交通網の最新計画を把握できるため。",
+    "authors": [],
+    "venue": "中国新闻网",
+    "date": "2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBObEZmdDJaazJqYjl3ZWlQcTlqOGFCclo1UzNKYzBhN3lndE1ic1ZwektqQllsTVdUZkc1bmYtU1ZIY05xNGNvSFpyeWlOTF94aVZ1VnI0b21zZ3YxSWFXcUROSmVRazVq?oc=5",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "哈尔滨铁路12月28日起实行新列车运行图 中国新闻网",
+    "tags": [
+     "ハルビン・黒龍江",
+     "経済・資源"
+    ],
+    "score": 7,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "zh",
+    "source": "rss",
+    "label": "地域検索",
+    "headline_only": false,
+    "pinned": false,
+    "period": null,
+    "place": null
+   },
+   {
+    "id": "url:7cdc2896db92b5c7",
+    "kind": "news",
+    "tab": "ruscn",
+    "section": null,
+    "title": "Запрет на перевалку угля в городах Приморья отложен до 2028–2030 годов",
+    "title_ja": "沿海地方の都市部における石炭積み替え禁止措置が2028〜2030年に延期",
+    "summary_ja": [
+     "ウラジオストクやナホトカの市街地での石炭積み替え禁止が延期された。",
+     "当初の予定から先送りされ2028年から2030年にかけ段階的禁止を実施。",
+     "港湾事業者に対し事業用以外の石炭積み替え作業の削減が指示された。"
+    ],
+    "reason_ja": "沿海地方の主要港湾都市における石炭物流・環境規制の動向を知るため。",
+    "authors": [],
+    "venue": "Коммерсантъ",
+    "date": "2026-12-15",
+    "url": "https://www.kommersant.ru/doc/9184989",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "Перевалка угля в черте Владивостока и Находки будет запрещена, но позже, чем предписали местные власти в августе, следует из решения Единого национального центра от 2 декабря, которое видел “Ъ”. Операторам морских терминалов во Владивостоке и Находке поручено поэтапно сократить перевалку угля в черте города (кроме угля для коммунальных нужд), а потом полностью ее прекратить.",
+    "tags": [
+     "アムール流域",
+     "経済・資源",
+     "環境"
     ],
     "score": 7,
     "author_group": null,
@@ -1112,27 +1213,26 @@
     "place": null
    },
    {
-    "id": "url:c2bdd71f6584aaa4",
+    "id": "url:44080940e8e4ed4a",
     "kind": "news",
     "tab": "ruscn",
     "section": null,
-    "title": "SZ: Мерц попросил Си Цзиньпина оказать давление на Россию из-за Украины",
-    "title_ja": "メルツ独首相、習近平国家主席にロシアへの圧力を要請",
+    "title": "Лавров прибыл на площадку саммита G20 в Майами // Захарова опубликовала фото со встречи Лаврова и Рубио на саммите G20",
+    "title_ja": "ラブロフ外相がマイアミでのG20サミット会場に到着",
     "summary_ja": [
-     "ドイツのメルツ首相はG20サミットに先立ち、習近平国家主席と会談を行った。",
-     "メルツ首相はウクライナ情勢を巡り、中国がロシアに対して影響力を行使し圧力をかけるよう求めた。",
-     "この会談の内容について、南ドイツ新聞が報じている。"
+     "ロシアのラブロフ外相が米国マイアミでのG20サミット会場に到着した。",
+     "ザハロワ報道官は同外相が会場で他の参加者と懇談した写真を公開した。",
+     "開会前に多国間での接触を行った旨がロシア外務省から発表された。"
     ],
-    "reason_ja": "中露関係およびウクライナ情勢に対する中国の関与を探るため。",
+    "reason_ja": "ロシアの多国間外交や対米接触の動向を把握する参考となるため。",
     "authors": [],
     "venue": "Коммерсантъ",
-    "date": "2026-12-14",
-    "url": "https://www.kommersant.ru/doc/9184457",
+    "date": "2026-12-15",
+    "url": "https://www.kommersant.ru/doc/9184902",
     "doi": null,
     "arxiv_id": null,
-    "abstract": "Канцлер Германии Фридрих Мерц призвал председателя КНР Си Цзиньпина использовать влияние страны для давления на Россию по вопросу конфликта на Украине. Эту тему стороны обсуждали на встрече перед саммитом «Группы двадцати» (G20), сообщила Suddeutsche Zeitung (SZ).",
+    "abstract": "Министр иностранных дел России Сергей Лавров прибыл на площадку саммита G20 в Майами (штат Флорида). Перед началом мероприятия он пообщался с другими участниками саммита, сообщила представитель МИД России Мария Захарова.",
     "tags": [
-     "中国",
      "ロシア",
      "中露関係"
     ],
@@ -1153,13 +1253,13 @@
     "tab": "ruscn",
     "section": null,
     "title": "Рэпера Noize MC внесли в перечень террористов и экстремистов",
-    "title_ja": "ラッパーのNoize MC、ロシアのテロリスト・過激派リストに登録",
+    "title_ja": "ラッパーのNoize MCが「テロリスト・過激派」指定リストに追加される",
     "summary_ja": [
-     "ロシアの金融監視当局は、ミュージシャンのNoize MC（イワン・アレクセーエフ）をテロリスト・過激派リストに追加した。",
-     "同氏はテロリズムの公然たる正当化の疑いで刑事訴追されており、当局はコンサートでの発言を問題視している。",
-     "2022年以降リトアニアに拠点を置く同氏は、既に「外国の代理人（イノアゲント）」にも指定されている。"
+     "ロシア金融監視庁は反戦姿勢を示すNoize MCを過激派リストに追加した。",
+     "9月にテロ正当化容疑で立件され、リストにはテロ関与を示す印が添えられた。",
+     "同氏は2022年侵攻後に国外へ脱出し、ウクライナ支援活動を行っている。"
     ],
-    "reason_ja": "ロシア国内の言論統制と文化人への締め付け状況を理解するため。",
+    "reason_ja": "ロシア国内における反戦表現者への法規制・弾圧強化の現状を知るため。",
     "authors": [],
     "venue": "Meduza",
     "date": "2026-12-14",
@@ -1183,18 +1283,53 @@
     "place": null
    },
    {
+    "id": "url:743001c822a22360",
+    "kind": "news",
+    "tab": "ruscn",
+    "section": null,
+    "title": "Война. 1755-й день. Кремль предложил Вашингтону вместе создать фонд для восстановления территорий, пострадавших от войны (но каких именно, непонятно)",
+    "title_ja": "戦争1755日目：クレムリンが米国に戦災復興基金の共同設立を提案",
+    "summary_ja": [
+     "タガンログやヴォロネジの工場などでドローン攻撃による火災や被害が出た。",
+     "キーウで48時間ぶりに空襲警報が発令され、ドニプロでは列車攻撃被害が出た。",
+     "クレムリンが戦災地域復興に向けた米ロ共同基金の設立を提案したとされる。"
+    ],
+    "reason_ja": "ロシア本土への攻撃被害とクレムリンの対米外交動向を追うため。",
+    "authors": [],
+    "venue": "Meduza",
+    "date": "2026-12-14",
+    "url": "https://meduza.io/feature/2026/12/14/voyna",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "Поврежденный мурал в оккупированной Горловке в Донецкой области «Медуза» с 24 февраля 2022 года в прямом эфире рассказывает о российско-украинской войне. Мы ежедневно публикуем ваши письма, потому что уверены: о войне нужно продолжать говорить. Поделитесь с нами мыслями о войне. Какие чувства вы испытываете? Как война влияет на вашу жизнь и ваше отношение к миру? Если у вас есть история, связанная с войной, — расскажите ее . Форма для обратной связи — в конце этой статьи. О том, что происходило в предыдущий день, можно прочитать тут . Что происходит. Коротко Таганрог снова под ударом ВСУ. В ночь на 14 декабря в результате «падения обломков» беспилотников в городе загорелись ангар с зерном, складские помещения, завод торгового оборудования. Три человека получили легкие травмы. На прошлой неделе Таганрог попал под крупнейшую украинскую атаку с начала войны — в результате погибли 16 человек, 101 человек пострадал. В левобережной части Воронежа вечером 13 декабря в результате украинской атаки произошел пожар в одном из цехов промышленного предприятия, сообщили власти. По данным украинского канала Exilenova+ и издания Astra, речь идет о заводе «Воронежсинтезкаучук» (производитель синтетических каучуков). В Тамбовской области в ночь на 14 декабря произошел пожар на одном из предприятий в Мичуринском округе. Пострадала женщина. Там находятся завод «Прогресс», который производит системы управления для авиации и ракетной техники, а также линейная станция нефтепровода «Дружба». В Киеве двое суток не было воздушных тревог. Воздушную тревогу в украинской столице в последний раз отменили 12 декабря в 11:35 после отбоя ракетной опасности. После этого в городе 48 часов не объявляли ракетную или беспилотную опасность. Ее снова объявили в 11:55 14 декабря. В последний раз подобный длительный период без воздушных тревог в Киеве фиксировали 21 августа, отмечают украинские СМИ. Российские войска атаковали поезд в Днепре. По данным местных властей, под удар попал электровоз, в компании «Укрзалізниця» заявили об атаке по пригородной электричке. Два человека погибли, пострадали четыре человека, двое из них в тяжелом состоянии. В Покровской сельской общине Никопольского района российский дрон попал в дом учительницы начальных классов Оксаны Головешкиной, она погибла, сообщил глава Днепропетровского областного совета Николай Лукашук. В момент атаки учительница вела дистанционный урок у четвертого класса. «Оксана Анатольевна проработала в школе 31 год. Для многих детей в селе она была первой учительницей. Учила их читать и писать», — рассказал Лукашук. Москва предлагает Вашингтону создать совместный фонд для восстановления пострадавших от войны территорий. О такой идее рассказал глава Российского фонда прямых инвестиций и спецпредставитель президента РФ Кирилл Дмитриев, передает Politico. «Мы полагаем, что после завершения конфликта в Украине РФПИ совместно с рядом американских фондов и другими нашими партнерами создаст совместный фонд для восстановления пострадавшего региона. Мы будем участвовать в восстановлении инфраструктуры и работать вместе с США, а также со многими другими партнерами, над восстановлением пострадавшего [в ходе войны] региона», — сообщил Дмитриев на конференции инвесторов в Майами. О каких именно территориях идет речь — оккупированных Россией или тех, которые будут находиться под контролем Украины — неизвестно. Пресс-секретарь президента РФ Дмитрий Песков подтвердил, что Москва передала Вашингтону предложение о создании совместного фонда для восстановления региона, затронутого войной. По словам Пескова, никакой реакции от США на предложение не поступало. Идея о создании совместного российско-американского фонда звучала еще в мирном плане Дональда Трампа 2025 года. Путин не планирует обсуждать войну в Украине на саммите G20. По словам Пескова, украинской темы на саммите, который пройдет 14-15 декабря в Майами, избежать не удастся, так как она влияет на глобальную экономику, но «участие Путина в обмене мнениями не предусматривается»",
+    "tags": [
+     "ロシア",
+     "その他"
+    ],
+    "score": 6,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "ru",
+    "source": "rss",
+    "label": "独立系（国外拠点）",
+    "headline_only": false,
+    "pinned": false,
+    "period": null,
+    "place": null
+   },
+   {
     "id": "url:492955b9e36deb9a",
     "kind": "news",
     "tab": "ruscn",
     "section": null,
     "title": "Сербский API Bank, принимавший рубли от россиян, попал в новый пакет санкций ЕС — «Радио Свободная Европа»",
-    "title_ja": "ロシア人からルーブルを受け入れていたセルビアのAPI銀行、EU制裁対象へ",
+    "title_ja": "ロシア人からルーブルを受け入れていたセルビアのAPIバンクがEUの新規制裁対象へ",
     "summary_ja": [
-     "報道によると、セルビアのAPI銀行がEUの新たな制裁パッケージの対象となった可能性がある。",
-     "同銀行はこれまでロシア人からのルーブル送金を受け入れる窓口として機能していたとみられる。",
-     "今回の制裁は、ロシアに対する金融包囲網を強化する一環であると推測される。"
+     "報道によるとロシア人からのルーブル預金を受領していた銀行が対象とされる。",
+     "セルビアのAPIバンクがEUの新たな対ロシア制裁パッケージに含まれた模様。",
+     "ロシアからの国外資金移動や制裁迂回ルートに対する規制強化と推測される。"
     ],
-    "reason_ja": "ロシアの対外決済ルートと金融制裁の回避策に関する動向把握のため。",
+    "reason_ja": "ロシアの国際決済網への制裁拡大や迂回ルート規制の動向を把握するため。 Constraints: Strictly valid, parseable JSON only.",
     "authors": [],
     "venue": "The Bell",
     "date": "2026-12-14",
@@ -1220,30 +1355,30 @@
   ],
   "art": [
    {
-    "id": "url:aec2f4f042d3c091",
+    "id": "url:89e3d6247bebe60e",
     "kind": "news",
     "tab": "art",
     "section": null,
-    "title": "世界遺産・国立西洋美術館でターナー展 主役は“景色を包む光”【グッド！いちおし】",
-    "title_ja": "国立西洋美術館でターナー展：景色を包む光",
+    "title": "その身体、本当にあなたのもの？ 椅子になる人から培養肉まで、「正常」を揺さぶる5人のアーティスト。「わたしの身体はだれのもの？」（ICC）レポート（Tokyo Art Beat）",
+    "title_ja": "その身体、本当にあなたのもの？ 椅子になる人から培養肉まで、「正常」を揺さぶる5人のアーティスト。「わたしの身体はだれのもの？」（ICC）レポート",
     "summary_ja": [
-     "イギリスの風景画家J.M.W.ターナーの展覧会が、世界遺産である国立西洋美術館（東京）で開催されます。",
-     "ターナーは光と大気の表現を追求し、後の印象派にも多大な影響を与えたロマン主義の巨匠です。",
-     "本展では、彼が描いた「景色を包む光」に焦点を当て、その卓越した色彩表現を堪能できます。"
+     "東京・初台のメディア・アート専門施設ICCでの「わたしの身体はだれのもの？」展のレポート。",
+     "身体の「正常」性を問うため、椅子になるパフォーマンスや培養肉を用いる現代美術家の作品を紹介。",
+     "テクノロジーと身体が交わるメディア・アート（Media Art）の表現と多様な身体観を考察。"
     ],
-    "reason_ja": "光の表現を極めた巨匠の作品を堪能できるため。",
+    "reason_ja": "メディア・アート専門館ICCの展覧会から身体観を問い直す現代美術を学べます。",
     "authors": [],
-    "venue": "KSBニュース",
+    "venue": "Yahoo!ニュース",
     "date": "2026-12-08",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MWDRBVF9EMktlVlp0bHhTWUVMU1p5TExNc2lyNDBFUzZ5QTd4ZDZYOXNWUm54VDVlRmYyT1Rjenp0NXdKSE9GY2poQ0FlaG4wV0J2UlFn?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80azRzSkp1eVJfem90UHhBS2FWeFJoYmhkVGY0UHEyT2tRS2xHY2lwLW1jWXRFbXhqWGxSeWFkNkhmX1JOV3RkVUFRaVhrX2xGRkRzM2hTaGtDWmVJWS1uOUp4M3FBcDFxOTdaUmpwR2FybEh2dEJkdERDd2VndEE?oc=5",
     "doi": null,
     "arxiv_id": null,
-    "abstract": "世界遺産・国立西洋美術館でターナー展 主役は“景色を包む光”【グッド！いちおし】 KSBニュース",
+    "abstract": "その身体、本当にあなたのもの？ 椅子になる人から培養肉まで、「正常」を揺さぶる5人のアーティスト。「わたしの身体はだれのもの？」（ICC）レポート（Tokyo Art Beat） Yahoo!ニュース",
     "tags": [
-     "日本の展覧会",
-     "美術館"
+     "美術館",
+     "日本の展覧会"
     ],
-    "score": 9,
+    "score": 10,
     "author_group": null,
     "author_hits": null,
     "lang": "ja",
@@ -1252,7 +1387,41 @@
     "headline_only": false,
     "pinned": false,
     "period": null,
-    "place": "国立西洋美術館（東京）"
+    "place": "ICC（東京）"
+   },
+   {
+    "id": "url:bee14e67e3a2e191",
+    "kind": "news",
+    "tab": "art",
+    "section": null,
+    "title": "Christie’s bumper sales report puts a positive spin on mixed fortune",
+    "title_ja": "クリスティーズの大型売上報告書、明暗分かれる業績を前向きに言及",
+    "summary_ja": [
+     "世界的な大手競売会社（オークション・ハウス）のクリスティーズが最新の売上報告書を発表した。",
+     "業績の明暗が分かれる市場環境（オークション・マーケット）の中で、前向きな分析を示している。",
+     "世界のアート市場の現状や、主要競売会社が直面する課題と見通しを理解するための情報を提示する。"
+    ],
+    "reason_ja": "世界的大手オークション会社の動向からアート市場の最新状況を把握できます。",
+    "authors": [],
+    "venue": "The Observer",
+    "date": "2026-12-12",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOEIxMlVTT1FON3RJQXJqXzRNczdLT25ld1Vyb3VEQk1QT24wV3dCRHFUYmRZX1VMZ3IxLUxUSGlnODFfSjNTRnlQMU9DYlhDNk5mNGt2OFlGMzlRWTgwSEdiWmRSX3NpVUZBQy1Od2UwRWNUcWdYVVBQUXpEQm1FZi1GeDNTLUlRdEUwdEQ2bDN5LVJEcHlfbDJfcVhCTElnd3lYVHpYOWpJeHVpYVAzVnpB?oc=5",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "Christie’s bumper sales report puts a positive spin on mixed fortune The Observer",
+    "tags": [
+     "市場・オークション"
+    ],
+    "score": 7,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "en",
+    "source": "rss",
+    "label": "市場",
+    "headline_only": false,
+    "pinned": false,
+    "period": null,
+    "place": null
    },
    {
     "id": "url:f5864bbdc1dcd581",
@@ -1260,13 +1429,13 @@
     "tab": "art",
     "section": null,
     "title": "石原豪人展、オルセー美術館展、東京都美術館地下がいい、根津から上野のギャラリー ｜ POSTS【ユーザー投稿】",
-    "title_ja": "石原豪人展やオルセー美術館展など、上野・根津周辺のアート巡り",
+    "title_ja": "石原豪人展、オルセー美術館展、東京都美術館地下がいい、根津から上野のギャラリー",
     "summary_ja": [
-     "石原豪人展やオルセー美術館展など、現在開催中の注目展覧会を紹介するユーザー投稿です。",
-     "石原豪人は昭和期に活躍した挿絵画家で、独特の怪奇的・幻想的な画風で知られています。",
-     "東京都美術館の地下展示室や、根津から上野にかけてのギャラリー巡りを楽しむ提案です。"
+     "投稿者が観賞した石原豪人展やオルセー美術館展、東京都美術館地下の魅力についてのユーザー投稿。",
+     "根津から上野エリアのアートギャラリー巡りや、各会場での鑑賞体験が個人の視点から綴られる。",
+     "上野周辺の美術館やギャラリーを散策し、多様なアート展示を楽しむためのヒントが紹介されている。"
     ],
-    "reason_ja": "上野周辺の展覧会情報を効率よく知れるため。",
+    "reason_ja": "上野や根津エリアの美術館・ギャラリー巡りの実体験に基づくヒントを得られます。",
     "authors": [],
     "venue": "アートアジェンダ",
     "date": "2026-12-14",
@@ -1279,7 +1448,7 @@
      "美術館",
      "ギャラリー"
     ],
-    "score": 8,
+    "score": 7,
     "author_group": null,
     "author_hits": null,
     "lang": "ja",
@@ -1288,7 +1457,42 @@
     "headline_only": false,
     "pinned": false,
     "period": null,
-    "place": "東京都美術館（東京）ほか"
+    "place": null
+   },
+   {
+    "id": "url:6ea137069394eaed",
+    "kind": "news",
+    "tab": "art",
+    "section": null,
+    "title": "「⼤正⇄令和アヴァンギャルド展」（弘前れんが倉庫美術館）開催レポート。「前衛」とは何か──北東北における大正と令和の応答から問い直す｜画像ギャラリー 1 / 11",
+    "title_ja": "「大正⇄令和アヴァンギャルド展」（弘前れんが倉庫美術館）開催レポート。「前衛」とは何か──北東北における大正と令和の応答から問い直す",
+    "summary_ja": [
+     "建築家・田根剛が改修した弘前れんが倉庫美術館での「大正⇄令和アヴァンギャルド展」のレポート。",
+     "大正期と令和期の前衛（アヴァンギャルド）芸術を対照し、北東北における表現の応答を検証する。",
+     "時代を超えた日本の前衛芸術の系譜と、地域と現代美術の関係を写真とともに深く考察している。"
+    ],
+    "reason_ja": "日本の前衛芸術の系譜と地域における表現の展開を深く学べるレポートです。",
+    "authors": [],
+    "venue": "美術手帖",
+    "date": "2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HbjFacHA1Y0p5TDVXSW1GZUNUc3RicEdIRDlnVGhzNEZEOGJ6RDRCR2NyOWJiR1dzQndfNmpqVGgzWmRPZGhIMGZ6al91cXJXOXhFZDB2UGIzUUhFMDFSNFp4NWxSOF9jRGZOc1o3cw?oc=5",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "「⼤正⇄令和アヴァンギャルド展」（弘前れんが倉庫美術館）開催レポート。「前衛」とは何か──北東北における大正と令和の応答から問い直す｜画像ギャラリー 1 / 11 美術手帖",
+    "tags": [
+     "日本の展覧会",
+     "美術館"
+    ],
+    "score": 7,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "ja",
+    "source": "rss",
+    "label": "日本",
+    "headline_only": false,
+    "pinned": false,
+    "period": null,
+    "place": "弘前れんが倉庫美術館（弘前）"
    },
    {
     "id": "url:9fb019f1929be783",
@@ -1296,13 +1500,13 @@
     "tab": "art",
     "section": null,
     "title": "20人が選ぶ2026年の展覧会60：小田原のどか（彫刻家、評論家、出版社代表）｜画像ギャラリー 3 / 4",
-    "title_ja": "2026年の展覧会60選：小田原のどか編",
+    "title_ja": "20人が選ぶ2026年の展覧会60：小田原のどか（彫刻家、評論家、出版社代表）",
     "summary_ja": [
-     "彫刻家であり評論家、出版社代表も務める小田原のどかが選ぶ、2026年の展覧会リストです。",
-     "小田原は現代彫刻の文脈から社会批評的な活動を行う作家として知られています。",
-     "本記事では、彼女の視点から選出された多様な展覧会が画像とともに紹介されています。"
+     "彫刻の歴史やパブリック・アート（Public Art）を批評する彫刻家・小田原のどかの選書企画。",
+     "2026年に開催される注目の現代美術展を、独自の評論的視点からピックアップして紹介する。",
+     "最新のアートシーンを先取りし、今年見逃せない現代アート展の観賞計画に役立つ情報を提供する。"
     ],
-    "reason_ja": "現代アートの専門家の視点を知れるため。",
+    "reason_ja": "彫刻家・評論家の視点による注目展覧会リストで今年の鑑賞計画に役立ちます。",
     "authors": [],
     "venue": "美術手帖",
     "date": "2026-12-14",
@@ -1326,28 +1530,28 @@
     "place": null
    },
    {
-    "id": "url:c2fed25d4b56c56a",
+    "id": "url:69175feac74fd6b1",
     "kind": "news",
     "tab": "art",
     "section": null,
-    "title": "THE BIG ISSUE特別展「こんにちは、ビッグイシューです。」（Art Center NEW）",
-    "title_ja": "THE BIG ISSUE特別展「こんにちは、ビッグイシューです。」",
+    "title": "「HOLIDAY ART MARKET 2026」 （CENTER/EDO）",
+    "title_ja": "「HOLIDAY ART MARKET 2026」（CENTER/EDO）",
     "summary_ja": [
-     "ホームレスの自立を支援する雑誌『ビッグイシュー』の活動を紹介する特別展が開催されます。",
-     "会場のArt Center NEWは、社会的なテーマを扱う展示やイベントを行うスペースです。",
-     "本展を通じて、雑誌の歴史や社会貢献活動の意義を深く知ることができます。"
+     "東京のアートスペースCENTER/EDOで開催されるアートイベントの開催告知記事。",
+     "休日シーズンに合わせて若手から注目作家までの作品が展示販売され、気軽に鑑賞・購入できる。",
+     "現代アートのコレクションを始めるきっかけとなる作品が一堂に会するマーケット企画である。"
     ],
-    "reason_ja": "社会課題とアートの関わりを学べるため。",
+    "reason_ja": "東京のアートスペースで開催される作品購入も可能なマーケットの最新情報です。",
     "authors": [],
-    "venue": "美術手帖",
+    "venue": "Tokyo Art Beat",
     "date": "2026-12-14",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPVXRaMjRwSXpHSlRMWkc0V0hxRFpNejN2YWVDNmdjWS1XODZIYkFaQ0NsMG5fSEFmbGJUQmhfdEdscHBhMy1xVnVqbDNwUGthdFlCUw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHctY1BJdFl0MnpjSS1FVnlwS2hpTWxrQmQyUFdDck5ZX2RhYlBQN2duS1Uyb1MwSDRRcW1lQXNYMjhWTXM2V0dDMGNtalBKSEhSeVZfSnZnb1lWSFFDR1lkLTVTWkdoS010ejcydnEzMnJEamtqcDN2N0U5OFpRQUFMRFgzaWRiMnE4?oc=5",
     "doi": null,
     "arxiv_id": null,
-    "abstract": "THE BIG ISSUE特別展「こんにちは、ビッグイシューです。」（Art Center NEW） 美術手帖",
+    "abstract": "「HOLIDAY ART MARKET 2026」 （CENTER/EDO） Tokyo Art Beat",
     "tags": [
-     "日本の展覧会",
-     "ギャラリー"
+     "ギャラリー",
+     "市場・オークション"
     ],
     "score": 7,
     "author_group": null,
@@ -1358,7 +1562,42 @@
     "headline_only": false,
     "pinned": false,
     "period": null,
-    "place": "Art Center NEW"
+    "place": "CENTER/EDO（東京）"
+   },
+   {
+    "id": "url:0c3ad665247204bb",
+    "kind": "news",
+    "tab": "art",
+    "section": null,
+    "title": "高嶋慈｜KYOTO EXPERIMENT 京都国際舞台芸術祭 2026 ④ 山下残＆ニャー・トゥイェン with プロジェクト・デイ・サン『giọt-giọt | しずくたち』",
+    "title_ja": "KYOTO EXPERIMENT 京都国際舞台芸術祭 2026 ④ 山下残＆ニャー・トゥイェン with プロジェクト・デイ・サン『giọt-giọt | しずくたち』",
+    "summary_ja": [
+     "振付家・山下残とベトナムの詩人ニャー・トゥイェンらの協働によるコンテンポラリーダンスの劇評。",
+     "検閲を経て制作された本（舞踊譜）を観客が手めくりしながら、朗読やノイズ音響と動きが交錯する。",
+     "京都芸術センター講堂にて、言語と身体を繋ぐ「振付（score）」の力学を問う実験的舞台。"
+    ],
+    "reason_ja": "言葉と身体の境界を問い直す国際的なコンテンポラリーダンスの批評記事です。",
+    "authors": [],
+    "venue": "artscape",
+    "date": "2026-12-14",
+    "url": "https://artscape.jp/article/84300/",
+    "doi": null,
+    "arxiv_id": null,
+    "abstract": "会期：2026/10/22～2026/10/25 会場： 京都芸術センター 講堂［京都府］ 公式サイト： https://kyoto-ex.jp/program/shizukutachi/ 日本とベトナムの3都市で活動するアーティストが協働するプロジェクト。ベトナムでつくられた一冊の「本」は、詩やダンスノーテーション（舞踊譜）を収録したもので、日本に運ばれて観客に配られ、ページをめくりながら詩の朗読、ダンス、サウンドパフォーマンスが同時進行する舞台作品が上演される。コラボレーションを行なったのは、「言葉による指示とそれを遂行する身体」の関係や力学を振付の方法論として追求し、東南アジアのアーティストとの協働も多い振付家の山下残。ベトナムのハノイを拠点に活動する詩人・作家・編集者で、独立系出版コレクティブ「AJAR Press」の共同創設者であるニャー・トゥイェン。そして、ホーチミンのアーティストとプロデューサーによるコレクティブの「プロジェクト・デイ・サン」である。 なぜ、「ダンスと本」なのか。なぜ、本をベトナムでつくるのか。山下の経歴を簡単に振り返っておく。代表作のひとつ『そこに書いてある』（2002年初演）では、即興の動きを言語化したものを元に100ページにおよぶ冊子をつくって観客に配り、各ページに書かれた言葉や絵とダンサーの動きを見比べながら舞台が進行する。『横浜滞在』（2002年初演）では、「ダンス作品をどうつくるか」という葛藤や自問を綴った滞在日記が「振付のスコア」となる。起き上がる、歩くといった日常的な動作、「腕を何度の角度で上げる」といった即物的な指示、ナンセンスなタスクが山下によって高速の言葉で発射され、それを実行するダンサーが激しく動き続ける。「動きをリテラルに言語へ置換し、ダンサーに伝達する」という「振付」の力学そのものをユーモアとともに現前させるとともに、ラッパーのように身体を揺らす山下の姿は、これは「ソロダンス」なのか、「デュオ」なのか？ という問いを提示する。 山下はまた、東南アジアの舞踊やアーティストとの協働も多く行なってきた。2010年のKYOTO EXPERIMENTで上演された『About Khon』では、タイ伝統舞踊家のピチェ・クランチェンとの対話役を務め、クランチェンによる舞踊の型の実演を交えながら、伝統と現代、エキゾチシズムと消費をめぐってユーモアを交えた対話を展開した。『悪霊への道』（2017）では、「バリ伝統舞踊の師匠から山下がオンラインレッスンを受ける」という体裁のもと、舞踊の型や根底にある宗教観などを師匠が語る膨大な言葉がスクリーンに映され、「言葉とそれをインストールされる身体」の実演が「振付」をめぐる多層的な問いを駆動させる。『GE14』（2019）では、マレーシアの独立後、初の政権交代となった選挙に立候補した友人のアーティストの選挙活動に付き添った記録映像の上映と、「選挙演説」の再現がなされた。 山下とベトナムのアーティストとの協働は初めてであり、かつ社会主義国家のベトナムでは厳格な検閲があるため、「本の出版」「日本への輸送」自体に高いハードルがある。観客が畳の上のちゃぶ台に座って一冊ずつ手に取る本には、そうした見えない重みがある。糸綴じ製本の大判の本はとても凝った装丁で、コンクリート・ポエトリーのようにベトナム語の単語を視覚的に配置したページ、小説の一節のような長い詩と日英の翻訳、記号や殴り書きのようなドローイングが散りばめられている。ドローイングは、山下がホーチミンでベトナム人アーティストと行なった即興的なセッションの視覚的な記録であり、再びダンスを立ち上げるスコアとなる。 ［撮影：中谷利明 提供：KYOTO EXPERIMENT］ 冒頭、スタンドマイクの前にニャー・トゥイェンが本を持って立ち、「アン・ウ」という短い音節を、かすかな声で発し始める。反復は次第に音量を増し、音程が付けられ、音楽的なリズムを生み出していく。2人の出演者が加わり、ぽたぽたと垂れる水滴のような音が、空間に反響し、流れる水となり、声の通路となっていく。本の最初のページには、この単語の下に、交差しながら異なる方向へ伸びる複数の線が配され、音を視覚化する。続くベトナム語の朗読は、意味はわからないが、音の高低や強弱が強く、音楽的な律動を感じさせる。 ［撮影：中谷利明 提供：KYOTO EXPERIMENT］ 日本語もしくは英語でページ数が告げられ、雨の情景にまつわる長い詩が、ベトナム語、日本語、英語で同時に朗読される。手元の本には言葉が印刷されているが、3つの言語が入り混じり、意味は切れ切れにしか把握できない。また、「本」というリニアな進行に抗うように、指定されるページ数は連続しておらず、観客は本を前後にめくりながら体験することになる。ページ数が突然「38、39」に飛ぶと、殴り書きの波線の連続が現われ、サウンドアーティストのおおしまたくろうが、機材からノイズを発生させながら観客の間を歩く。おおしまとの距離や向きによって、音の聴こえ方が微細に変化する。別のページが告げられると、揺らめく描線を背後に立つ男の絵が現われ、舞台上に同じような姿勢で山下が立つ。その身体は不動のようで、次第に微細な揺らぎを発し始める。足を肩幅ほどに開き、前屈気味で、かかとを少し浮かせ、重心をわずかに左右に移動させながら、身体中の関節が異なる方向へ同時に引っ張られているような動き。緊張と浮遊感が同居し、山下の周囲だけ重力が歪んでいるように見える。おおしまのサウンドパフォーマンスと共演した『屋合』（2019）でも山下は同様の動きを見せていたが、本作ではさらに、3言語の詩の朗読や声のパフォーマンスが並置される。 「夢はどう鳴くのだろう」「雨はどう鳴くのだろう」という問いかけと、「プラップラッ」「ザー」「チチチチ……」といった声の応答。あるいは、単語の反復から、母音が引き伸ばされ、意味を解体されて音へと還元されていく声の連なり。本作のタイトル「giọt-giọt」はベトナム語で「一滴一滴のしずく、ぽたぽたと」を意味する。詩に何度も登場する雨のしずくは、血や涙の滴りも想起させ、世界を満たす無数の音の擬音や、あるいは意味の輪郭を結ぶ前に発された音ともなる。言語の境界も意味も混じり合ってうねる大海に私たちは投げ出され、方向感覚を失ったまま波の上を漂う。ページをめくると紙が立てる音も、ノイズの海に混じり合う。後半では、ページに印刷された折り跡をなぞって折り畳むよう指示がなされ、ラストでは、出演者とともに観客が指でページを叩く音の合唱がざわめき立つ。「本」は、ダンスのみならず、観客へのインタラクションのツールでもあり、それ自体が「音を出す」媒体にもなるのだ。 ［撮影：中谷利明 提供：KYOTO EXPERIMENT］ ［撮影：中谷利明 提供：KYOTO EXPERIMENT］ また、本には（多言語の発話かつノイズによってほとんど聴き取れないが）『ラジオの世界』という小説の抜粋が収録されている。満州に暮らし、東京大相撲のラジオの実況中継を毎日楽しみにする父親と、父以上にラジオにはまった幼い長男の、ほほえましい家庭の一コマが描かれている。本の奥付および山下へのインタビュー ★ によれば、この小説は、戦時中に南満州鉄道株式会社が運営した図書館に勤務していた山下の祖父が書いたもので、子ども向けの翼賛小説であったため、戦後に焼却処分されたが、山下の叔母が中国からの引き揚げ船の荷物に紛れ込ませて日本に持ち帰ったという。本上演で観客が本を手に座るのも、小説のなかでラジオに耳を傾ける家族と同じく、ちゃぶ台だ。社会主義国家の検閲と、軍国主義や植民地支配の歴史の抹消。それらに対する物質的な抵抗を宿しながら、「本」は終演後、観客に持ち帰られる。 小説では、大相撲の結びの一番の時間にラジオからノイズとともに音声が聞こえなくなり、故障したのかと父も息子も心配するが、ラジオ中継自体の不具合だったことがわかるオチが描かれる。小説自体が「聴こえなかった声」を内包している点は興味深い。かき消されて聴こえない声があるのではないか、何がその声をかき消しているのか、あるいは何がどのような理由で「ノイズ」と見なされるのか。そうした問いとともに、本は観客の手元に残される。「舞台に上がった観客が抵抗と連帯の手段として詩の暗記を担う」というティアゴ・ロドリゲス『By Heart―心で覚える』に始まり、「ポケットに石ころ」という示唆的なテーマを掲げた今年のKYOTO EXPERIMENTを締めくくる作品だった。 ［撮影：中谷利明 提供 KYOTO EXPERIMENT］ ★──【インタビュー】山下残×塚原悠也 アジアの身体、言葉と振付、そして一冊の本をめぐって（その4） https://kyoto-ex.jp/magazine/zan_interview04/ 鑑賞日：2026/10/23（金） 関連レビュー 山下残『インヴィテーション』｜高嶋慈：artscapeレビュー （2020年04月15日号） アッセンブリッジ・ナゴヤ 2019 ｜山下残『屋合』｜高嶋慈：artscapeレビュー （2019年11月15日号） ファーミ・ファジール＋山下残『GE14』｜山﨑健太：artscapeレビュー （2019年06月15日号） 山下残『悪霊への道』｜高嶋慈：artscapeレビュー （2017年03月15日号） 山下残『大行進、大行進』｜高嶋慈：artscapeレビュー （2015年04月15日号）",
+    "tags": [
+     "作家",
+     "批評・論考"
+    ],
+    "score": 7,
+    "author_group": null,
+    "author_hits": null,
+    "lang": "ja",
+    "source": "rss",
+    "label": "日本・批評",
+    "headline_only": false,
+    "pinned": false,
+    "period": "2026/10/22〜2026/10/25",
+    "place": "京都芸術センター 講堂（京都）"
    },
    {
     "id": "url:b4846bdeabfbb947",
@@ -1366,13 +1605,13 @@
     "tab": "art",
     "section": null,
     "title": "Comment | In France, the far right is attacking contemporary art",
-    "title_ja": "フランスにおける現代アートへの右派の攻撃",
+    "title_ja": "コメント｜フランスにおいて極右勢力が現代アートを攻撃している",
     "summary_ja": [
-     "ノートルダム大聖堂の新しいステンドグラスを巡る論争や、パリの礼拝堂での作品破壊事件が報じられています。",
-     "ルバイナ・ヒミッドは、アフリカ系ディアスポラの歴史をテーマにする現代美術家です。",
-     "これらの出来事は、国民連合が推進する文化に対する保守的で反動的な姿勢を浮き彫りにしています。"
+     "フランスのノートルダム大聖堂の新ステンドグラス問題や作品毀損を巡る極右勢力の攻撃を分析。",
+     "極右政党「国民連合」による保守的文化観と現代美術（Contemporary Art）への反動的介入。",
+     "欧州の政治情勢が現代アートの表現の自由や歴史的建造物との関係に及ぼす影響を論評する。"
     ],
-    "reason_ja": "現代アートを取り巻く政治的状況を知れるため。",
+    "reason_ja": "欧州における極右政治と現代アートの摩擦や表現の自由の課題を把握できます。",
     "authors": [],
     "venue": "The Art Newspaper",
     "date": "2026-12-14",
@@ -1382,8 +1621,7 @@
     "abstract": "The controversy over the new stained glass windows at Notre-Dame and an act of vandalism against a Lubaina Himid work in a Paris chapel illustrate the backward-looking and reactionary vision of culture promoted by the National Rally",
     "tags": [
      "海外の展覧会",
-     "制度・政策",
-     "批評・論考"
+     "制度・政策"
     ],
     "score": 7,
     "author_group": null,
@@ -1402,13 +1640,13 @@
     "tab": "art",
     "section": null,
     "title": "Monumental Keith Haring work goes on view in Sweden for the first time in three decades",
-    "title_ja": "キース・ヘリングの巨大作品、スウェーデンで30年ぶりに公開",
+    "title_ja": "キース・ヘリングの巨大作品が30年ぶりにスウェーデンで公開",
     "summary_ja": [
-     "ストックホルムのボニエール・コンストハルで、キース・ヘリングの巨大な絵画が公開されました。",
-     "ヘリングは80年代のニューヨークで活躍した、ストリートアートを芸術の域に高めた作家です。",
-     "23メートルのこの作品は、マリア・ボニエに捧げられたもので、30年ぶりの展示となります。"
+     "1980年代の米ポップアートを代表するキース・ヘリングの全長23メートルの大作絵画が公開された。",
+     "マリア・ボニエに捧げられた本作がスウェーデンで展示されるのは30年ぶりとなる。",
+     "会場は現代アート展示に定評があるストックホルムのアートセンター、ボニエ・コンストハル。"
     ],
-    "reason_ja": "歴史的な重要作品を鑑賞できる機会のため。",
+    "reason_ja": "ポップアート巨匠の大作が30年ぶりに公開される貴重な機会を知ることができます。",
     "authors": [],
     "venue": "The Art Newspaper",
     "date": "2026-12-14",
@@ -1429,7 +1667,7 @@
     "headline_only": false,
     "pinned": false,
     "period": null,
-    "place": "ボニエール・コンストハル（ストックホルム）"
+    "place": "ボニエ・コンストハル（ストックホルム）"
    },
    {
     "id": "url:0bfd2c6dcd99c87a",
@@ -1437,13 +1675,13 @@
     "tab": "art",
     "section": null,
     "title": "A 21ft-long Stegosaurus fossil could fetch $9m at auction this month",
-    "title_ja": "全長約6メートルのステゴサウルスの化石、オークションで900万ドルか",
+    "title_ja": "全長約6.4メートルのステゴサウルス化石が競売へ、落札予想価格は900万ドル",
     "summary_ja": [
-     "ファレル・ウィリアムスが立ち上げたオークションプラットフォーム「Joopiter」で化石が出品されます。",
-     "出品されるのはジュラ紀後期の恐竜、ステゴサウルスの非常に希少な全身骨格です。",
-     "この化石はオークションで900万ドル（約13億円）に達する可能性があると予測されています。"
+     "音楽家ファレル・ウィリアムス立ち上げの競売プラットフォーム「Joopiter」に希少化石が出品。",
+     "ジュラ紀後期のステゴサウルス化石で、全長約6.4メートル（21フィート）の大型個体。",
+     "今月実施されるオークションにおいて、予想落札価格は最高900万ドルと見込まれている。"
     ],
-    "reason_ja": "アート市場の動向と希少な品を知れるため。",
+    "reason_ja": "著名人が手掛ける新興オークションの注目出品と市場の動向が分かります。",
     "authors": [],
     "venue": "The Art Newspaper",
     "date": "2026-12-14",
@@ -1471,13 +1709,13 @@
     "tab": "art",
     "section": null,
     "title": "Guggenheim Abu Dhabi Used Valuable Resources at the Expense of the Brand, Bayeux Tapestry Fuels Plans to Forensically Test William the Conqueror’s Remains, and More:Morning Links for December 14, 2026",
-    "title_ja": "グッゲンハイム・アブダビの経営課題とウィリアム征服王の調査",
+    "title_ja": "グッゲンハイム・アブダビ設立に伴う本館の財政難と美術界ニュース",
     "summary_ja": [
-     "グッゲンハイム・アブダビの開館が、ニューヨーク本館の経営を圧迫している現状が報じられています。",
-     "バイユーのタペストリーへの関心を受け、ウィリアム征服王の遺骨を科学的に調査する計画が進んでいます。",
-     "ウィリアム征服王は、11世紀のノルマン・コンクエストを主導した歴史上の重要人物です。"
+     "現代美術の殿堂グッゲンハイムのNY本館が、アブダビ新館へのリソース割きで財政難に陥っている。",
+     "中世織物「バイユーのタペストリー」の関心高まりを受け、ウィリアム1世の遺骨鑑定計画が始動。",
+     "米民主党はトランプ大統領によるTikTok和解金の凱旋門建設への流用疑惑を追究中。"
     ],
-    "reason_ja": "美術館経営と歴史研究の最新動向のため。",
+    "reason_ja": "グローバルな美術館経営の課題から話題の歴史調査まで最新ニュースが学べます。",
     "authors": [],
     "venue": "ARTnews",
     "date": "2026-12-14",
@@ -1506,13 +1744,13 @@
     "tab": "art",
     "section": null,
     "title": "Beeple’s Next Generation of Robots Just Wants You to Feel Good About Yourself",
-    "title_ja": "Beepleの新作ロボット「Regular Humans」",
+    "title_ja": "ビープルが新作ロボット作品を発表、インタラクティブな表現を追求",
     "summary_ja": [
-     "NFTアートで世界的に知られるデジタルアーティスト、Beeple（マイク・ウィンケルマン）による新作ロボット作品。",
-     "2025年のアート・バーゼル・マイアミで話題を呼んだロボット犬に続く、人間と交流する自律型ロボットのインスタレーション。",
-     "2027年1月にカタールで開催されるアート・バーゼル・カタールにて、デジタルアート部門「Zero 10」の目玉として発表される。"
+     "高額NFTで知られる米国のデジタルアーティスト、ビープルが新作『Regular Humans』を発表。",
+     "2027年1月に中東で開催される「アート・バーゼル・カタール」の新部門Zero 10で初公開。",
+     "巡回ギャラリーFellowship企画により、AIで観客を撮影・変身させるロボット12体を展示。"
     ],
-    "reason_ja": "話題のデジタルアーティストの最新作をチェックできます。",
+    "reason_ja": "NFTアートの先駆者ビープルによるAIとロボティクスを融合した最前線に触れられます。",
     "authors": [],
     "venue": "ARTnews",
     "date": "2026-12-14",
@@ -1532,8 +1770,8 @@
     "label": "世界",
     "headline_only": false,
     "pinned": false,
-    "period": "2027/1/1〜",
-    "place": "M7（ドーハ）"
+    "period": "2027/1/〜",
+    "place": "M7内グランド・シアター（ドーハ）"
    },
    {
     "id": "url:d107282943c8d1f9",
@@ -1541,13 +1779,13 @@
     "tab": "art",
     "section": null,
     "title": "The Most Expensive Works by Paul Cezanne Ever Sold at Auction",
-    "title_ja": "ポール・セザンヌのオークションにおける高額落札作品",
+    "title_ja": "オークションで史上最も高く売れたポール・セザンヌの作品",
     "summary_ja": [
-     "近代絵画の父と称され、後のキュビスムや現代美術に多大な影響を与えたポスト印象派の巨匠ポール・セザンヌ。",
-     "エクス＝アン＝プロヴァンスの風景や静物画を主題とし、その作品は現在オークション市場で極めて高い評価を得ている。",
-     "2022年に『サント＝ヴィクトワール山』が約1億3780万ドルで落札されるなど、美術史的価値と市場価格の高さが際立つ。"
+     "近代絵画の父と称される19世紀フランスの巨匠ポール・セザンヌの高額競売記録を解説。",
+     "最高額は2022年に約1億3780万ドルで落札された『サント＝ヴィクトワール山』。",
+     "故郷エクス＝アン＝プロヴァンスの風景や静物画が美術市場で極めて高い評価を得ている。"
     ],
-    "reason_ja": "美術史の重要作家の市場価値を理解するのに最適です。",
+    "reason_ja": "現代アートの起源となった巨匠作品のアートマーケットにおける評価が理解できます。",
     "authors": [],
     "venue": "ARTnews",
     "date": "2026-12-14",
@@ -1576,13 +1814,13 @@
     "tab": "art",
     "section": null,
     "title": "Guggenheim Mulls ‘Serious’ Capital Campaign Amid Financial Shortfalls",
-    "title_ja": "グッゲンハイム美術館が深刻な資金不足により大規模な募金活動を検討",
+    "title_ja": "財政難のグッゲンハイム美術館が大規模な資金調達キャンペーンを検討",
     "summary_ja": [
-     "ニューヨークの現代美術の殿堂であるグッゲンハイム美術館が、財政難を背景に大規模な資金調達キャンペーンを検討中。",
-     "フランスの美術館におけるセキュリティ基金の枯渇や、英国王室による美術品売却の動きなど、世界の美術館運営の課題が浮き彫りになっている。",
-     "アート界全体の経済的な不安定さと、公的・私的資金に依存する美術館経営の難しさが示唆されている。"
+     "現代美術の主要拠点ニューヨークのグッゲンハイム美術館が赤字解消に向け資金調達を検討中。",
+     "フランスでは美術館の警備基金が枯渇するなど、文化施設の財政難が各地で表面化している。",
+     "英チャールズ国王の美術品売却や猫の博物館オープンなど世界のアート界の動きを報告。"
     ],
-    "reason_ja": "世界の美術館が抱える経営の現状を知ることができます。",
+    "reason_ja": "海外有名美術館が直面する経営の課題や世界のアート界のトレンドを把握できます。",
     "authors": [],
     "venue": "Artnet News",
     "date": "2026-12-14",
@@ -1611,13 +1849,13 @@
     "tab": "art",
     "section": null,
     "title": "Beeple Unleashes a New Pack of Creepy Robots",
-    "title_ja": "Beepleが仕掛ける新たな不気味なロボットたち",
+    "title_ja": "ビープルが不気味でユニークな新作ロボット群を解き放つ",
     "summary_ja": [
-     "デジタルアートの先駆者Beepleが、バイラルヒットとなったロボット犬に続く新作インスタレーションを発表。",
-     "アート・バーゼル・カタールで新設されるデジタルアートのプラットフォーム「Zero 10」のローンチを飾る重要な展示となる。",
-     "AI技術を駆使し、鑑賞者を撮影して映像化するインタラクティブな要素を備えた、現代的なロボット作品群である。"
+     "高額NFT作品で現代アート界を揺るがしたビープルが新たなロボット作品群を制作。",
+     "中東初開催となるアート・バーゼル・カタールのデジタルアート部門「Zero 10」で披露。",
+     "人間をモチーフにした不気味な姿のロボットが観客とインタラクションを行う。"
     ],
-    "reason_ja": "デジタルアートの最前線と最新技術の融合を確認できます。",
+    "reason_ja": "アート・バーゼルでのデジタルアート新展開と注目作家の最新作をチェックできます。",
     "authors": [],
     "venue": "Artnet News",
     "date": "2026-12-14",
@@ -1627,40 +1865,6 @@
     "abstract": "A follow-up to the artist's viral robo-dogs, the installation marks the launch of Zero 10 at Art Basel Qatar. The post Beeple Unleashes a New Pack of Creepy Robots appeared first on Artnet News .",
     "tags": [
      "作家",
-     "海外の展覧会"
-    ],
-    "score": 7,
-    "author_group": null,
-    "author_hits": null,
-    "lang": "en",
-    "source": "rss",
-    "label": "世界",
-    "headline_only": false,
-    "pinned": false,
-    "period": "2027/1/1〜",
-    "place": "アート・バーゼル・カタール（ドーハ）"
-   },
-   {
-    "id": "url:0ef03500bee6a956",
-    "kind": "news",
-    "tab": "art",
-    "section": null,
-    "title": "Christie’s breaks its record books… $8.5 billion in sales in its strongest year ever",
-    "title_ja": "クリスティーズが年間売上高85億ドルを記録し過去最高を更新",
-    "summary_ja": [
-     "世界最大級のオークションハウスであるクリスティーズが、年間総売上高85億ドルという驚異的な記録を達成。",
-     "美術品市場の活況を象徴する数字であり、同社の歴史上最も強力な業績を収めた一年となった。",
-     "現代アート市場の拡大と、高額な美術品取引が依然として堅調であることを示すニュースである。"
-    ],
-    "reason_ja": "アート市場の経済的な規模感と動向を把握できます。",
-    "authors": [],
-    "venue": "صوت الإمارات",
-    "date": "2026-12-14",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMlJWQU5iVDVmRjZVTFhfQjdaX2VBVWthbjhpVjZhMEUySkdaQWxfcjRKTF83VG1RRVhBOXFTaEdLYVhpSVgwWXhodWxSbmpwV3JwSHFWeUM0NFUzZ1J3Q0JtN2tueUU0NUN5WlR0LU5SeFJhWmItUlNLMkhSU3RTelktQ0pISG1JNVpXYzNfRkxXQ1Q2OTk2QjZGaVlnbkMtaGViU04yNTA4cEZUUldYUndDMkU4R05RRFhNdWdpX1daS285aGsySkpZVkdoUXNrbVdraA?oc=5",
-    "doi": null,
-    "arxiv_id": null,
-    "abstract": "Christie’s breaks its record books… $8.5 billion in sales in its strongest year ever صوت الإمارات",
-    "tags": [
      "市場・オークション"
     ],
     "score": 7,
@@ -1668,7 +1872,7 @@
     "author_hits": null,
     "lang": "en",
     "source": "rss",
-    "label": "市場",
+    "label": "世界",
     "headline_only": false,
     "pinned": false,
     "period": null,
