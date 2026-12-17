@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "basis": {
   "authors": 38,
-  "feed_papers": 359
+  "feed_papers": 373
  },
  "items": [
   {
@@ -195,6 +195,49 @@
    "rank": 4
   },
   {
+   "id": "W1975503357",
+   "score": 49.0,
+   "n_authors": 23,
+   "n_feed": 2,
+   "cited_by_authors": [
+    "Claudio Zoli",
+    "David McCarthy",
+    "Edi Karni",
+    "Efe A. Ok",
+    "Fabio Maccheroni",
+    "Frank Cowell",
+    "James E. Foster",
+    "John A. Weymark",
+    "Kaname Miyagishima",
+    "Kensei Nakamura",
+    "Kohei Kamaga",
+    "Koichi Tadenuma",
+    "Marc Fleurbaey",
+    "Matthew D. Adler",
+    "Norihito Sakamoto",
+    "Oriol Carbonell-Nicolau",
+    "Rolf Aaberge",
+    "Satoshi Nakada",
+    "Stéphane Zuber",
+    "Susumu Cato",
+    "Thibault Gajdos",
+    "Valentino Dardanoni",
+    "Walter Bossert"
+   ],
+   "title": "On the measurement of inequality",
+   "year": 1970,
+   "type": "article",
+   "doi": "10.1016/0022-0531(70)90039-6",
+   "venue": "Journal of Economic Theory",
+   "authors": [
+    "Anthony Barnes Atkinson"
+   ],
+   "cited_by_count": 7962,
+   "abstract": "",
+   "url": "https://doi.org/10.1016/0022-0531(70)90039-6",
+   "rank": 5
+  },
+  {
    "id": "W2030516188",
    "score": 48.0,
    "n_authors": 24,
@@ -238,49 +281,6 @@
    "cited_by_count": 414,
    "abstract": "",
    "url": "https://doi.org/10.1016/s0022-0531(03)00166-2",
-   "rank": 5
-  },
-  {
-   "id": "W1975503357",
-   "score": 47.5,
-   "n_authors": 23,
-   "n_feed": 1,
-   "cited_by_authors": [
-    "Claudio Zoli",
-    "David McCarthy",
-    "Edi Karni",
-    "Efe A. Ok",
-    "Fabio Maccheroni",
-    "Frank Cowell",
-    "James E. Foster",
-    "John A. Weymark",
-    "Kaname Miyagishima",
-    "Kensei Nakamura",
-    "Kohei Kamaga",
-    "Koichi Tadenuma",
-    "Marc Fleurbaey",
-    "Matthew D. Adler",
-    "Norihito Sakamoto",
-    "Oriol Carbonell-Nicolau",
-    "Rolf Aaberge",
-    "Satoshi Nakada",
-    "Stéphane Zuber",
-    "Susumu Cato",
-    "Thibault Gajdos",
-    "Valentino Dardanoni",
-    "Walter Bossert"
-   ],
-   "title": "On the measurement of inequality",
-   "year": 1970,
-   "type": "article",
-   "doi": "10.1016/0022-0531(70)90039-6",
-   "venue": "Journal of Economic Theory",
-   "authors": [
-    "Anthony Barnes Atkinson"
-   ],
-   "cited_by_count": 7962,
-   "abstract": "",
-   "url": "https://doi.org/10.1016/0022-0531(70)90039-6",
    "rank": 6
   },
   {
@@ -761,6 +761,42 @@
    "rank": 18
   },
   {
+   "id": "W2334234490",
+   "score": 35.0,
+   "n_authors": 16,
+   "n_feed": 2,
+   "cited_by_authors": [
+    "Claudio Zoli",
+    "Efe A. Ok",
+    "Frank Cowell",
+    "James E. Foster",
+    "John A. Weymark",
+    "Kohei Kamaga",
+    "Koichi Tadenuma",
+    "Marc Fleurbaey",
+    "Matthew D. Adler",
+    "Oriol Carbonell-Nicolau",
+    "Rolf Aaberge",
+    "Stéphane Zuber",
+    "Susumu Cato",
+    "Thibault Gajdos",
+    "Walter Bossert",
+    "Yves Sprumont"
+   ],
+   "title": "The Measurement of the Inequality of Incomes",
+   "year": 1920,
+   "type": "article",
+   "doi": "10.2307/2223525",
+   "venue": "The Economic Journal",
+   "authors": [
+    "Hugh Dalton"
+   ],
+   "cited_by_count": 1924,
+   "abstract": "",
+   "url": "https://doi.org/10.2307/2223525",
+   "rank": 19
+  },
+  {
    "id": "W1995118028",
    "score": 35.0,
    "n_authors": 16,
@@ -795,7 +831,7 @@
    "cited_by_count": 4509,
    "abstract": "",
    "url": "https://doi.org/10.1016/0022-0531(70)90038-4",
-   "rank": 19
+   "rank": 20
   },
   {
    "id": "W2154367906",
@@ -833,7 +869,7 @@
    "cited_by_count": 156,
    "abstract": "This paper extends the subjective expected utility model of decision making under uncertainty to include incomplete beliefs and tastes. The main results are two axiomatizations of the multiprior expected multiutility representations of preference relations under uncertainty. The paper also introduces new axiomatizations of Knightian uncertainty and the expected multiutility model with complete beliefs.",
    "url": "https://doi.org/10.3982/ecta9621",
-   "rank": 20
+   "rank": 21
   },
   {
    "id": "W2089733073",
@@ -870,7 +906,7 @@
    "cited_by_count": 265,
    "abstract": "",
    "url": "https://doi.org/10.1006/jeth.1995.1044",
-   "rank": 21
+   "rank": 22
   },
   {
    "id": "W2061588115",
@@ -907,7 +943,7 @@
    "cited_by_count": 892,
    "abstract": "This paper concerns individual choice among \"opportunity sets,\" from which the individual will later choose a single object. In particular, it concerns preference relations on opportunity sets which satisfy \"preference for flexibility,\" a set is at least as good as all of its subsets, but which may not satisfy \"revealed preference,\" the union of two sets may be strictly preferred to each one taken separately. A representation theorem is given which \"rationalizes\" such choice behavior as being as if the individual is \"uncertain about future tastes.\"",
    "url": "https://doi.org/10.2307/1910406",
-   "rank": 22
+   "rank": 23
   },
   {
    "id": "W2016419067",
@@ -944,7 +980,7 @@
    "cited_by_count": 258,
    "abstract": "",
    "url": "https://doi.org/10.1006/jeth.2001.2814",
-   "rank": 23
+   "rank": 24
   },
   {
    "id": "W1517780297",
@@ -981,7 +1017,7 @@
    "cited_by_count": 288,
    "abstract": "",
    "url": "https://doi.org/10.1017/cbo9781139172387.009",
-   "rank": 24
+   "rank": 25
   },
   {
    "id": "W1496189983",
@@ -1020,7 +1056,7 @@
    "cited_by_count": 161,
    "abstract": "Harsanyi’s utilitarianism is extended here to Savage’s framework. We formulate a Pareto condition that implies that both society’s utility function and its probability measure are linear combinations of those of the individuals. An indiscriminate Pareto condition has been shown to contradict linear aggregation of beliefs and tastes. We argue that such a condition is not compelling: Society should not necessarily endorse a unanimous choice when it is based on contradictory beliefs. Our Pareto condition is restricted to choices that involve identical beliefs only.",
    "url": "https://doi.org/10.1086/421173",
-   "rank": 25
+   "rank": 26
   },
   {
    "id": "W36088939",
@@ -1056,42 +1092,6 @@
    "cited_by_count": 890,
    "abstract": "",
    "url": "https://doi.org/10.1007/978-1-349-15294-0_7",
-   "rank": 26
-  },
-  {
-   "id": "W2334234490",
-   "score": 33.5,
-   "n_authors": 16,
-   "n_feed": 1,
-   "cited_by_authors": [
-    "Claudio Zoli",
-    "Efe A. Ok",
-    "Frank Cowell",
-    "James E. Foster",
-    "John A. Weymark",
-    "Kohei Kamaga",
-    "Koichi Tadenuma",
-    "Marc Fleurbaey",
-    "Matthew D. Adler",
-    "Oriol Carbonell-Nicolau",
-    "Rolf Aaberge",
-    "Stéphane Zuber",
-    "Susumu Cato",
-    "Thibault Gajdos",
-    "Walter Bossert",
-    "Yves Sprumont"
-   ],
-   "title": "The Measurement of the Inequality of Incomes",
-   "year": 1920,
-   "type": "article",
-   "doi": "10.2307/2223525",
-   "venue": "The Economic Journal",
-   "authors": [
-    "Hugh Dalton"
-   ],
-   "cited_by_count": 1924,
-   "abstract": "",
-   "url": "https://doi.org/10.2307/2223525",
    "rank": 27
   },
   {
@@ -2729,6 +2729,73 @@
    "rank": 74
   },
   {
+   "id": "W2078137956",
+   "score": 25.5,
+   "n_authors": 12,
+   "n_feed": 1,
+   "cited_by_authors": [
+    "Claudio Zoli",
+    "Efe A. Ok",
+    "Fabio Maccheroni",
+    "Frank Cowell",
+    "James E. Foster",
+    "John A. Weymark",
+    "Kohei Kamaga",
+    "Oriol Carbonell-Nicolau",
+    "Susumu Cato",
+    "Thibault Gajdos",
+    "Valentino Dardanoni",
+    "Walter Bossert"
+   ],
+   "title": "Notes on the measurement of inequality",
+   "year": 1973,
+   "type": "article",
+   "doi": "10.1016/0022-0531(73)90033-1",
+   "venue": "Journal of Economic Theory",
+   "authors": [
+    "Partha Sarathi Dasgupta",
+    "Amartya Kumar Sen",
+    "David A. Starrett"
+   ],
+   "cited_by_count": 896,
+   "abstract": "",
+   "url": "https://doi.org/10.1016/0022-0531(73)90033-1",
+   "rank": 75
+  },
+  {
+   "id": "W2053567787",
+   "score": 25.5,
+   "n_authors": 12,
+   "n_feed": 1,
+   "cited_by_authors": [
+    "Claudio Zoli",
+    "Efe A. Ok",
+    "Frank Cowell",
+    "James E. Foster",
+    "Kensei Nakamura",
+    "Kohei Kamaga",
+    "Marc Fleurbaey",
+    "Norihito Sakamoto",
+    "Rolf Aaberge",
+    "Thibault Gajdos",
+    "Valentino Dardanoni",
+    "Walter Bossert"
+   ],
+   "title": "Transfer Sensitive Inequality Measures",
+   "year": 1987,
+   "type": "article",
+   "doi": "10.2307/2297571",
+   "venue": "The Review of Economic Studies",
+   "authors": [
+    "Anthony F. Shorrocks",
+    "James E. Foster"
+   ],
+   "cited_by_count": 465,
+   "abstract": "Transfer sensitivity has been seen as a means of strengthening the Pigou-Dalton “principle of transfers”, by ensuring that more weight in the inequality assessment is attached to transfers taking place lower down in the distribution. This paper examines the concept of transfer sensitivity in detail and proposes a new definition that can be usefully applied in general contexts. The definition is based on the notion of “favourable composite transfers” which involve a regressive transfer combined with a simultaneous progressive transfer at a lower income level. The paper proceeds to identify when one distribution can be obtained from another using a sequence of progressive transfers and favourable composite transfers, and hence when all transfer sensitive Pigou-Dalton indices agree on their pairwise inequality ranking. Since agreement occurs in some situations when Pigou-Dalton indices are not unanimous, transfer sensitivity adds power to the “unambiguous” inequality judgements based on the Pigou-Dalton condition and, in particular, enables distributions whose Lorenz curves intersect to be conclusively ranked.",
+   "url": "https://doi.org/10.2307/2297571",
+   "rank": 76
+  },
+  {
    "id": "W2001910686",
    "score": 25.5,
    "n_authors": 12,
@@ -2759,7 +2826,7 @@
    "cited_by_count": 2091,
    "abstract": "A two-person bargaining problem is considered. It is shown that under four axioms that describe the behavior of players there is a unique solution to such a problem. The axioms and the solution presented are different from those suggested by Nash. Also, families of solutions which satisfy a more limited set of axioms and which are continuous are discussed.",
    "url": "https://doi.org/10.2307/1914280",
-   "rank": 75
+   "rank": 77
   },
   {
    "id": "W968309248",
@@ -2791,7 +2858,7 @@
    "cited_by_count": 882,
    "abstract": "",
    "url": "https://doi.org/10.4064/fm-16-1-386-389",
-   "rank": 76
+   "rank": 78
   },
   {
    "id": "W4300694379",
@@ -2821,7 +2888,7 @@
    "cited_by_count": 3029,
    "abstract": "",
    "url": "https://doi.org/10.1016/c2009-0-22048-4",
-   "rank": 77
+   "rank": 79
   },
   {
    "id": "W4252707658",
@@ -2853,7 +2920,7 @@
    "cited_by_count": 6656,
    "abstract": "This paper concerns utility functions for money. A measure of risk aversion in the small, the risk premium or insurance premium for an arbitrary risk, and a natural concept of decreasing risk aversion are discussed and related to one another. Risks are also considered as a proportion of total assets.",
    "url": "https://doi.org/10.2307/1913738",
-   "rank": 78
+   "rank": 80
   },
   {
    "id": "W2297132971",
@@ -2888,7 +2955,7 @@
    "cited_by_count": 80,
    "abstract": "We propose and operationalize normative principles to guide social decisions when individuals potentially have imprecise and heterogeneous beliefs, in addition to conflicting tastes or interests. To do so, we adapt the standard Pareto principle to those preference comparisons that are robust to belief imprecision and characterize social preferences that respect this robust principle. We also characterize a suitable restriction of this principle. The former principle provides stronger guidance when it can be satisfied; when it cannot, the latter always provides minimal guidance. (JEL D71, D81)",
    "url": "https://doi.org/10.1257/aer.20150678",
-   "rank": 79
+   "rank": 81
   },
   {
    "id": "W2168876784",
@@ -2924,7 +2991,7 @@
    "cited_by_count": 122,
    "abstract": "",
    "url": "https://doi.org/10.1007/s00199-011-0643-5",
-   "rank": 80
+   "rank": 82
   },
   {
    "id": "W2162356129",
@@ -2958,7 +3025,7 @@
    "cited_by_count": 71,
    "abstract": "",
    "url": "https://doi.org/10.1016/j.jet.2011.06.018",
-   "rank": 81
+   "rank": 83
   },
   {
    "id": "W2135410596",
@@ -2991,7 +3058,7 @@
    "cited_by_count": 6338,
    "abstract": "We demonstrate that a simple model, constructed on the premise that people are motivated by both their pecuniary payoff and their relative payoff standing, organizes a large and seemingly disparate set of laboratory observations as one consistent pattern. The model is incomplete information but nevertheless posed entirely in terms of directly observable variables. The model explains observations from games where equity is thought to be a factor, such as ultimatum and dictator, games where reciprocity is thought to play a role, such as the prisoner's dilemma and gift exchange, and games where competitive behavior is observed, such as Bertrand markets. (JEL C78, C90, D63, D64, H41)",
    "url": "https://doi.org/10.1257/aer.90.1.166",
-   "rank": 82
+   "rank": 84
   },
   {
    "id": "W2122522863",
@@ -3025,7 +3092,7 @@
    "cited_by_count": 189,
    "abstract": "This essay considers decision-theoretic foundations for robust Bayesian statistics. We modify the approach of Ramsey, de Finetti, Savage and Anscombe and Aumann in giving axioms for a theory of robust preferences. We establish that preferences which satisfy axioms for robust preferences can be represented by a set of expected utilities. In the presence of two axioms relating to state-independent utility, robust preferences are represented by a set of probability/utility pairs, where the utilities are almost state-independent (in a sense which we make precise). Our goal is to focus on preference alone and to extract whatever probability and/or utility information is contained in the preference relation when that is merely a partial order. This is in contrast with the usual approach to Bayesian robustness that begins with a class of \"priors\" or \"likelihoods,\" and a single loss function, in order to derive preferences from these probability/utility assumptions.",
    "url": "https://doi.org/10.1214/aos/1034713653",
-   "rank": 83
+   "rank": 85
   },
   {
    "id": "W2113742563",
@@ -3058,7 +3125,7 @@
    "cited_by_count": 218,
    "abstract": "It has been known that, in aggregating infinite utility streams, there does not exist any social welfare function, which satisfies the axioms of Pareto, intergenerational equity, and continuity. We show that the impossibility result persists even without imposing the continuity axiom, and in frameworks allowing for more general domains of utilities than those used in the existing literature.",
    "url": "https://doi.org/10.1111/1468-0262.00458",
-   "rank": 84
+   "rank": 86
   },
   {
    "id": "W2080578227",
@@ -3090,41 +3157,7 @@
    "cited_by_count": 404,
    "abstract": "",
    "url": "https://doi.org/10.2307/1911893",
-   "rank": 85
-  },
-  {
-   "id": "W2078137956",
-   "score": 24.0,
-   "n_authors": 12,
-   "n_feed": 0,
-   "cited_by_authors": [
-    "Claudio Zoli",
-    "Efe A. Ok",
-    "Fabio Maccheroni",
-    "Frank Cowell",
-    "James E. Foster",
-    "John A. Weymark",
-    "Kohei Kamaga",
-    "Oriol Carbonell-Nicolau",
-    "Susumu Cato",
-    "Thibault Gajdos",
-    "Valentino Dardanoni",
-    "Walter Bossert"
-   ],
-   "title": "Notes on the measurement of inequality",
-   "year": 1973,
-   "type": "article",
-   "doi": "10.1016/0022-0531(73)90033-1",
-   "venue": "Journal of Economic Theory",
-   "authors": [
-    "Partha Sarathi Dasgupta",
-    "Amartya Kumar Sen",
-    "David A. Starrett"
-   ],
-   "cited_by_count": 896,
-   "abstract": "",
-   "url": "https://doi.org/10.1016/0022-0531(73)90033-1",
-   "rank": 86
+   "rank": 87
   },
   {
    "id": "W2069421855",
@@ -3158,39 +3191,6 @@
    "cited_by_count": 313,
    "abstract": "",
    "url": "https://doi.org/10.2307/2526200",
-   "rank": 87
-  },
-  {
-   "id": "W2053567787",
-   "score": 24.0,
-   "n_authors": 12,
-   "n_feed": 0,
-   "cited_by_authors": [
-    "Claudio Zoli",
-    "Efe A. Ok",
-    "Frank Cowell",
-    "James E. Foster",
-    "Kensei Nakamura",
-    "Kohei Kamaga",
-    "Marc Fleurbaey",
-    "Norihito Sakamoto",
-    "Rolf Aaberge",
-    "Thibault Gajdos",
-    "Valentino Dardanoni",
-    "Walter Bossert"
-   ],
-   "title": "Transfer Sensitive Inequality Measures",
-   "year": 1987,
-   "type": "article",
-   "doi": "10.2307/2297571",
-   "venue": "The Review of Economic Studies",
-   "authors": [
-    "Anthony F. Shorrocks",
-    "James E. Foster"
-   ],
-   "cited_by_count": 465,
-   "abstract": "Transfer sensitivity has been seen as a means of strengthening the Pigou-Dalton “principle of transfers”, by ensuring that more weight in the inequality assessment is attached to transfers taking place lower down in the distribution. This paper examines the concept of transfer sensitivity in detail and proposes a new definition that can be usefully applied in general contexts. The definition is based on the notion of “favourable composite transfers” which involve a regressive transfer combined with a simultaneous progressive transfer at a lower income level. The paper proceeds to identify when one distribution can be obtained from another using a sequence of progressive transfers and favourable composite transfers, and hence when all transfer sensitive Pigou-Dalton indices agree on their pairwise inequality ranking. Since agreement occurs in some situations when Pigou-Dalton indices are not unanimous, transfer sensitivity adds power to the “unambiguous” inequality judgements based on the Pigou-Dalton condition and, in particular, enables distributions whose Lorenz curves intersect to be conclusively ranked.",
-   "url": "https://doi.org/10.2307/2297571",
    "rank": 88
   },
   {
@@ -4143,6 +4143,37 @@
    "rank": 118
   },
   {
+   "id": "W2085424962",
+   "score": 21.5,
+   "n_authors": 10,
+   "n_feed": 1,
+   "cited_by_authors": [
+    "Claudio Zoli",
+    "Efe A. Ok",
+    "Fabio Maccheroni",
+    "Frank Cowell",
+    "James E. Foster",
+    "John A. Weymark",
+    "Oriol Carbonell-Nicolau",
+    "Rolf Aaberge",
+    "Valentino Dardanoni",
+    "Walter Bossert"
+   ],
+   "title": "Some further results on the measurement of inequality",
+   "year": 1973,
+   "type": "article",
+   "doi": "10.1016/0022-0531(73)90034-3",
+   "venue": "Journal of Economic Theory",
+   "authors": [
+    "Michael Rothschild",
+    "Joseph Eugène Stiglitz"
+   ],
+   "cited_by_count": 528,
+   "abstract": "",
+   "url": "https://doi.org/10.1016/0022-0531(73)90034-3",
+   "rank": 119
+  },
+  {
    "id": "W2074436643",
    "score": 21.5,
    "n_authors": 10,
@@ -4170,7 +4201,7 @@
    "cited_by_count": 376,
    "abstract": "",
    "url": "https://doi.org/10.2307/2296434",
-   "rank": 119
+   "rank": 120
   },
   {
    "id": "W1986778800",
@@ -4200,7 +4231,7 @@
    "cited_by_count": 2481,
    "abstract": "",
    "url": "https://doi.org/10.1007/bf00646210",
-   "rank": 120
+   "rank": 121
   },
   {
    "id": "W1497100241",
@@ -4230,7 +4261,7 @@
    "cited_by_count": 904,
    "abstract": "Many philosophers define social justice in terms of equal opportunities and economists have incorporated such notions in a new kind of welfare economics in which personal responsibility plays a key role. This book takes a critical perspective and combines philosophical scrutiny with economic analysis to elaborate on these developments.",
    "url": "https://doi.org/10.1093/acprof:osobl/9780199215911.001.0001",
-   "rank": 121
+   "rank": 122
   },
   {
    "id": "W4244800950",
@@ -4260,7 +4291,7 @@
    "cited_by_count": 459,
    "abstract": "I. Specificism, 2.—II. Strong egalitarianism, 3.—III. Income and specific egalitarianism. 7.—IV. Equalizations. 8.—V. Proofs of the theorems. 9.",
    "url": "https://doi.org/10.2307/1883135",
-   "rank": 122
+   "rank": 123
   },
   {
    "id": "W4244145858",
@@ -4291,7 +4322,7 @@
    "cited_by_count": 72,
    "abstract": "",
    "url": "https://doi.org/10.1007/s00199-003-0412-1",
-   "rank": 123
+   "rank": 124
   },
   {
    "id": "W4242676363",
@@ -4321,7 +4352,7 @@
    "cited_by_count": 509,
    "abstract": "",
    "url": "https://doi.org/10.1016/0022-0531(76)90068-5",
-   "rank": 124
+   "rank": 125
   },
   {
    "id": "W4237614063",
@@ -4351,7 +4382,7 @@
    "cited_by_count": 263,
    "abstract": "The social welfare function (SWF) framework is a powerful tool for evaluating governmental policies in light of human well-being. The framework originates in theoretical welfare economics and is widely used in contemporary economic scholarship, although not (yet) in governmental practice. This book is intended to provide an accessible, yet reasonably rigorous overview of the SWF approach. The framework has three components: an interpersonally comparable measure of well-being, which functions to translate outcomes into lists (“vectors”) of well-being numbers, one for each person in the population; a rule (the SWF) for ranking well-being vectors, such as the utilitarian SWF (which simply adds up well-being numbers), a continuous-prioritarian SWF (which gives greater weight to the worse off), or some other; and a procedure for ranking policies, understood as probability distributions across outcomes. Each component of the SWF framework is reviewed in detail; in doing so, the book engages both the economic literature on SWFs and philosophical scholarship regarding individual well-being, ethics, and distributive justice. The book also clarifies the difference between the SWF approach and cost-benefit analysis (CBA), which uses money rather than an interpersonally well-being measure as the scale for quantifying policy impacts. The book includes a detailed case study of risk regulation—illustrating how the SWF framework can be used in practice and how it contrasts with CBA. The book is written to be accessible to readers without much mathematical training, but is backed up by an extensive mathematical appendix.",
    "url": "https://doi.org/10.1093/oso/9780190643027.001.0001",
-   "rank": 125
+   "rank": 126
   },
   {
    "id": "W4235997983",
@@ -4381,7 +4412,7 @@
    "cited_by_count": 553,
    "abstract": "People are often faced with decisions that involve weighing the lives of some people against the lives of others, or weighing lives against other goods. This book aims to develop a moral theory that can help with making these practical decisions. It is a theory of value, which includes an account of how good it is to extend a person’s life, and also an account of how good it is to have new lives in the world — of the value of adding a new person to the world’s population. It is a theory about the aggregation of people’s wellbeing: of how the wellbeing that comes to a person at different times in her life comes together to determine the overall value of her life, and of how different people’s wellbeing comes together to determine the overall value of the world. The book pays particular attention to the common intuition that adding people to the population is ethically neutral, but eventually rejects it. The book’s conclusion is a version of utilitarianism. The method is formal, but the presentation is as informal as possible.",
    "url": "https://doi.org/10.1093/019924376x.001.0001",
-   "rank": 126
+   "rank": 127
   },
   {
    "id": "W3749224",
@@ -4411,7 +4442,7 @@
    "cited_by_count": 287,
    "abstract": "",
    "url": "https://doi.org/10.1016/s1573-4382(86)03004-7",
-   "rank": 127
+   "rank": 128
   },
   {
    "id": "W2335299587",
@@ -4441,7 +4472,7 @@
    "cited_by_count": 509,
    "abstract": "",
    "url": "https://doi.org/10.2307/1906925",
-   "rank": 128
+   "rank": 129
   },
   {
    "id": "W2318064754",
@@ -4471,7 +4502,7 @@
    "cited_by_count": 1170,
    "abstract": "In the theory of preferences underlying utility theory it is generally assumed that the indifference relation is transitive, and this leads to equivalence classes of indifferent elements or, equally, to indifference curves. It has been pointed out that utility is not perfectly discriminable, as such a theory necessitates. In this paper intransitive indifference relations are admitted and a class of them are axiomatized. This class is shown to be substantially equivalent to a utility theory in which there are just noticeable difference functions which state for any value of utility the change in utility so that the change is just noticeable. In the case of risk represented by a linear utility function over a mixture space, the precise form of the function is examined in detail.",
    "url": "https://doi.org/10.2307/1905751",
-   "rank": 129
+   "rank": 130
   },
   {
    "id": "W2317523599",
@@ -4501,7 +4532,7 @@
    "cited_by_count": 443,
    "abstract": "There has been a considerable revival of interest in models of the type discussed by Ramsey as early as 1928 [8]. In the new discussion about the Ramsey approach to the problem of optimal growth the question has been raised whether there always exists an optimal accumulation program in such a model. It turned out that this question is quite",
    "url": "https://doi.org/10.2307/2296054",
-   "rank": 130
+   "rank": 131
   },
   {
    "id": "W2301206017",
@@ -4531,7 +4562,7 @@
    "cited_by_count": 34,
    "abstract": "",
    "url": "https://doi.org/10.1007/s00199-015-0944-1",
-   "rank": 131
+   "rank": 132
   },
   {
    "id": "W2226377306",
@@ -4561,7 +4592,7 @@
    "cited_by_count": 33,
    "abstract": "",
    "url": "https://doi.org/10.1016/j.jmateco.2015.12.007",
-   "rank": 132
+   "rank": 133
   },
   {
    "id": "W2145897424",
@@ -4593,7 +4624,7 @@
    "cited_by_count": 758,
    "abstract": "",
    "url": "https://doi.org/10.1017/ccol052123736x.007",
-   "rank": 133
+   "rank": 134
   },
   {
    "id": "W2124778546",
@@ -4623,7 +4654,7 @@
    "cited_by_count": 935,
    "abstract": "",
    "url": "https://doi.org/10.1016/0304-4068(87)90022-x",
-   "rank": 134
+   "rank": 135
   },
   {
    "id": "W2110931788",
@@ -4654,7 +4685,7 @@
    "cited_by_count": 31,
    "abstract": "We introduce a procedural model of risky choice in which an individual is endowed with a core preference relation that may be highly incomplete. She can, however, derive further rankings of alternatives from her core preferences by means of a procedure based on the independence axiom. We find that the preferences that are generated from an initial set of rankings according to this procedure can be represented by means of a set of von Neumann–Morgenstern utility functions, thereby allowing for incompleteness of preference relations. The proposed theory also yields new characterizations of the stochastic dominance orderings.",
    "url": "https://doi.org/10.1111/1468-2354.t01-1-00048",
-   "rank": 135
+   "rank": 136
   },
   {
    "id": "W2098796958",
@@ -4687,7 +4718,7 @@
    "cited_by_count": 84,
    "abstract": "Harsanyi's impartial observer must consider two types of lotteries: imaginary identity lotteries (“accidents of birth”) that she faces as herself and the real outcome lotteries (“life chances”) to be faced by the individuals she imagines becoming. If we maintain a distinction between identity and outcome lotteries, then Harsanyi-like axioms yield generalized utilitarianism, and allow us to accommodate concerns about different individuals' risk attitudes and concerns about fairness. Requiring an impartial observer to be indifferent as to which individual should face similar risks restricts her social welfare function, but still allows her to accommodate fairness. Requiring an impartial observer to be indifferent between identity and outcome lotteries, however, forces her to ignore both fairness and different risk attitudes, and yields a new axiomatization of Harsanyi's utilitarianism.",
    "url": "https://doi.org/10.3982/ecta6712",
-   "rank": 136
+   "rank": 137
   },
   {
    "id": "W2098437796",
@@ -4719,7 +4750,7 @@
    "cited_by_count": 232,
    "abstract": "This article proposes a welfare criterion for economies in which agents have heterogeneously distorted beliefs. Instead of taking a stand on whose belief is correct, our criterion asserts that an allocation is belief-neutral efficient (inefficient) if it is efficient (inefficient) under any convex combination of agents’ beliefs. Although this criterion gives an incomplete ranking of social allocations, it can identify positive- and negative-sum speculation driven by conflicting beliefs in a broad range of economic environments.",
    "url": "https://doi.org/10.1093/qje/qju025",
-   "rank": 137
+   "rank": 138
   },
   {
    "id": "W2092389564",
@@ -4751,7 +4782,7 @@
    "cited_by_count": 235,
    "abstract": "\"This paper considers the problem of social evaluation in a model where population size, individual lifetime utilities, lengths of life, and birth dates vary across states. In an intertemporal framework, we investigate principles for social evaluation that allow history to matter to some extent. Using an axiom called independence of the utilities of the dead, we provide a characterization of critical-level generalized utilitarian rules. As a by-product of our analysis, we show that social discounting is ruled out in an intertemporal welfarist environment. A simple population-planning example is also discussed.\"",
    "url": "https://doi.org/10.2307/2171771",
-   "rank": 138
+   "rank": 139
   },
   {
    "id": "W2086377195",
@@ -4782,37 +4813,6 @@
    "cited_by_count": 129,
    "abstract": "",
    "url": "https://doi.org/10.1007/s00355-003-0258-2",
-   "rank": 139
-  },
-  {
-   "id": "W2085424962",
-   "score": 20.0,
-   "n_authors": 10,
-   "n_feed": 0,
-   "cited_by_authors": [
-    "Claudio Zoli",
-    "Efe A. Ok",
-    "Fabio Maccheroni",
-    "Frank Cowell",
-    "James E. Foster",
-    "John A. Weymark",
-    "Oriol Carbonell-Nicolau",
-    "Rolf Aaberge",
-    "Valentino Dardanoni",
-    "Walter Bossert"
-   ],
-   "title": "Some further results on the measurement of inequality",
-   "year": 1973,
-   "type": "article",
-   "doi": "10.1016/0022-0531(73)90034-3",
-   "venue": "Journal of Economic Theory",
-   "authors": [
-    "Michael Rothschild",
-    "Joseph Eugène Stiglitz"
-   ],
-   "cited_by_count": 528,
-   "abstract": "",
-   "url": "https://doi.org/10.1016/0022-0531(73)90034-3",
    "rank": 140
   },
   {
